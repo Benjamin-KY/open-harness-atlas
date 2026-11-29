@@ -5,6 +5,11 @@
   "last_commit_at": "2026-06-12T23:51:37Z",
   "latest_release": "v0.1.0",
   "license_spdx": "MIT",
+  "metadata_fetch_failure": {
+    "checked_at": "2026-11-29T23:21:44Z",
+    "reason": "GitHub repository metadata lookup failed; historical snapshots retained.",
+    "repo_url": "https://github.com/Aimer-zero/redforge-ai"
+  },
   "refreshed_at": "2026-06-14T02:05:27Z",
   "stars": 81
 }

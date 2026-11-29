@@ -1,0 +1,35 @@
+id: sandbase-harness
+name: Sandbase Harness
+category: agent
+subcategory: durable-runtime
+repo_url: https://github.com/sandbaseai/sandbase-harness
+license: Apache-2.0
+primary_language: TypeScript
+tagline: Self-hosted agent runtime with persistent sessions, workers, and replay.
+description: Sandbase Harness provides agent sessions, tools, credentials, audit trails, and replay over
+  local or self-hosted worker deployments. Docker and Kubernetes paths complement the local runtime.
+maturity: alpha
+maintainer:
+  type: community
+  name: sandbaseai
+origin_country: null
+model_agnostic_score: 4
+sovereignty_notes: The provider interface accepts custom OpenAI-compatible endpoints alongside commercial
+  providers, supporting score 4. Operators must select local inference and controlled workers explicitly.
+  Session replay, tools, and credential storage do not by themselves establish prohibited-egress enforcement.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- deepseek-harness
+- langgraph
+- pydanticai
+education_resources:
+- title: Sandbase Harness - primary documentation
+  url: https://github.com/sandbaseai/sandbase-harness/blob/58d48004631a432ef98278f6ec688afc3b58ca36/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-07-11; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 58d48004631a432ef98278f6ec688afc3b58ca36. README: https://github.com/sandbaseai/sandbase-harness/blob/58d48004631a432ef98278f6ec688afc3b58ca36/README.md;
+  LICENSE: https://github.com/sandbaseai/sandbase-harness/blob/58d48004631a432ef98278f6ec688afc3b58ca36/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

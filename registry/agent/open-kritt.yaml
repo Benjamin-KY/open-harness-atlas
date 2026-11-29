@@ -1,0 +1,35 @@
+id: open-kritt
+name: open-kritt
+category: agent
+subcategory: security-analysis-agent
+repo_url: https://github.com/Kritt-ai/open-kritt
+license: AGPL-3.0
+primary_language: JavaScript
+tagline: Self-hosted orchestration for focused security analysis and finding validation.
+description: open-kritt breaks security research into prompt-driven workflows across coding agents, then
+  deduplicates, ranks, and validates findings. Post-scripts and enrichment turn agent output into inspectable
+  reports instead of assuming a model's claim is sufficient.
+maturity: alpha
+maintainer:
+  type: community
+  name: Kritt-ai
+origin_country: null
+model_agnostic_score: 2
+sovereignty_notes: The reviewed Codex, Claude Code, and Grok Build integrations support score 2; self-hosting
+  the interface does not establish local inference. Repository content and validation commands are untrusted
+  inputs. Use authorized targets, scoped credentials, and isolated execution for any analysis run.
+harness_paradigm_alignment: partial
+deployment_posture: hybrid
+adjacent_to:
+- codex-security
+- t3mp3st
+education_resources:
+- title: open-kritt - primary documentation
+  url: https://github.com/Kritt-ai/open-kritt/blob/ab240adc8d5731a45f8a8218ff03a6a3ac382e6e/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-07-20; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit ab240adc8d5731a45f8a8218ff03a6a3ac382e6e. README: https://github.com/Kritt-ai/open-kritt/blob/ab240adc8d5731a45f8a8218ff03a6a3ac382e6e/README.md;
+  LICENSE: https://github.com/Kritt-ai/open-kritt/blob/ab240adc8d5731a45f8a8218ff03a6a3ac382e6e/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

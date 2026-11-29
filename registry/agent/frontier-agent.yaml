@@ -1,0 +1,35 @@
+id: frontier-agent
+name: FrontierAgent
+category: agent
+subcategory: react-teams
+repo_url: https://github.com/ApodexAI/FrontierAgent
+license: Apache-2.0
+primary_language: Python
+tagline: Research and file-work agents with task-scoped tools and evaluation workflows.
+description: FrontierAgent implements ReAct execution and team orchestration for research and file-oriented
+  work. Task-scoped environments and an evaluation suite make execution and measurement part of the same
+  project.
+maturity: alpha
+maintainer:
+  type: community
+  name: ApodexAI
+origin_country: null
+model_agnostic_score: 4
+sovereignty_notes: The documentation provides custom OpenAI endpoints and local SGLang model-service examples,
+  supporting score 4. External search and other enabled services remain separate egress paths. Task scoping
+  is not evidence of a security certification or equivalent isolation on every supported host.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- langgraph
+- smolagents
+education_resources:
+- title: FrontierAgent - primary documentation
+  url: https://github.com/ApodexAI/FrontierAgent/blob/0991a7a9f8cb39ad43939aa6fa8a039226a04ef1/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-08-22; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 0991a7a9f8cb39ad43939aa6fa8a039226a04ef1. README: https://github.com/ApodexAI/FrontierAgent/blob/0991a7a9f8cb39ad43939aa6fa8a039226a04ef1/README.md;
+  LICENSE: https://github.com/ApodexAI/FrontierAgent/blob/0991a7a9f8cb39ad43939aa6fa8a039226a04ef1/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

@@ -11,6 +11,7 @@ Outputs:
 import json
 from collections import defaultdict
 from datetime import UTC, datetime
+from io import StringIO
 from pathlib import Path
 
 import matplotlib.pyplot as plt
@@ -166,7 +167,9 @@ def resolve_use_case_membership(
         auto_match = uc.get("auto_match") or {}
         cats = set(auto_match.get("categories") or [])
         subs = set(auto_match.get("subcategories") or [])
-        if cats or subs:
+        postures = set(auto_match.get("deployment_postures") or [])
+        min_score = auto_match.get("min_model_agnostic_score")
+        if cats or subs or postures or min_score is not None:
             already = set(featured) | set(recommended)
             for e in entries:
                 if e["id"] in already:
@@ -174,6 +177,10 @@ def resolve_use_case_membership(
                 if cats and e.get("category") not in cats:
                     continue
                 if subs and e.get("subcategory") not in subs:
+                    continue
+                if postures and e.get("deployment_posture") not in postures:
+                    continue
+                if min_score is not None and e.get("model_agnostic_score", -1) < min_score:
                     continue
                 auto.append(e["id"])
 
@@ -394,9 +401,11 @@ def main() -> int:
                           edgecolor=CAT_COLOR[cat], alpha=0.95, linewidth=0.9),
                 zorder=10,
             ))
+    # A fixed iteration budget avoids machine-speed-dependent SVG output.
     adjust_text(
         texts,
         ax=ax,
+        iter_lim=100,
         expand=(1.2, 1.4),
         force_text=(0.4, 0.6),
         force_static=(0.2, 0.3),
@@ -434,8 +443,10 @@ def main() -> int:
 
     ax.set_axis_off()
     OUT_SVG.parent.mkdir(parents=True, exist_ok=True)
-    fig.savefig(OUT_SVG, format="svg",
-                facecolor="#ffffff", edgecolor="none")
+    svg = StringIO()
+    with plt.rc_context({"svg.hashsalt": "open-harness-atlas"}):
+        fig.savefig(svg, format="svg", facecolor="#ffffff", edgecolor="none", metadata={"Date": None})
+    atomic_write_text(OUT_SVG, "\n".join(line.rstrip() for line in svg.getvalue().splitlines()) + "\n")
     out_png = OUT_SVG.with_suffix(".png")
     fig.savefig(out_png, format="png", dpi=140,
                 facecolor="#ffffff", edgecolor="none")

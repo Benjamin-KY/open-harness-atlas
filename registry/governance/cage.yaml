@@ -1,0 +1,43 @@
+id: cage
+name: CAGE
+category: governance
+subcategory: signed-action-policy
+repo_url: https://github.com/google/cybernetic-agent-governance-engine
+license: Apache-2.0
+primary_language: Python
+tagline: Reference action-policy engine with signed routing seals and verifiable receipts.
+description: The Cybernetic Agent Governance Engine implements tool, spend, and actuation policies with
+  single-use signed routing seals, budget state, hash-chained receipts, and an independent verifier. It
+  is a reference architecture, not an officially supported Google product.
+maturity: alpha
+maintainer:
+  type: community
+  name: google
+origin_country: null
+model_agnostic_score: 5
+sovereignty_notes: The reference engine has no required model, framework, or cloud service, supporting
+  score 5 for its model-independent decision API. Signing and receipts are evidence mechanisms, not a
+  blanket certification of the enclosing agent. Operator key management, mediation completeness, and actual
+  tool isolation remain separate requirements.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- agentgate
+- tracekit
+- agent-policy-fabric
+education_resources:
+- title: CAGE - primary documentation
+  url: https://github.com/google/cybernetic-agent-governance-engine/blob/71bfe61246c1ae8769be8770bb3c2ca5d66d49b6/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-07-06; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 71bfe61246c1ae8769be8770bb3c2ca5d66d49b6. README: https://github.com/google/cybernetic-agent-governance-engine/blob/71bfe61246c1ae8769be8770bb3c2ca5d66d49b6/README.md;
+  LICENSE: https://github.com/google/cybernetic-agent-governance-engine/blob/71bfe61246c1ae8769be8770bb3c2ca5d66d49b6/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'
+five_component_coverage:
+  policy_router: partial
+  source_authority: none
+  prompt_composer: none
+  output_contract: partial
+  audit_log_fsm: partial

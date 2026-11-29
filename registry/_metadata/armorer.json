@@ -5,6 +5,11 @@
   "last_commit_at": "2026-06-13T22:21:22Z",
   "latest_release": "v0.2.1",
   "license_spdx": "MIT",
+  "metadata_fetch_failure": {
+    "checked_at": "2026-11-29T23:21:40Z",
+    "reason": "GitHub repository metadata lookup failed; historical snapshots retained.",
+    "repo_url": "https://github.com/ArmorerLabs/Armorer"
+  },
   "refreshed_at": "2026-06-14T02:01:11Z",
   "stars": 56
 }

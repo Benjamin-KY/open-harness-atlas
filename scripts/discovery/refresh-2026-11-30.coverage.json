@@ -1,0 +1,333 @@
+{
+  "checked_at": "2026-11-29T23:13:32.533999+00:00",
+  "since": "2026-06-30",
+  "until": "2026-11-30",
+  "per_query_limit": 100,
+  "unique_repositories": 4049,
+  "already_registered": 67,
+  "scope": "Ranked GitHub discovery, not an exhaustive inventory or license/scope review.",
+  "queries": [
+    {
+      "query": "\"agent harness\" in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 9270,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "agent"
+    },
+    {
+      "query": "\"agent framework\" in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 3945,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "agent"
+    },
+    {
+      "query": "\"coding agent\" in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 61832,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "agent"
+    },
+    {
+      "query": "\"agent runtime\" in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 3574,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "agent"
+    },
+    {
+      "query": "topic:agent-framework in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 1876,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "agent"
+    },
+    {
+      "query": "topic:agent-orchestration in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 3474,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "agent"
+    },
+    {
+      "query": "topic:computer-use in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 1811,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "agent"
+    },
+    {
+      "query": "\"multi-agent framework\" in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 499,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "agent"
+    },
+    {
+      "query": "\"browser agent\" in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 1956,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "agent"
+    },
+    {
+      "query": "\"evaluation harness\" in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 3083,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "eval"
+    },
+    {
+      "query": "\"agent benchmark\" in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 830,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "eval"
+    },
+    {
+      "query": "\"llm benchmark\" in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 1129,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "eval"
+    },
+    {
+      "query": "topic:llm-evaluation in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 8857,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "eval"
+    },
+    {
+      "query": "topic:agent-evaluation in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 1352,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "eval"
+    },
+    {
+      "query": "\"evaluation framework\" llm in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 592,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "eval"
+    },
+    {
+      "query": "\"red team\" llm in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 1236,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "redteam"
+    },
+    {
+      "query": "\"red teaming\" agent in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 1281,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "redteam"
+    },
+    {
+      "query": "\"prompt injection\" in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 7713,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "redteam"
+    },
+    {
+      "query": "\"jailbreak\" benchmark in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 51,
+      "retrieved": 51,
+      "truncated": false,
+      "category_hint": "redteam"
+    },
+    {
+      "query": "topic:llm-security in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 4021,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "redteam"
+    },
+    {
+      "query": "topic:ai-security in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 4883,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "redteam"
+    },
+    {
+      "query": "\"llm gateway\" in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 3276,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "routing"
+    },
+    {
+      "query": "\"model router\" in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 3658,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "routing"
+    },
+    {
+      "query": "\"inference server\" llm in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 281,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "routing"
+    },
+    {
+      "query": "topic:llm-routing in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 517,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "routing"
+    },
+    {
+      "query": "topic:openai-compatible-api in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 117,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "routing"
+    },
+    {
+      "query": "\"llm guardrails\" in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 410,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "governance"
+    },
+    {
+      "query": "\"agent governance\" in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 825,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "governance"
+    },
+    {
+      "query": "\"policy enforcement\" agent in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 620,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "governance"
+    },
+    {
+      "query": "topic:ai-guardrails in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 187,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "governance"
+    },
+    {
+      "query": "\"structured output\" llm in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 771,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "governance"
+    },
+    {
+      "query": "\"agent harness\" tutorial in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 25,
+      "retrieved": 25,
+      "truncated": false,
+      "category_hint": "education"
+    },
+    {
+      "query": "\"llm course\" in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 335,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "education"
+    },
+    {
+      "query": "\"agentic\" cookbook in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 209,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "education"
+    },
+    {
+      "query": "topic:llm-from-scratch in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 39,
+      "retrieved": 39,
+      "truncated": false,
+      "category_hint": "education"
+    },
+    {
+      "query": "sovereign harness in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 59,
+      "retrieved": 59,
+      "truncated": false,
+      "category_hint": "sovereign"
+    },
+    {
+      "query": "\"sovereign\" agent in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 1092,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "sovereign"
+    },
+    {
+      "query": "\"local-first\" harness in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 838,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "sovereign"
+    },
+    {
+      "query": "\"offline\" harness in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 969,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "sovereign"
+    },
+    {
+      "query": "\"air-gapped\" agent in:name,description created:2026-06-30..2026-11-30 archived:false fork:false is:public",
+      "total_count": 231,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "sovereign"
+    },
+    {
+      "query": "harness in:name created:2026-06-30..2026-06-30 archived:false fork:false is:public",
+      "total_count": 99,
+      "retrieved": 99,
+      "truncated": false,
+      "category_hint": "harness"
+    },
+    {
+      "query": "harness in:name created:2026-07-01..2026-07-31 archived:false fork:false is:public",
+      "total_count": 3771,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "harness"
+    },
+    {
+      "query": "harness in:name created:2026-08-01..2026-08-31 archived:false fork:false is:public",
+      "total_count": 6848,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "harness"
+    },
+    {
+      "query": "harness in:name created:2026-09-01..2026-09-30 archived:false fork:false is:public",
+      "total_count": 6257,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "harness"
+    },
+    {
+      "query": "harness in:name created:2026-10-01..2026-10-31 archived:false fork:false is:public",
+      "total_count": 6343,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "harness"
+    },
+    {
+      "query": "harness in:name created:2026-11-01..2026-11-30 archived:false fork:false is:public",
+      "total_count": 6651,
+      "retrieved": 100,
+      "truncated": true,
+      "category_hint": "harness"
+    }
+  ]
+}

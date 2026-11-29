@@ -71,3 +71,13 @@ properties:
                 type: string
                 minLength: 1
                 maxLength: 60
+            deployment_postures:
+              type: array
+              uniqueItems: true
+              items:
+                type: string
+                enum: [local-only, local-first, hybrid, cloud-first, api-only]
+            min_model_agnostic_score:
+              type: integer
+              minimum: 0
+              maximum: 5

@@ -1,0 +1,36 @@
+id: dsh-desktop
+name: DSH Desktop
+category: agent
+subcategory: desktop-runtime
+repo_url: https://github.com/dataelement/dsh-desktop
+license: MIT
+primary_language: JavaScript
+tagline: Desktop distribution of DeepSeek Harness for local sessions and office workflows.
+description: DSH Desktop packages DeepSeek Harness behind a desktop interface with provider configuration,
+  local sessions, plugin management, and recovery modes. Office workflows and optional mobile bridges
+  extend the underlying agent runtime rather than replacing it.
+maturity: alpha
+maintainer:
+  type: community
+  name: dataelement
+origin_country: null
+model_agnostic_score: 4
+sovereignty_notes: Model portability comes from DeepSeek Harness's configurable compatible endpoints,
+  not from local storage alone. Score 4 is conditional on configuring those endpoints. Mobile bridges
+  can involve Cloudflare or Pinggy, and update checks introduce additional network destinations; neither
+  is an offline guarantee.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- deepseek-harness
+- entoli
+education_resources:
+- title: DSH Desktop - primary documentation
+  url: https://github.com/dataelement/dsh-desktop/blob/64c72122a08bf0b2392c62f47a80aadb8b30226f/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-08-13; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 64c72122a08bf0b2392c62f47a80aadb8b30226f. README: https://github.com/dataelement/dsh-desktop/blob/64c72122a08bf0b2392c62f47a80aadb8b30226f/README.md;
+  LICENSE: https://github.com/dataelement/dsh-desktop/blob/64c72122a08bf0b2392c62f47a80aadb8b30226f/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

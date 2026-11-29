@@ -13,8 +13,8 @@ survive the next build — change the generator (or the YAML source) instead.
 
 | File | Generator | Purpose |
 |------|-----------|---------|
-| `hero.svg` | `_build_hero()` in `scripts/build_visuals.py` | 1200×630 LinkedIn-social-card banner. Header (816 total) + six category tiles (icon, label, count, tier-stacked horizontal bar, four featured landmark names) + footer with repo + Pages URL. Set as the OpenGraph `og:image` for both viewers. |
-| `graph.svg` / `graph.png` | `scripts/build_graph.py` | Force-directed static layout of the full 816-node / 3,358-edge graph. Used as the long-form "scientific layout" image in the README. |
+| `hero.svg` / `hero.png` | `_build_hero()` in `scripts/build_visuals.py` | 1200×630 social card. Dynamic header (928 total) + six category tiles with counts and tier bars. The generated PNG is the OpenGraph image for both viewers. |
+| `graph.svg` / `graph.png` | `scripts/build_graph.py` | Force-directed static layout of the full 928-node / 3,513-edge graph. Used as the long-form "scientific layout" image in the README. |
 | `graph-data.json` | `scripts/build_graph.py` | The same graph as a JSON payload, consumed by `index.html` (3D) and `2d.html` (2D) interactive viewers. |
 | `five-component-overlay.svg` | `_build_overlay()` in `scripts/build_visuals.py` | 1200×720 heatmap mapping the 5 Harmless Harnesses components to 6 reference OSS governance projects. Cell values come directly from each project's `registry/governance/<id>.yaml` `five_component_coverage` field. |
 | `viewer-3d/preview.png` | Headless Playwright capture of the live deployed 3D viewer | "What it looks like when you open it" screenshot for the README. |
@@ -24,7 +24,7 @@ survive the next build — change the generator (or the YAML source) instead.
 
 | File | Notes |
 |------|-------|
-| `index.html` | Primary 3D WebGL viewer (3d-force-graph + Three.js, bundled). Camera orbit, fly-to-focus, particle-flow edges, faceted filters, 8-lens "I need a harness for…" entry points, 6 curated supply-chain overlays, BFS path finder, CSV export, share link, deep-link via URL fragment. |
+| `index.html` | Primary 3D WebGL viewer (3d-force-graph + Three.js, bundled). Camera orbit, fly-to-focus, particle-flow edges, faceted filters, 9-lens "I need a harness for…" entry points including sovereign harnesses, 6 curated supply-chain overlays, BFS path finder, CSV export, share link, deep-link via URL fragment. |
 | `2d.html` | Classic 2D layout (D3 force-directed). Same data + same filter/search/lens/chain UX as the 3D viewer; adds mini-map, compare mode, cluster-layout toggle, PNG export. |
 
 Both viewers consume `graph-data.json` + `companion/use_cases.yaml` +

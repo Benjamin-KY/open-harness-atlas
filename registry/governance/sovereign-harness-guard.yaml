@@ -1,0 +1,42 @@
+id: sovereign-harness-guard
+name: Sovereign Harness Guard
+category: governance
+subcategory: tool-action-guard
+repo_url: https://github.com/personal-digital-sovereignty/sovereign-harness
+license: MIT
+primary_language: Python
+tagline: Deterministic local action checks and Git validation gates for coding-agent hosts.
+description: This sovereign-harness project combines a Python action guard with Git validation gates,
+  templates, and host integrations. Its documented dangerous-action classes are deterministic checks,
+  distinct from the surrounding prompt and skill material.
+maturity: alpha
+maintainer:
+  type: community
+  name: personal-digital-sovereignty
+origin_country: null
+model_agnostic_score: 5
+sovereignty_notes: The local guard does not invoke an LLM, so score 5 describes provider-independent action
+  checking, not an offline model runtime. Integrations do not automatically sandbox the host or control
+  its inference. GitHub reports NOASSERTION, but the pinned LICENSE grants MIT across the repository.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- cage
+- agentgate
+- state-harness
+education_resources:
+- title: Sovereign Harness Guard - primary documentation
+  url: https://github.com/personal-digital-sovereignty/sovereign-harness/blob/ce6bbb72236ec0b6d5e2a312e4fca717d0a4e508/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-10-13; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit ce6bbb72236ec0b6d5e2a312e4fca717d0a4e508. README: https://github.com/personal-digital-sovereignty/sovereign-harness/blob/ce6bbb72236ec0b6d5e2a312e4fca717d0a4e508/README.md;
+  LICENSE: https://github.com/personal-digital-sovereignty/sovereign-harness/blob/ce6bbb72236ec0b6d5e2a312e4fca717d0a4e508/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'
+five_component_coverage:
+  policy_router: partial
+  source_authority: none
+  prompt_composer: none
+  output_contract: partial
+  audit_log_fsm: partial

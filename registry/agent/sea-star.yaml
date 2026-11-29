@@ -1,0 +1,36 @@
+id: sea-star
+name: Sea-Star
+category: agent
+subcategory: vault-agent
+repo_url: https://github.com/Roqett/Sea-Star
+license: MIT
+primary_language: Swift
+tagline: Local-model agent using an Obsidian vault through CLI, menu-bar, and MCP interfaces.
+description: Sea-Star combines a local agent loop and cited Obsidian retrieval with a CLI and macOS menu-bar
+  interface. It acts as both an MCP server and client, allowing an existing host to consume its tools
+  and the agent to use additional servers.
+maturity: alpha
+maintainer:
+  type: individual
+  name: Roqett
+origin_country: null
+model_agnostic_score: 4
+sovereignty_notes: The README explicitly names local OpenAI-compatible backends such as Ollama and vLLM,
+  supporting score 4. Its stated no-telemetry default is not an independent egress audit. Connected MCP
+  tools, model downloads, and any non-local endpoint can change the deployment's data boundary.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- ollama
+- vllm
+- entoli
+education_resources:
+- title: Sea-Star - primary documentation
+  url: https://github.com/Roqett/Sea-Star/blob/708d3ed15399cfc0bcdf01c345199cca29c25c32/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-09-22; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 708d3ed15399cfc0bcdf01c345199cca29c25c32. README: https://github.com/Roqett/Sea-Star/blob/708d3ed15399cfc0bcdf01c345199cca29c25c32/README.md;
+  LICENSE: https://github.com/Roqett/Sea-Star/blob/708d3ed15399cfc0bcdf01c345199cca29c25c32/LICENSE. See
+  scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

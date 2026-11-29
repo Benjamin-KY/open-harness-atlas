@@ -5,6 +5,11 @@
   "last_commit_at": "2026-06-12T08:50:47Z",
   "latest_release": "v1.24.1",
   "license_spdx": "Apache-2.0",
+  "metadata_fetch_failure": {
+    "checked_at": "2026-11-29T23:21:45Z",
+    "reason": "GitHub repository metadata lookup failed; historical snapshots retained.",
+    "repo_url": "https://github.com/hadihonarvar/flock"
+  },
   "refreshed_at": "2026-06-14T02:06:20Z",
   "stars": 43
 }

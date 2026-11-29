@@ -1,0 +1,42 @@
+id: aws-agentic-governance-platform
+name: Agentic Governance Platform (AWS sample)
+category: governance
+subcategory: cloud-agent-control-plane
+repo_url: https://github.com/aws-samples/sample-agentic-governance-platform
+license: Apache-2.0
+primary_language: Python
+tagline: AWS-native agent control plane with Entra identity and Cedar tool policy.
+description: This AWS sample integrates agent registration, identity, access, fine-grained tool policy,
+  observation, and cost controls. The current deployment binds AWS services to Microsoft Entra ID rather
+  than providing a vendor-neutral on-premises identity stack.
+maturity: alpha
+maintainer:
+  type: community
+  name: aws-samples
+origin_country: null
+model_agnostic_score: 5
+sovereignty_notes: The deterministic agent and tool policy surface is independent of the generating model,
+  supporting score 5 on that axis only. AWS and the currently supported Entra identity provider remain
+  infrastructure dependencies. Self-hosting in an operator's cloud account is not offline operation or
+  independence from those vendors.
+harness_paradigm_alignment: partial
+deployment_posture: cloud-first
+adjacent_to:
+- agentgate
+- oati
+education_resources:
+- title: Agentic Governance Platform (AWS sample) - primary documentation
+  url: https://github.com/aws-samples/sample-agentic-governance-platform/blob/0efa225dcf91ddc3a1ba46aa22a24676039af4e3/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-08-05; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 0efa225dcf91ddc3a1ba46aa22a24676039af4e3. README: https://github.com/aws-samples/sample-agentic-governance-platform/blob/0efa225dcf91ddc3a1ba46aa22a24676039af4e3/README.md;
+  LICENSE: https://github.com/aws-samples/sample-agentic-governance-platform/blob/0efa225dcf91ddc3a1ba46aa22a24676039af4e3/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'
+five_component_coverage:
+  policy_router: partial
+  source_authority: none
+  prompt_composer: none
+  output_contract: none
+  audit_log_fsm: partial

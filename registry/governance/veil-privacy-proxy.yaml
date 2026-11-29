@@ -1,0 +1,42 @@
+id: veil-privacy-proxy
+name: veil
+category: governance
+subcategory: privacy-proxy
+repo_url: https://github.com/lemonadesaltbagel/veil
+license: Apache-2.0
+primary_language: Python
+tagline: Local pseudonymization proxy for coding-agent requests and tool results.
+description: veil replaces identifying values before forwarding coding-agent requests and restores permitted
+  values for local tool use. Its encrypted vault and protocol adapters are privacy controls around a configured
+  upstream model, not a replacement inference runtime.
+maturity: alpha
+maintainer:
+  type: individual
+  name: lemonadesaltbagel
+origin_country: null
+model_agnostic_score: 2
+sovereignty_notes: Score 2 reflects the documented hosted Anthropic, OpenAI, and cloud-provider integrations;
+  a local-weights deployment was not established in this review. The host and local transcripts retain
+  real data. Cloud adapter checks against fake upstreams are not live-cloud assurance, and redaction is
+  not guaranteed anonymity.
+harness_paradigm_alignment: partial
+deployment_posture: hybrid
+adjacent_to:
+- spring-ai-privacy-guardrails
+- deepseek-harness
+education_resources:
+- title: veil - primary documentation
+  url: https://github.com/lemonadesaltbagel/veil/blob/d4476c4975b118a1c8f1c15610f109f9455f793b/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-10-21; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit d4476c4975b118a1c8f1c15610f109f9455f793b. README: https://github.com/lemonadesaltbagel/veil/blob/d4476c4975b118a1c8f1c15610f109f9455f793b/README.md;
+  LICENSE: https://github.com/lemonadesaltbagel/veil/blob/d4476c4975b118a1c8f1c15610f109f9455f793b/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'
+five_component_coverage:
+  policy_router: partial
+  source_authority: none
+  prompt_composer: none
+  output_contract: partial
+  audit_log_fsm: none

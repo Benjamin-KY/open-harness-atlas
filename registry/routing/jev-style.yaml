@@ -1,0 +1,36 @@
+id: jev-style
+name: Jev-Style
+category: routing
+subcategory: local-decision-models
+repo_url: https://github.com/lawrence3699/jev-style
+license: Apache-2.0
+primary_language: Python
+tagline: Local typed-decision models and serving tools for model and action routing.
+description: Jev-Style exposes calibrated option probabilities from small decision models through local
+  servers, a CLI, and MCP tools. It can support routing and approval workflows without treating a free-form
+  generated answer as a policy decision.
+maturity: alpha
+maintainer:
+  type: individual
+  name: lawrence3699
+origin_country: null
+model_agnostic_score: 3
+sovereignty_notes: The documented MLX and PyTorch local model paths support score 3. A bare installation
+  supplies a client and fake engine, not working inference; model extras and downloads are prerequisites.
+  Model-based approval remains probabilistic and must not override deterministic authorization rules.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- hiroute
+- autojev
+- ollama
+education_resources:
+- title: Jev-Style - primary documentation
+  url: https://github.com/lawrence3699/jev-style/blob/f4708785250788f4afd99e43ce77934f2fc7e2f7/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-09-25; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit f4708785250788f4afd99e43ce77934f2fc7e2f7. README: https://github.com/lawrence3699/jev-style/blob/f4708785250788f4afd99e43ce77934f2fc7e2f7/README.md;
+  LICENSE: https://github.com/lawrence3699/jev-style/blob/f4708785250788f4afd99e43ce77934f2fc7e2f7/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

@@ -1,0 +1,34 @@
+id: anymodelbot
+name: AnyModelBot
+category: agent
+subcategory: desktop-teams
+repo_url: https://github.com/modelflare-ai/AnyModelBot
+license: MIT
+primary_language: Python
+tagline: Local desktop bot teams using configurable commercial model services.
+description: AnyModelBot runs desktop bot teams with local SQLite state and operator-managed credentials.
+  The reviewed provider matrix offers direct commercial APIs or the Modelflare service.
+maturity: alpha
+maintainer:
+  type: community
+  name: modelflare-ai
+origin_country: null
+model_agnostic_score: 2
+sovereignty_notes: Score 2 reflects the documented commercial provider choices; no local-weights backend
+  was verified. Local persistence and a desktop executable do not make hosted inference sovereign or offline.
+  Review direct-provider and gateway data handling separately.
+harness_paradigm_alignment: partial
+deployment_posture: hybrid
+adjacent_to:
+- openmausbot
+- dsh-desktop
+education_resources:
+- title: AnyModelBot - primary documentation
+  url: https://github.com/modelflare-ai/AnyModelBot/blob/06b05e2627675c2347735f4d477583301787ae08/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-10-27; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 06b05e2627675c2347735f4d477583301787ae08. README: https://github.com/modelflare-ai/AnyModelBot/blob/06b05e2627675c2347735f4d477583301787ae08/README.md;
+  LICENSE: https://github.com/modelflare-ai/AnyModelBot/blob/06b05e2627675c2347735f4d477583301787ae08/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

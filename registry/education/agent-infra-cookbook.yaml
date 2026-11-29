@@ -1,0 +1,36 @@
+id: agent-infra-cookbook
+name: Agent Infra Cookbook
+category: education
+subcategory: runtime-construction
+repo_url: https://github.com/fishmingyu/agent-infra-cookbook
+license: MIT
+primary_language: Python
+tagline: Layer-by-layer agent infrastructure lessons with runnable standard-library code.
+description: Agent Infra Cookbook builds HTTP model calls, streaming, tools, agent loops, sessions, compaction,
+  sandboxes, subagents, MCP, and durable runs in small Python chapters. Examples and tests make infrastructure
+  mechanisms inspectable.
+maturity: alpha
+maintainer:
+  type: individual
+  name: fishmingyu
+origin_country: null
+model_agnostic_score: 4
+sovereignty_notes: OPENROUTER_BASE_URL selects another Chat Completions endpoint, supporting score 4 for
+  the documented configurable client path. Scripted offline examples are not model inference. Live lessons
+  and optional tools need separately configured credentials, local endpoints, and sandbox review.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- dsh-from-scratch
+- pydanticai
+- langgraph
+education_resources:
+- title: Agent Infra Cookbook - primary documentation
+  url: https://github.com/fishmingyu/agent-infra-cookbook/blob/581fc293ffd35d18993d05ee22b8c01ebaeebc4a/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-10-07; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 581fc293ffd35d18993d05ee22b8c01ebaeebc4a. README: https://github.com/fishmingyu/agent-infra-cookbook/blob/581fc293ffd35d18993d05ee22b8c01ebaeebc4a/README.md;
+  LICENSE: https://github.com/fishmingyu/agent-infra-cookbook/blob/581fc293ffd35d18993d05ee22b8c01ebaeebc4a/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

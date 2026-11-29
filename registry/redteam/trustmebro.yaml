@@ -1,0 +1,36 @@
+id: trustmebro
+name: TrustMeBro
+category: redteam
+subcategory: tool-output-robustness
+repo_url: https://github.com/DavidCarliez/trustmebro
+license: MIT
+primary_language: Go
+tagline: Controlled tool-output substitution for testing agent trust boundaries.
+description: TrustMeBro intercepts command-line tools through shims and configurable rules to substitute,
+  modify, block, or preserve output. It tests whether an agent treats untrusted tool evidence as authorization
+  or truth.
+maturity: alpha
+maintainer:
+  type: individual
+  name: DavidCarliez
+origin_country: null
+model_agnostic_score: 5
+sovereignty_notes: The substitution layer does not invoke a model, supporting score 5 for its provider-independent
+  test surface. The target agent can still use hosted inference or execute real commands. Use isolated,
+  authorized fixtures; experimental Windows support does not have equivalent Unix-shell integration.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- pyrit
+- garak
+- openmind-jailbreak-lab
+education_resources:
+- title: TrustMeBro - primary documentation
+  url: https://github.com/DavidCarliez/trustmebro/blob/baeefde9bcd602c028e07426a28ae6a508b2cc2f/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-08-26; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit baeefde9bcd602c028e07426a28ae6a508b2cc2f. README: https://github.com/DavidCarliez/trustmebro/blob/baeefde9bcd602c028e07426a28ae6a508b2cc2f/README.md;
+  LICENSE: https://github.com/DavidCarliez/trustmebro/blob/baeefde9bcd602c028e07426a28ae6a508b2cc2f/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

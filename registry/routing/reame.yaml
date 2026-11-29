@@ -1,0 +1,36 @@
+id: reame
+name: Reame
+category: routing
+subcategory: cpu-model-serving
+repo_url: https://github.com/swellweb/reame
+license: MIT
+primary_language: C++
+tagline: CPU model server combining ternary inference with a llama.cpp execution path.
+description: Reame serves language models on ordinary CPUs through a compatible API. Its nucleo engine
+  handles selected ternary models while a llama.cpp path handles conventional GGUF models.
+maturity: alpha
+maintainer:
+  type: individual
+  name: swellweb
+origin_country: null
+model_agnostic_score: 3
+sovereignty_notes: Score 3 reflects documented local-weight execution, not universal model support or
+  identical commercial-provider behavior. Downloaded weights and conversion artifacts need their own license
+  and integrity checks. Cloud demo hosting is separate from running the source on operator-controlled
+  hardware.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- llama-cpp
+- ghost-infer
+- ollama
+education_resources:
+- title: Reame - primary documentation
+  url: https://github.com/swellweb/reame/blob/4f0da5e112d14e8aba81fa3200ef8b0933202367/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-07-06; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 4f0da5e112d14e8aba81fa3200ef8b0933202367. README: https://github.com/swellweb/reame/blob/4f0da5e112d14e8aba81fa3200ef8b0933202367/README.md;
+  LICENSE: https://github.com/swellweb/reame/blob/4f0da5e112d14e8aba81fa3200ef8b0933202367/LICENSE. See
+  scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

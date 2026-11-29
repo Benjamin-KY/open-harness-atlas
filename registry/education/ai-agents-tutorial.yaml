@@ -1,0 +1,35 @@
+id: ai-agents-tutorial
+name: AI Agents Tutorial
+category: education
+subcategory: agent-concepts
+repo_url: https://github.com/amitshekhariitbhu/ai-agents-tutorial
+license: Apache-2.0
+primary_language: Markdown
+tagline: Free lessons on function calling, agent loops, orchestration, and evaluation.
+description: AI Agents Tutorial collects introductory agent lessons and free linked reading or videos
+  covering function calling, agent loops, multi-agent systems, and evaluation. It is a conceptual learning
+  resource, not a standalone executable framework.
+maturity: alpha
+maintainer:
+  type: individual
+  name: amitshekhariitbhu
+origin_country: null
+model_agnostic_score: 5
+sovereignty_notes: Score 5 describes provider-neutral conceptual material with no runtime dependency;
+  it does not assert tested local inference. The repository's documentation license is separate from the
+  terms of linked videos and articles. Reading the material requires no paid course purchase.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- agent-infra-cookbook
+- dsh-from-scratch
+education_resources:
+- title: AI Agents Tutorial - primary documentation
+  url: https://github.com/amitshekhariitbhu/ai-agents-tutorial/blob/23c481aa66612c079efa48503b490d58e94f4d88/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-07-02; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 23c481aa66612c079efa48503b490d58e94f4d88. README: https://github.com/amitshekhariitbhu/ai-agents-tutorial/blob/23c481aa66612c079efa48503b490d58e94f4d88/README.md;
+  LICENSE: https://github.com/amitshekhariitbhu/ai-agents-tutorial/blob/23c481aa66612c079efa48503b490d58e94f4d88/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

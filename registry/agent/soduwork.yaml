@@ -1,0 +1,35 @@
+id: soduwork
+name: SoduWork
+category: agent
+subcategory: human-review-workflow
+repo_url: https://github.com/mdiri-ai/SoduWork
+license: MIT
+primary_language: JavaScript
+tagline: Self-hosted multi-harness work management with human sign-off.
+description: SoduWork manages requests through agent execution, review, and human sign-off. Its public
+  beta connects several coding runtimes and supplies a team-oriented interface for inspecting work before
+  approval.
+maturity: beta
+maintainer:
+  type: community
+  name: mdiri-ai
+origin_country: null
+model_agnostic_score: 4
+sovereignty_notes: The primary documentation names local models and custom chat endpoints, supporting
+  score 4. Each connected harness still owns part of the execution boundary; provider settings, tool permissions,
+  plugins, and any external team integration must be reviewed independently.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- deepseek-harness
+- langgraph
+education_resources:
+- title: SoduWork - primary documentation
+  url: https://github.com/mdiri-ai/SoduWork/blob/3fc9e6ef16a1c80f7c37c41f4d6939f03db568b7/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-10-29; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 3fc9e6ef16a1c80f7c37c41f4d6939f03db568b7. README: https://github.com/mdiri-ai/SoduWork/blob/3fc9e6ef16a1c80f7c37c41f4d6939f03db568b7/README.md;
+  LICENSE: https://github.com/mdiri-ai/SoduWork/blob/3fc9e6ef16a1c80f7c37c41f4d6939f03db568b7/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

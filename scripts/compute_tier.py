@@ -372,7 +372,7 @@ def compute_all() -> dict[str, str]:
     out: dict[str, str] = {}
     for entry_id, _ in _iter_entries():
         sidecar = _load_sidecar(entry_id)
-        if not sidecar:
+        if not sidecar or sidecar.get("metadata_fetch_failure"):
             out[entry_id] = TIER_UNKNOWN
             continue
         # Support both flat (current) and snapshotted (post-Phase-3d) shapes.

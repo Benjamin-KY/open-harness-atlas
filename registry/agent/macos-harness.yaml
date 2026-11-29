@@ -1,0 +1,35 @@
+id: macos-harness
+name: macOS Harness
+category: agent
+subcategory: desktop-tools
+repo_url: https://github.com/browser-use/macos-harness
+license: MIT
+primary_language: Python
+tagline: Command-line macOS application controls for existing agent runtimes.
+description: macOS Harness exposes application-control tools through a CLI for use by Claude, Codex, Pi,
+  OpenCode, and other hosts. It supplies device interaction, not its own language-model inference or an
+  independent agent loop.
+maturity: alpha
+maintainer:
+  type: community
+  name: browser-use
+origin_country: null
+model_agnostic_score: 5
+sovereignty_notes: Score 5 describes the model-independent tool interface, not a tested model backend.
+  The project is experimental and requires macOS permissions. Telemetry is enabled by default with a documented
+  disable command; review that setting and any tool-initiated network access before offline use.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- phone-harness
+- browser-use
+education_resources:
+- title: macOS Harness - primary documentation
+  url: https://github.com/browser-use/macos-harness/blob/43d9edf8286153482348b15f7d8c22d9e38f6c6b/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-08-17; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 43d9edf8286153482348b15f7d8c22d9e38f6c6b. README: https://github.com/browser-use/macos-harness/blob/43d9edf8286153482348b15f7d8c22d9e38f6c6b/README.md;
+  LICENSE: https://github.com/browser-use/macos-harness/blob/43d9edf8286153482348b15f7d8c22d9e38f6c6b/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

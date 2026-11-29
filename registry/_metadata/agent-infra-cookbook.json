@@ -1,0 +1,14 @@
+{
+  "created_at": "2026-10-07T01:29:03Z",
+  "default_branch": "main",
+  "snapshots": [
+    {
+      "archived": false,
+      "last_commit_at": "2026-11-29T03:15:01Z",
+      "latest_release": null,
+      "license_spdx": "MIT",
+      "refreshed_at": "2026-11-29T22:54:43Z",
+      "stars": 9
+    }
+  ]
+}

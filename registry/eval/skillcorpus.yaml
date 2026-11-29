@@ -1,0 +1,35 @@
+id: skillcorpus
+name: SkillCorpus
+category: eval
+subcategory: skill-corpus-evaluation
+repo_url: https://github.com/EverMind-AI/SkillCorpus
+license: Apache-2.0
+primary_language: Python
+tagline: Skill corpus curation, retrieval, evaluation, and checked export.
+description: SkillCorpus applies license and safety gates to a skill corpus, retrieves task-relevant skills,
+  and supplies evaluation and export workflows. Its local search and plugin layer are distinct from a
+  hosted skill-distribution service.
+maturity: alpha
+maintainer:
+  type: community
+  name: EverMind-AI
+origin_country: null
+model_agnostic_score: 4
+sovereignty_notes: The documentation names local vLLM endpoints and self-hostable retrieval models, supporting
+  score 4. Each skill and downloaded model still carries its own license and execution risk. Hosted SkillHub
+  is separate from the reviewed local corpus workflow.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- lm-evaluation-harness
+- deepseek-harness
+education_resources:
+- title: SkillCorpus - primary documentation
+  url: https://github.com/EverMind-AI/SkillCorpus/blob/f9099647cf7e236230f4d2949b9016bccf9bdc89/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-08-11; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit f9099647cf7e236230f4d2949b9016bccf9bdc89. README: https://github.com/EverMind-AI/SkillCorpus/blob/f9099647cf7e236230f4d2949b9016bccf9bdc89/README.md;
+  LICENSE: https://github.com/EverMind-AI/SkillCorpus/blob/f9099647cf7e236230f4d2949b9016bccf9bdc89/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

@@ -1,0 +1,43 @@
+id: agentgate
+name: AgentGate
+category: governance
+subcategory: verification-control-plane
+repo_url: https://github.com/ciceroyang/agentgate
+license: AGPL-3.0
+primary_language: JavaScript
+tagline: Agent inventory, evidence, and policy gates that preserve incomplete verification.
+description: AgentGate combines inventory and evidence management with policy and verification decisions.
+  Its local CI and runtime paths distinguish unmeasured or incomplete evidence from a clean result instead
+  of silently converting missing checks into approval.
+maturity: alpha
+maintainer:
+  type: individual
+  name: ciceroyang
+origin_country: null
+model_agnostic_score: 5
+sovereignty_notes: The deterministic policy and evidence gates do not require a model provider, supporting
+  score 5 for that control surface. A connected agent or refusal proxy can still use hosted inference.
+  Review enforcement placement and evidence provenance rather than treating a control-plane dashboard
+  as a complete sandbox.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- cage
+- tracekit
+- sovereign-harness-guard
+education_resources:
+- title: AgentGate - primary documentation
+  url: https://github.com/ciceroyang/agentgate/blob/b7c9ee53c191ccb7296d452cdc422df6345a0848/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-09-17; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit b7c9ee53c191ccb7296d452cdc422df6345a0848. README: https://github.com/ciceroyang/agentgate/blob/b7c9ee53c191ccb7296d452cdc422df6345a0848/README.md;
+  LICENSE: https://github.com/ciceroyang/agentgate/blob/b7c9ee53c191ccb7296d452cdc422df6345a0848/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'
+five_component_coverage:
+  policy_router: partial
+  source_authority: none
+  prompt_composer: none
+  output_contract: partial
+  audit_log_fsm: partial

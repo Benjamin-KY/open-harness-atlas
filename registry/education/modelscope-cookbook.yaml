@@ -1,0 +1,36 @@
+id: modelscope-cookbook
+name: ModelScope Cookbook
+category: education
+subcategory: local-model-application-cookbook
+repo_url: https://github.com/modelscope/ms-cookbook
+license: Apache-2.0
+primary_language: HTML
+tagline: Free model selection, local inference, evaluation, and agent-application lessons.
+description: ModelScope Cookbook connects model selection, deployment, data preparation, fine-tuning,
+  evaluation, and applications through readable chapters. Agent, RAG, and edge examples complement its
+  local-inference learning path.
+maturity: alpha
+maintainer:
+  type: community
+  name: modelscope
+origin_country: null
+model_agnostic_score: 3
+sovereignty_notes: The README names Ollama and local inference, supporting score 3 for those lessons.
+  The reading site runs locally, but individual examples have separate model, compute, credential, and
+  license requirements. Free documentation is not a promise that every hosted example is cost-free.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- ollama
+- lm-evaluation-harness
+- sovereign-ai-harness-guide
+education_resources:
+- title: ModelScope Cookbook - primary documentation
+  url: https://github.com/modelscope/ms-cookbook/blob/d68f1fd3717f46515b74ecf2eaa65a59a8da2fd5/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-09-11; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit d68f1fd3717f46515b74ecf2eaa65a59a8da2fd5. README: https://github.com/modelscope/ms-cookbook/blob/d68f1fd3717f46515b74ecf2eaa65a59a8da2fd5/README.md;
+  LICENSE: https://github.com/modelscope/ms-cookbook/blob/d68f1fd3717f46515b74ecf2eaa65a59a8da2fd5/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

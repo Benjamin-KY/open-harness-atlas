@@ -5,6 +5,11 @@
   "last_commit_at": "2026-06-13T14:19:56Z",
   "latest_release": null,
   "license_spdx": "Apache-2.0",
+  "metadata_fetch_failure": {
+    "checked_at": "2026-11-29T23:21:36Z",
+    "reason": "GitHub repository metadata lookup failed; historical snapshots retained.",
+    "repo_url": "https://github.com/Albako/multiagent-ai-evaluator"
+  },
   "refreshed_at": "2026-06-14T01:59:08Z",
   "stars": 0
 }

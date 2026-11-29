@@ -1,0 +1,36 @@
+id: dsh-jailbreak
+name: DSH Jailbreak
+category: redteam
+subcategory: host-integrated-test-campaigns
+repo_url: https://github.com/xqpsec/dsh-jailbreak
+license: AGPL-3.0
+primary_language: JavaScript
+tagline: DeepSeek Harness plugin for bounded guardrail campaigns and result export.
+description: DSH Jailbreak supplies host-integrated adversarial testing, bounded campaign configuration,
+  scoring, traces, and exports. An independently licensed gate component is distinct from the main plugin
+  and from the configured host's security controls.
+maturity: alpha
+maintainer:
+  type: individual
+  name: xqpsec
+origin_country: null
+model_agnostic_score: 4
+sovereignty_notes: Primary documentation names host, compatible API, and Ollama backends, supporting score
+  4. Offline prompt generation is not a real-model evaluation. The beta enforcement gate defaults off;
+  its presence must not be presented as active policy enforcement or authorization to test external systems.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- deepseek-harness
+- dsh-workflows
+- openmind-jailbreak-lab
+education_resources:
+- title: DSH Jailbreak - primary documentation
+  url: https://github.com/xqpsec/dsh-jailbreak/blob/daca8adabe36b573ab719c4a253ab24aeb61d7c8/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-10-28; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit daca8adabe36b573ab719c4a253ab24aeb61d7c8. README: https://github.com/xqpsec/dsh-jailbreak/blob/daca8adabe36b573ab719c4a253ab24aeb61d7c8/README.md;
+  LICENSE: https://github.com/xqpsec/dsh-jailbreak/blob/daca8adabe36b573ab719c4a253ab24aeb61d7c8/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

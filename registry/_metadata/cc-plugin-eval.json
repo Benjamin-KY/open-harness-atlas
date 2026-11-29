@@ -5,6 +5,11 @@
   "last_commit_at": "2026-06-09T07:07:31Z",
   "latest_release": "v0.4.0",
   "license_spdx": "MIT",
+  "metadata_fetch_failure": {
+    "checked_at": "2026-11-29T23:21:32Z",
+    "reason": "GitHub repository metadata lookup failed; historical snapshots retained.",
+    "repo_url": "https://github.com/sjnims/cc-plugin-eval"
+  },
   "refreshed_at": "2026-06-14T01:56:58Z",
   "stars": 20
 }

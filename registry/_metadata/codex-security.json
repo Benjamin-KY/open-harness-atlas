@@ -1,0 +1,14 @@
+{
+  "created_at": "2026-07-13T22:00:13Z",
+  "default_branch": "main",
+  "snapshots": [
+    {
+      "archived": false,
+      "last_commit_at": "2026-11-28T16:22:41Z",
+      "latest_release": "npm-v0.11.0",
+      "license_spdx": "Apache-2.0",
+      "refreshed_at": "2026-11-29T22:54:16Z",
+      "stars": 14480
+    }
+  ]
+}

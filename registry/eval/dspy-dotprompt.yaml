@@ -1,0 +1,36 @@
+id: dspy-dotprompt
+name: dspy-dotprompt
+category: eval
+subcategory: prompt-program-evaluation
+repo_url: https://github.com/AHMADALIPARR/sovereign-snapkitty
+license: Apache-2.0
+primary_language: Python
+tagline: Prompt-program execution and scoring with explicit local and hosted model clients.
+description: dspy-dotprompt defines prompt programs through dotprompt files and a DSPy-style signature
+  interface, then runs, scores, and records them over datasets. Hooks and structured input/output schemas
+  accompany the evaluator.
+maturity: alpha
+maintainer:
+  type: individual
+  name: AHMADALIPARR
+origin_country: null
+model_agnostic_score: 3
+sovereignty_notes: The documented OllamaLM and OpenAILM implementations support score 3. FakeLM demonstrations
+  are offline fixtures, not proof of local-model performance. The project's own storage and key-custody
+  claims need deployment review; catalogue inclusion does not validate an air-gap claim.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- dspy
+- lm-evaluation-harness
+- ollama
+education_resources:
+- title: dspy-dotprompt - primary documentation
+  url: https://github.com/AHMADALIPARR/sovereign-snapkitty/blob/7a63c82a25f566fecd4c4c23a87fd71b390265a7/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-11-19; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 7a63c82a25f566fecd4c4c23a87fd71b390265a7. README: https://github.com/AHMADALIPARR/sovereign-snapkitty/blob/7a63c82a25f566fecd4c4c23a87fd71b390265a7/README.md;
+  LICENSE: https://github.com/AHMADALIPARR/sovereign-snapkitty/blob/7a63c82a25f566fecd4c4c23a87fd71b390265a7/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

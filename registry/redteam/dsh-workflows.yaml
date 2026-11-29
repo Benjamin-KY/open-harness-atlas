@@ -1,0 +1,35 @@
+id: dsh-workflows
+name: DSH Workflows
+category: redteam
+subcategory: reusable-test-workflows
+repo_url: https://github.com/Minglink/dsh-workflows
+license: MIT
+primary_language: Python
+tagline: Reusable DeepSeek Harness workflow bundles for controlled testing and analysis.
+description: DSH Workflows distributes runnable workflow bundles for a DeepSeek Harness workflow plugin.
+  The repository includes structural validation and research notes; it is a workflow collection, not a
+  standalone model or sandbox.
+maturity: alpha
+maintainer:
+  type: individual
+  name: Minglink
+origin_country: null
+model_agnostic_score: 4
+sovereignty_notes: Inference portability comes from the underlying DeepSeek Harness's configurable local-compatible
+  providers, supporting score 4 for that supported host path. Required plugins and their permissions must
+  be installed and reviewed separately. Static checks without an API key are not live-model assurance.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- deepseek-harness
+- dsh-jailbreak
+education_resources:
+- title: DSH Workflows - primary documentation
+  url: https://github.com/Minglink/dsh-workflows/blob/37f03515af9dae43cffed84c09a2d9d065a61ad5/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-11-01; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 37f03515af9dae43cffed84c09a2d9d065a61ad5. README: https://github.com/Minglink/dsh-workflows/blob/37f03515af9dae43cffed84c09a2d9d065a61ad5/README.md;
+  LICENSE: https://github.com/Minglink/dsh-workflows/blob/37f03515af9dae43cffed84c09a2d9d065a61ad5/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

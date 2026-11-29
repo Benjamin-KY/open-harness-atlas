@@ -1,0 +1,42 @@
+id: state-harness
+name: StateHarness
+category: governance
+subcategory: state-ledger-verification
+repo_url: https://github.com/Ydeva1999/state-harness
+license: MIT
+primary_language: Python
+tagline: Local scaffolding, hash-state tracking, and deterministic scorecard verification.
+description: StateHarness provides Python CLI utilities for scaffolding task state, detecting unchanged
+  artifacts, checking scorecard arithmetic and source references, and creating snapshots. Its host instruction
+  packs are separate from the executable verification utilities.
+maturity: alpha
+maintainer:
+  type: individual
+  name: Ydeva1999
+origin_country: null
+model_agnostic_score: 5
+sovereignty_notes: The local utilities do not call a model, supporting score 5 for that interface. A file
+  hash indicates unchanged content, not semantic correctness. Prompt-level host rules are not an implemented
+  sandbox, and a snapshot's existence does not establish a tested restore path.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- sovereign-harness-guard
+- agentgate
+- dotmaps
+education_resources:
+- title: StateHarness - primary documentation
+  url: https://github.com/Ydeva1999/state-harness/blob/7122034853ff7cf0a3b28704b0996cbad4860dfe/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-11-11; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 7122034853ff7cf0a3b28704b0996cbad4860dfe. README: https://github.com/Ydeva1999/state-harness/blob/7122034853ff7cf0a3b28704b0996cbad4860dfe/README.md;
+  LICENSE: https://github.com/Ydeva1999/state-harness/blob/7122034853ff7cf0a3b28704b0996cbad4860dfe/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'
+five_component_coverage:
+  policy_router: none
+  source_authority: partial
+  prompt_composer: partial
+  output_contract: partial
+  audit_log_fsm: partial

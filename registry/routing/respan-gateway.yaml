@@ -1,0 +1,37 @@
+id: respan-gateway
+name: Respan Gateway
+category: routing
+subcategory: multimodal-provider-gateway
+repo_url: https://github.com/respanai/respan-gateway
+license: Apache-2.0
+primary_language: Rust
+tagline: Rust provider gateway with protocol translation, fallback, and server-side tools.
+description: Respan Gateway translates model API protocols, applies retries and fallbacks, and can run
+  server-side tools. A single binary and configuration file connect chat and other supported modalities
+  to their selected upstream services.
+maturity: alpha
+maintainer:
+  type: community
+  name: respanai
+origin_country: null
+model_agnostic_score: 4
+sovereignty_notes: The README explicitly configures local vLLM or LM Studio endpoints, supporting score
+  4. The web UI records requests locally, while a Respan key enables external tracing. Server-side tools,
+  hosted fallbacks, and modalities unavailable on the local backend require separate egress and compatibility
+  checks.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- litellm
+- antirion
+- autojev
+education_resources:
+- title: Respan Gateway - primary documentation
+  url: https://github.com/respanai/respan-gateway/blob/31a5ccfeac6d4ff81fea2062f184199c61acf1e8/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-09-25; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 31a5ccfeac6d4ff81fea2062f184199c61acf1e8. README: https://github.com/respanai/respan-gateway/blob/31a5ccfeac6d4ff81fea2062f184199c61acf1e8/README.md;
+  LICENSE: https://github.com/respanai/respan-gateway/blob/31a5ccfeac6d4ff81fea2062f184199c61acf1e8/LICENSE-APACHE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

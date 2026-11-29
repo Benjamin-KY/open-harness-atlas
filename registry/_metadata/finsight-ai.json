@@ -5,6 +5,11 @@
   "last_commit_at": "2026-05-26T01:39:47Z",
   "latest_release": null,
   "license_spdx": "MIT",
+  "metadata_fetch_failure": {
+    "checked_at": "2026-11-29T23:21:30Z",
+    "reason": "GitHub repository metadata lookup failed; historical snapshots retained.",
+    "repo_url": "https://github.com/juanjuandog/FinSight-AI"
+  },
   "refreshed_at": "2026-06-14T01:57:39Z",
   "stars": 1159
 }

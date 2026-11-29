@@ -1,0 +1,43 @@
+id: agent-policy-fabric
+name: Agent Policy Fabric
+category: governance
+subcategory: signed-egress-policy
+repo_url: https://github.com/NVIDIA/agent-policy-fabric
+license: Apache-2.0
+primary_language: Rust
+tagline: Signed policy bundles for agent admission and per-action egress decisions.
+description: Agent Policy Fabric compiles, signs, distributes, and evaluates enterprise agent policies.
+  Its current OpenShell integration combines sandbox admission policy with content and context decisions
+  on the action path.
+maturity: alpha
+maintainer:
+  type: community
+  name: NVIDIA
+origin_country: null
+model_agnostic_score: 5
+sovereignty_notes: Policy evaluation is model-independent and the documented hot path requires no cloud
+  round-trip, supporting score 5 for that interface. Bundle distribution, signing keys, sandbox integration,
+  and unsupported execution environments remain operational boundaries. An integration description is
+  not proof that every possible egress path is mediated.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- cage
+- aura
+- tracekit
+education_resources:
+- title: Agent Policy Fabric - primary documentation
+  url: https://github.com/NVIDIA/agent-policy-fabric/blob/5bc7544054b2f23c9fce9c477b2f2bef4d61a18f/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-10-07; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 5bc7544054b2f23c9fce9c477b2f2bef4d61a18f. README: https://github.com/NVIDIA/agent-policy-fabric/blob/5bc7544054b2f23c9fce9c477b2f2bef4d61a18f/README.md;
+  LICENSE: https://github.com/NVIDIA/agent-policy-fabric/blob/5bc7544054b2f23c9fce9c477b2f2bef4d61a18f/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'
+five_component_coverage:
+  policy_router: partial
+  source_authority: none
+  prompt_composer: none
+  output_contract: partial
+  audit_log_fsm: none

@@ -1,0 +1,36 @@
+id: sageroute
+name: SageRoute
+category: routing
+subcategory: trajectory-aware-routing
+repo_url: https://github.com/codejunkie99/sageroute
+license: MIT
+primary_language: TypeScript
+tagline: Trajectory-aware proxy that escalates model selection from observed agent behavior.
+description: SageRoute observes tool calls, failures, loops, progress, and spending in incoming agent
+  requests. A decision service recommends continuing, switching models, restarting context, or requesting
+  human intervention.
+maturity: alpha
+maintainer:
+  type: individual
+  name: codejunkie99
+origin_country: null
+model_agnostic_score: 2
+sovereignty_notes: The reviewed hosted OpenAI and Anthropic paths support score 2. Levanto Sage receives
+  decision evidence, so a local proxy does not establish an offline routing stack. Subscription credentials
+  are not general API keys, and request-history disclosure to the decision service needs explicit review.
+harness_paradigm_alignment: partial
+deployment_posture: hybrid
+adjacent_to:
+- hiroute
+- autojev
+- litellm
+education_resources:
+- title: SageRoute - primary documentation
+  url: https://github.com/codejunkie99/sageroute/blob/cb07ce404e78780465db2fa6c59c60daa1864757/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-07-27; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit cb07ce404e78780465db2fa6c59c60daa1864757. README: https://github.com/codejunkie99/sageroute/blob/cb07ce404e78780465db2fa6c59c60daa1864757/README.md;
+  LICENSE: https://github.com/codejunkie99/sageroute/blob/cb07ce404e78780465db2fa6c59c60daa1864757/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

@@ -1,0 +1,36 @@
+id: autojev
+name: AutoJev
+category: routing
+subcategory: desktop-model-gateway
+repo_url: https://github.com/thinkany-ai/autojev
+license: MIT
+primary_language: Rust
+tagline: Desktop model gateway with endpoint configuration, affinity, and routing fallbacks.
+description: AutoJev manages providers, models, costs, protocol conversion, and routing behind a local
+  agent endpoint. Session affinity, cooldowns, failover, and a debugging interface make decisions inspectable.
+maturity: alpha
+maintainer:
+  type: community
+  name: thinkany-ai
+origin_country: null
+model_agnostic_score: 4
+sovereignty_notes: Compatible API endpoints are configurable, supporting score 4 rather than identical
+  cross-protocol behavior. Hosted OpenRouter Jev selection has a local routing fallback. Update checks,
+  request logs, imported credentials, and any enabled hosted provider remain separate network and custody
+  concerns.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- hiroute
+- respan-gateway
+- sageroute
+education_resources:
+- title: AutoJev - primary documentation
+  url: https://github.com/thinkany-ai/autojev/blob/82d596fbe886dcde3a1d07e0a06351ec238c90e3/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-09-20; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 82d596fbe886dcde3a1d07e0a06351ec238c90e3. README: https://github.com/thinkany-ai/autojev/blob/82d596fbe886dcde3a1d07e0a06351ec238c90e3/README.md;
+  LICENSE: https://github.com/thinkany-ai/autojev/blob/82d596fbe886dcde3a1d07e0a06351ec238c90e3/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

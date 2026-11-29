@@ -9,6 +9,14 @@
       "license_spdx": "MIT",
       "refreshed_at": "2026-06-14T07:16:11Z",
       "stars": 1217
+    },
+    {
+      "archived": false,
+      "last_commit_at": "2026-11-24T04:10:00Z",
+      "latest_release": "python/2.0.1",
+      "license_spdx": "MIT",
+      "refreshed_at": "2026-11-29T23:12:27Z",
+      "stars": 1289
     }
   ]
 }

@@ -5,6 +5,11 @@
   "last_commit_at": "2026-06-14T01:50:15Z",
   "latest_release": "v1.38.0",
   "license_spdx": "Apache-2.0",
+  "metadata_fetch_failure": {
+    "checked_at": "2026-11-29T23:21:41Z",
+    "reason": "GitHub repository metadata lookup failed; historical snapshots retained.",
+    "repo_url": "https://github.com/Benjamin-KY/Harmless-Harnesses"
+  },
   "refreshed_at": "2026-06-14T02:01:50Z",
   "stars": 0
 }

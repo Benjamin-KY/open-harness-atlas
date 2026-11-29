@@ -6,6 +6,30 @@ follows [SemVer](https://semver.org/).
 
 ## [Unreleased]
 
+### Added - five-month discovery refresh and sovereign harness lens
+
+- Added 68 source-backed projects created within June 30-November 30, 2026;
+  the registry now has 928 entries across the existing six categories.
+- Added a sovereign guide with local-runtime, model-independent control,
+  hosted-dependency, scoped-license, educational, and publication-boundary
+  profiles. Sovereignty remains a cross-category lens, not a seventh category.
+- Extended use-case matching with deployment posture and minimum
+  model-agnostic score filters; both viewers receive nine generated lenses.
+- Added dated discovery with explicit query caps, pinned source collection,
+  safe curated materialization, and regression tests. The committed report
+  records 4,049 candidates, 87 source packs, 68 admissions, 6 exclusions,
+  13 deferrals, and 41 capped queries without claiming universal coverage.
+- Refreshed new-entry metadata and regenerated matrices, tiers, graph data,
+  layout, and front-door visuals. Existing CI and agent configuration are
+  unchanged.
+- Refreshed 774 stale baseline metadata records; 19 remained unavailable after
+  retry and are explicitly represented by the existing freshness gate.
+  Failed lookups now preserve historical snapshots, record unavailability,
+  and classify as unknown until a successful refresh; check mode stays read-only.
+- Restricted discovery and collection to verified public repositories.
+  Made generated graph SVGs timestamp-free with stable IDs and normalized
+  whitespace for reproducible, clean diffs.
+
 ## [v0.4.5] — 2026-06-16
 
 Three fixes that were already live on Pages, now tagged so the released

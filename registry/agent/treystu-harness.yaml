@@ -1,0 +1,36 @@
+id: treystu-harness
+name: Treystu Harness
+category: agent
+subcategory: verification-panel
+repo_url: https://github.com/Treystu/harness
+license: MIT
+primary_language: Python
+tagline: Cost-bounded model panels, verification gates, and scoped code-editing tools.
+description: Treystu Harness provides a Python library, CLI, and MCP server for panel-and-judge verification
+  and bounded code editing. Its autonomy ledger records model acceptance, deferral, and revocation. The
+  former Sovereign-Communication repository resolves to this canonical project.
+maturity: alpha
+maintainer:
+  type: individual
+  name: Treystu
+origin_country: null
+model_agnostic_score: 2
+sovereignty_notes: Score 2 reflects multiple hosted models through OpenRouter; the reviewed README requires
+  an OpenRouter key even for free models and does not document offline inference. Model agreement is advisory,
+  while executable verification gates are authoritative. The early release is explicitly not a sandbox
+  for untrusted verification commands.
+harness_paradigm_alignment: partial
+deployment_posture: hybrid
+adjacent_to:
+- deepseek-harness
+- langgraph
+education_resources:
+- title: Treystu Harness - primary documentation
+  url: https://github.com/Treystu/harness/blob/1713d2013930e3e34b06aa9044662ead3f420631/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-09-05; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 1713d2013930e3e34b06aa9044662ead3f420631. README: https://github.com/Treystu/harness/blob/1713d2013930e3e34b06aa9044662ead3f420631/README.md;
+  LICENSE: https://github.com/Treystu/harness/blob/1713d2013930e3e34b06aa9044662ead3f420631/LICENSE. See
+  scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

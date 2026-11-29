@@ -3,9 +3,35 @@
 This folder is the curation infrastructure used to expand the
 `open-harness-atlas` registry from 313 entries (v0.1.0 seed) to 804
 entries (v0.2.0) through **systematic GitHub topic discovery** — not
-from-memory shortlists. The current catalogue (816 entries) is the
-v0.2.0 baseline plus targeted curator-driven additions; the discovery
-pipeline below remains the canonical path for future bulk expansions.
+from-memory shortlists. The historical pipeline below documents that
+expansion; the current catalogue and recent additions are summarized in
+the root README.
+
+## Dated refresh and sovereign discovery
+
+The [November 30, 2026 refresh report](../../docs/refresh-2026-11-30.md)
+records the 68 additions, candidate inventory, query caps, primary
+sources, exclusions, and deferred reviews. The newer pipeline uses
+explicit date bounds, live registry URL deduplication, and individual
+source-backed scores rather than the historical default-score heuristic:
+
+```sh
+python -m scripts.discovery.search_window --since 2026-06-30 --until 2026-11-30 --limit 100 --stem refresh-2026-11-30
+python -m scripts.discovery.collect_evidence owner/repo --path docs/providers.md
+python -m scripts.discovery.collect_evidence --audit-public-cache
+python -m scripts.discovery.generate_refresh_2026_11_30
+```
+
+Search hits are candidates, never automatic admissions. The collector
+caches pinned source text under ignored `.tmp-discovery/`; the committed
+review manifest preserves immutable source references without redistributing
+entire upstream READMEs. The materializer is an explicit curated batch,
+not a heuristic classifier. It validates every proposed entry before writing
+and refuses to overwrite existing content that differs.
+The dated discovery and collection require public repositories, even when the
+authenticated GitHub identity can access private sources.
+
+## Historical Phase 2 pipeline
 
 The discovery pipeline is reproducible from a clean checkout:
 

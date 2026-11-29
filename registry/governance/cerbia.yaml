@@ -1,0 +1,42 @@
+id: cerbia
+name: Cerbia
+category: governance
+subcategory: composable-guardrails
+repo_url: https://github.com/InditexTech/cerbia
+license: Apache-2.0
+primary_language: Python
+tagline: Composable input and output security gates with local inspection options.
+description: Cerbia assembles loaders, preprocessing, scanners, and aggregation into input and output
+  security pipelines. Local heuristic and classifier options make it a composable inspection library rather
+  than an agent execution runtime.
+maturity: alpha
+maintainer:
+  type: community
+  name: InditexTech
+origin_country: null
+model_agnostic_score: 5
+sovereignty_notes: The guards inspect payloads independently of the generating model, supporting score
+  5 for their provider-neutral interface. Local Presidio and classifier paths still require dependencies
+  and sometimes model downloads. Optional scanners and weight licenses must be reviewed individually;
+  classifier output is not a safety certification.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- nemo-guardrails
+- guardex-ai
+education_resources:
+- title: Cerbia - primary documentation
+  url: https://github.com/InditexTech/cerbia/blob/c1a0e1a37b3768fa5f43d679c63c3b217718c0d6/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-07-16; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit c1a0e1a37b3768fa5f43d679c63c3b217718c0d6. README: https://github.com/InditexTech/cerbia/blob/c1a0e1a37b3768fa5f43d679c63c3b217718c0d6/README.md;
+  LICENSE: https://github.com/InditexTech/cerbia/blob/c1a0e1a37b3768fa5f43d679c63c3b217718c0d6/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'
+five_component_coverage:
+  policy_router: partial
+  source_authority: none
+  prompt_composer: none
+  output_contract: partial
+  audit_log_fsm: none

@@ -1,0 +1,36 @@
+id: eu-reg-copilot
+name: EU Regulation Copilot
+category: eval
+subcategory: regulatory-rag-evaluation
+repo_url: https://github.com/eddiemjm/eu-reg-copilot
+license: MIT
+primary_language: Python
+tagline: Regulatory retrieval example with citation, groundedness, and refusal evaluation.
+description: EU Regulation Copilot is a regulatory question-answering example with an evaluation harness
+  for retrieval quality, citation accuracy, groundedness, and refusals. Its model comparisons distinguish
+  hosted and local deployment modes.
+maturity: alpha
+maintainer:
+  type: individual
+  name: eddiemjm
+origin_country: null
+model_agnostic_score: 3
+sovereignty_notes: The reference clients support hosted Mistral and local Ollama, justifying score 3;
+  adding a provider requires a client class. Dataset and judge configuration still influence the evidence.
+  This is an evaluated software example, not legal advice or a certification of regulatory compliance.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- ragas
+- lm-evaluation-harness
+- ollama
+education_resources:
+- title: EU Regulation Copilot - primary documentation
+  url: https://github.com/eddiemjm/eu-reg-copilot/blob/191995375a081155bb38ecc7492be61a7fc616d0/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-10-09; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 191995375a081155bb38ecc7492be61a7fc616d0. README: https://github.com/eddiemjm/eu-reg-copilot/blob/191995375a081155bb38ecc7492be61a7fc616d0/README.md;
+  LICENSE: https://github.com/eddiemjm/eu-reg-copilot/blob/191995375a081155bb38ecc7492be61a7fc616d0/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

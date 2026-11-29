@@ -35,8 +35,9 @@ Usage:
     python scripts/refresh_metadata.py --check        # exit non-zero on drift
 
 Requires ``GITHUB_TOKEN`` in the environment for higher rate limits (60/h
-anonymous → 5000/h authenticated). On rate-limit / 4xx / 5xx the existing
-sidecar is preserved; nothing is overwritten with junk.
+anonymous → 5000/h authenticated). Failed repository lookups preserve
+historical snapshots and record unavailable metadata explicitly; a later
+successful refresh clears that marker.
 """
 
 from __future__ import annotations
@@ -143,7 +144,7 @@ def _parse_repo_url(repo_url: str) -> tuple[str, str] | None:
 
 def _fetch_one(owner: str, repo: str, token: str | None) -> dict[str, Any] | None:
     repo_meta = _gh_request(f"/repos/{owner}/{repo}", token)
-    if not repo_meta:
+    if not repo_meta or repo_meta.get("private") is not False:
         return None
     latest_release = _gh_request(f"/repos/{owner}/{repo}/releases/latest", token)
     return {
@@ -257,6 +258,7 @@ def main(argv: list[str] | None = None) -> int:
             sys.stderr.write(f"  ! unknown id: {mid}\n")
 
     drifted: list[str] = []
+    failed: list[str] = []
     for entry_id, _entry_path, data in targets:
         parsed = _parse_repo_url(data.get("repo_url", ""))
         if parsed is None:
@@ -266,7 +268,22 @@ def main(argv: list[str] | None = None) -> int:
         print(f"  + {entry_id} ({owner}/{repo})")
         fresh = _fetch_one(owner, repo, token)
         if fresh is None:
-            sys.stderr.write(f"  - {entry_id}: fetch failed, sidecar preserved\n")
+            failed.append(entry_id)
+            sys.stderr.write(f"  - {entry_id}: fetch failed, historical snapshots retained\n")
+            if not args.check:
+                sidecar_path = METADATA_DIR / f"{entry_id}.json"
+                existing = (
+                    json.loads(sidecar_path.read_text(encoding="utf-8"))
+                    if sidecar_path.exists() else {"snapshots": []}
+                )
+                if not isinstance(existing, dict):
+                    raise ValueError(f"{sidecar_path}: metadata must be an object")
+                existing["metadata_fetch_failure"] = {
+                    "checked_at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                    "repo_url": data["repo_url"],
+                    "reason": "GitHub repository metadata lookup failed; historical snapshots retained.",
+                }
+                atomic_write_text(sidecar_path, json.dumps(existing, indent=2, sort_keys=True) + "\n")
             time.sleep(args.sleep)
             continue
         sidecar_path = METADATA_DIR / f"{entry_id}.json"
@@ -290,6 +307,9 @@ def main(argv: list[str] | None = None) -> int:
         sys.stderr.write(
             f"drift detected in {len(drifted)} sidecar(s): {', '.join(sorted(drifted))}\n"
         )
+        return 1
+    if failed:
+        sys.stderr.write(f"metadata unavailable for {len(failed)} entry(s): {', '.join(sorted(failed))}\n")
         return 1
     return 0
 

@@ -1,0 +1,36 @@
+id: meta-model-cookbook
+name: Meta Model API Cookbook
+category: education
+subcategory: provider-api-cookbook
+repo_url: https://github.com/meta-models/meta-model-cookbook
+license: MIT
+primary_language: Python
+tagline: Free API, agent-pattern, and coding-tool recipes targeting the Meta Model API.
+description: This cookbook teaches API fundamentals, agent patterns, and end-to-end applications against
+  the Meta Model API. Its examples use compatible SDKs, but the documented account, endpoint, and model
+  path belong to that hosted service.
+maturity: alpha
+maintainer:
+  type: community
+  name: meta-models
+origin_country: null
+model_agnostic_score: 0
+sovereignty_notes: Score 0 describes recipes expressly targeting the Meta Model API, not a claim that
+  compatible SDK syntax proves local portability. Running the examples requires the documented account
+  and credentials. Free source and a free preview do not establish permanent free inference or sovereign
+  hosting.
+harness_paradigm_alignment: partial
+deployment_posture: api-only
+adjacent_to:
+- modelscope-cookbook
+- agent-infra-cookbook
+education_resources:
+- title: Meta Model API Cookbook - primary documentation
+  url: https://github.com/meta-models/meta-model-cookbook/blob/281239ed357edbb1ecdb9e7e055d57bad51b1075/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-07-07; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 281239ed357edbb1ecdb9e7e055d57bad51b1075. README: https://github.com/meta-models/meta-model-cookbook/blob/281239ed357edbb1ecdb9e7e055d57bad51b1075/README.md;
+  LICENSE: https://github.com/meta-models/meta-model-cookbook/blob/281239ed357edbb1ecdb9e7e055d57bad51b1075/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

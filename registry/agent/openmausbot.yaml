@@ -1,0 +1,35 @@
+id: openmausbot
+name: OpenMausBot
+category: agent
+subcategory: desktop-teams
+repo_url: https://github.com/milind-soni/OpenMausBot
+license: Apache-2.0
+primary_language: TypeScript
+tagline: Desktop workspace for coordinating teams of coding-agent bots.
+description: OpenMausBot coordinates Claude and Codex bots in a desktop workspace, with local workspaces
+  and an optional cloud computer. It focuses on the operating interface for agent teams rather than providing
+  an independent model-serving backend.
+maturity: alpha
+maintainer:
+  type: individual
+  name: milind-soni
+origin_country: null
+model_agnostic_score: 2
+sovereignty_notes: The reviewed multi-provider connections support score 2, but no local-weights inference
+  path was established. Local workspace storage is not local inference. Hosted models and optional cloud
+  computers require their own credential, egress, and retention review.
+harness_paradigm_alignment: partial
+deployment_posture: hybrid
+adjacent_to:
+- dsh-desktop
+- claude-agent-sdk
+education_resources:
+- title: OpenMausBot - primary documentation
+  url: https://github.com/milind-soni/OpenMausBot/blob/8eb147a79282c8282f10f4a7f33fc50c7ecae7dc/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-08-11; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 8eb147a79282c8282f10f4a7f33fc50c7ecae7dc. README: https://github.com/milind-soni/OpenMausBot/blob/8eb147a79282c8282f10f4a7f33fc50c7ecae7dc/README.md;
+  LICENSE: https://github.com/milind-soni/OpenMausBot/blob/8eb147a79282c8282f10f4a7f33fc50c7ecae7dc/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

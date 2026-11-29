@@ -1,0 +1,36 @@
+id: orcareplay
+name: OrcaReplay
+category: eval
+subcategory: fork-and-replay
+repo_url: https://github.com/Continuum-AI-Corp/OrcaReplay
+license: Apache-2.0
+primary_language: TypeScript
+tagline: Recorded-run replay and cross-model fork comparison for agent workflows.
+description: OrcaReplay records model interactions and supports replaying or forking a run for comparison
+  with another model. The fork-and-compare surface makes it an evaluation tool rather than only a tracing
+  service.
+maturity: alpha
+maintainer:
+  type: community
+  name: Continuum-AI-Corp
+origin_country: null
+model_agnostic_score: 2
+sovereignty_notes: The reviewed model-backed setup uses hosted routing and multiple model choices, supporting
+  score 2 rather than an unverified local-inference claim. Strict replay can avoid model calls, but recorded
+  tool calls still execute and tool sockets are outside the model proxy's egress guarantee. Loose replay
+  can contact a live model.
+harness_paradigm_alignment: partial
+deployment_posture: hybrid
+adjacent_to:
+- tracely-ai
+- harness2
+education_resources:
+- title: OrcaReplay - primary documentation
+  url: https://github.com/Continuum-AI-Corp/OrcaReplay/blob/a9178ca26af95cfd3231b8eb2da4ae11dbbd0a84/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-08-29; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit a9178ca26af95cfd3231b8eb2da4ae11dbbd0a84. README: https://github.com/Continuum-AI-Corp/OrcaReplay/blob/a9178ca26af95cfd3231b8eb2da4ae11dbbd0a84/README.md;
+  LICENSE: https://github.com/Continuum-AI-Corp/OrcaReplay/blob/a9178ca26af95cfd3231b8eb2da4ae11dbbd0a84/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

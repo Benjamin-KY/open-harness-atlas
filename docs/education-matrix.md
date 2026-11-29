@@ -6,7 +6,9 @@ This matrix shows capability axes per entry; it is **not** a ranking or leaderbo
 
 | Entry | License | Maintainer | Origin | Resources |
 |---|---|---|---|---|
+| [Agent Infra Cookbook](https://github.com/fishmingyu/agent-infra-cookbook) | MIT | fishmingyu | — | [Agent Infra Cookbook - primary documentation](https://github.com/fishmingyu/agent-infra-cookbook/blob/581fc293ffd35d18993d05ee22b8c01ebaeebc4a/README.md) |
 | [AI Agents From Scratch](https://github.com/pguso/ai-agents-from-scratch) | MIT | pguso | — | [AI Agents From Scratch](https://github.com/pguso/ai-agents-from-scratch) |
+| [AI Agents Tutorial](https://github.com/amitshekhariitbhu/ai-agents-tutorial) | Apache-2.0 | amitshekhariitbhu | — | [AI Agents Tutorial - primary documentation](https://github.com/amitshekhariitbhu/ai-agents-tutorial/blob/23c481aa66612c079efa48503b490d58e94f4d88/README.md) |
 | [AI Engineer Roadmap](https://github.com/MuhammadIbtisam/ai-engineer-roadmap) | MIT | MuhammadIbtisam | — | [AI Engineer Roadmap repository](https://github.com/MuhammadIbtisam/ai-engineer-roadmap) |
 | [AI Engineering Hub](https://github.com/patchy631/ai-engineering-hub) | MIT | patchy631 | — | [AI Engineering Hub — source repository](https://github.com/patchy631/ai-engineering-hub) |
 | [AI ML Storybook Code](https://github.com/TechStoriesBlog/ai-ml-storybook-code) | MIT | TechStoriesBlog | — | [AI ML Storybook Code repository](https://github.com/TechStoriesBlog/ai-ml-storybook-code) |
@@ -25,6 +27,7 @@ This matrix shows capability axes per entry; it is **not** a ranking or leaderbo
 | [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | MIT | DAIR.AI | — | [Prompt Engineering Guide — source repository](https://github.com/dair-ai/Prompt-Engineering-Guide) |
 | [Deepbrief Lab](https://github.com/zyziyun/deepbrief-lab) | MIT | zyziyun | — | [Deepbrief Lab repository](https://github.com/zyziyun/deepbrief-lab) |
 | [DeepMind Educational Resources](https://github.com/google-deepmind/educational) | Apache-2.0 | Google DeepMind | GB | [DeepMind Educational Resources — source repository](https://github.com/google-deepmind/educational) |
+| [DeepSeek Harness from Scratch](https://github.com/tsrigo/dsh-from-scratch) | MIT | tsrigo | — | [DeepSeek Harness from Scratch - primary documentation](https://github.com/tsrigo/dsh-from-scratch/blob/bc4e47f5024f1f7bc6d8b6ac88ce44fa6e4249af/README.md) |
 | [Enterprise MCP Course](https://github.com/decodingai-magazine/enterprise-mcp-course) | MIT | decodingai-magazine | — | [Enterprise MCP Course repository](https://github.com/decodingai-magazine/enterprise-mcp-course) |
 | [fast.ai — Practical Deep Learning for Coders (Part 2 / course22p2)](https://github.com/fastai/course22p2) | Apache-2.0 | fast.ai | AU | [fast.ai — Part 2 course site (free videos)](https://course.fast.ai/Lessons/part2.html); [course22p2 — Source notebooks](https://github.com/fastai/course22p2) |
 | [Google Cloud Generative AI](https://github.com/GoogleCloudPlatform/generative-ai) | Apache-2.0 | Google Cloud | US | [Google Cloud Generative AI — source repository](https://github.com/GoogleCloudPlatform/generative-ai) |
@@ -53,14 +56,17 @@ This matrix shows capability axes per entry; it is **not** a ranking or leaderbo
 | [Large-Language-Model-Notebooks-Course](https://github.com/peremartra/Large-Language-Model-Notebooks-Course) | MIT | Pere Martra | ES | [Large-Language-Model-Notebooks-Course — source repository](https://github.com/peremartra/Large-Language-Model-Notebooks-Course) |
 | [LLM Security Alignment](https://github.com/mohd-faizy/llm-security-alignment) | MIT | mohd-faizy | — | [LLM Security Alignment](https://github.com/mohd-faizy/llm-security-alignment) |
 | [LLM](https://github.com/gocronx/llm) | MIT | gocronx | — | [LLM repository](https://github.com/gocronx/llm) |
+| [LLMVault](https://github.com/CyberSunil/LLMVault) | MIT | CyberSunil | — | [LLMVault - primary documentation](https://github.com/CyberSunil/LLMVault/blob/c300ed563dd14cfce8426f33d7dde7bc554ad259/README.md) |
 | [Lumen](https://github.com/ahmedEid1/lumen) | GPL-3.0-only | ahmedEid1 | — | [Lumen — source repository](https://github.com/ahmedEid1/lumen) |
 | [MCP For Beginners](https://github.com/microsoft/mcp-for-beginners) | MIT | microsoft | US | [MCP For Beginners — source repository](https://github.com/microsoft/mcp-for-beginners) |
+| [Meta Model API Cookbook](https://github.com/meta-models/meta-model-cookbook) | MIT | meta-models | — | [Meta Model API Cookbook - primary documentation](https://github.com/meta-models/meta-model-cookbook/blob/281239ed357edbb1ecdb9e7e055d57bad51b1075/README.md) |
 | [AI Agents for Beginners (Microsoft)](https://github.com/microsoft/ai-agents-for-beginners) | MIT | Microsoft | US | [AI Agents for Beginners (rendered course site)](https://microsoft.github.io/ai-agents-for-beginners/); [AI Agents for Beginners — source repository](https://github.com/microsoft/ai-agents-for-beginners) |
 | [Mini LLM](https://github.com/07Codex07/Mini_LLM) | MIT | 07Codex07 | — | [Mini LLM repository](https://github.com/07Codex07/Mini_LLM) |
 | [Mistral Cookbook](https://github.com/mistralai/cookbook) | MIT | Mistral AI | FR | [Mistral Cookbook — source repository](https://github.com/mistralai/cookbook) |
 | [ML One Day Course](https://github.com/gozsari/ML-OneDay-Course) | MIT | gozsari | — | [ML One Day Course repository](https://github.com/gozsari/ML-OneDay-Course) |
 | [ML Security Papers](https://github.com/0xkadxr/ml-security-papers) | MIT | 0xkadxr | — | [ML Security Papers](https://github.com/0xkadxr/ml-security-papers) |
 | [LLM Course](https://github.com/mlabonne/llm-course) | Apache-2.0 | Maxime Labonne | FR | [LLM Course — source repository](https://github.com/mlabonne/llm-course) |
+| [ModelScope Cookbook](https://github.com/modelscope/ms-cookbook) | Apache-2.0 | modelscope | — | [ModelScope Cookbook - primary documentation](https://github.com/modelscope/ms-cookbook/blob/d68f1fd3717f46515b74ecf2eaa65a59a8da2fd5/README.md) |
 | [Microsoft AI for Beginners](https://github.com/microsoft/AI-For-Beginners) | MIT | Microsoft | US | [Microsoft AI for Beginners — source repository](https://github.com/microsoft/AI-For-Beginners) |
 | [Microsoft Data Science for Beginners](https://github.com/microsoft/Data-Science-For-Beginners) | MIT | Microsoft | US | [Microsoft Data Science for Beginners — source repository](https://github.com/microsoft/Data-Science-For-Beginners) |
 | [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners) | MIT | Microsoft | US | [Generative AI for Beginners — source repository](https://github.com/microsoft/generative-ai-for-beginners) |
@@ -69,13 +75,16 @@ This matrix shows capability axes per entry; it is **not** a ranking or leaderbo
 | [nanochat](https://github.com/karpathy/nanochat) | MIT | Andrej Karpathy | US | [nanochat — README walkthrough](https://github.com/karpathy/nanochat); [nanochat — speedrun training script](https://github.com/karpathy/nanochat/blob/master/speedrun.sh) |
 | [NLP with Transformers (notebooks)](https://github.com/nlp-with-transformers/notebooks) | Apache-2.0 | Tunstall, von Werra, Wolf | GB | [NLP with Transformers (notebooks) — source repository](https://github.com/nlp-with-transformers/notebooks) |
 | [Pytudes (Peter Norvig)](https://github.com/norvig/pytudes) | MIT | Peter Norvig | US | [Pytudes (Peter Norvig) — source repository](https://github.com/norvig/pytudes) |
+| [OODA Harness (reusable core)](https://github.com/benohanlon/ooda-harness) | MIT | benohanlon | — | [OODA Harness (reusable core) - primary documentation](https://github.com/benohanlon/ooda-harness/blob/86de338843de4bdfd465657e24c12a96dd14ceeb/README.md) |
 | [OpenAI Cookbook](https://github.com/openai/openai-cookbook) | MIT | OpenAI | US | [OpenAI Cookbook (renders as a website)](https://cookbook.openai.com/); [openai-cookbook — Source notebooks on GitHub](https://github.com/openai/openai-cookbook) |
 | [Principles Of AI Llms](https://github.com/dobriban/Principles-of-AI-LLMs) | CC0-1.0 | dobriban | — | [Principles Of AI Llms](https://github.com/dobriban/Principles-of-AI-LLMs) |
 | [Pytorch Transformer From Scratch](https://github.com/msmrexe/pytorch-transformer-from-scratch) | MIT | msmrexe | — | [Pytorch Transformer From Scratch repository](https://github.com/msmrexe/pytorch-transformer-from-scratch) |
 | [PyTorch Official Tutorials](https://github.com/pytorch/tutorials) | BSD-3-Clause | PyTorch / Meta | US | [PyTorch Official Tutorials — source repository](https://github.com/pytorch/tutorials) |
 | [Build a Large Language Model (From Scratch)](https://github.com/rasbt/LLMs-from-scratch) | Apache-2.0 | Sebastian Raschka | US | [Build a Large Language Model (From Scratch) — source repository](https://github.com/rasbt/LLMs-from-scratch) |
 | [Responsible AI Workshop](https://github.com/microsoft/responsible-ai-workshop) | CC-BY-4.0 | Microsoft | US | [Responsible AI Workshop — source repository](https://github.com/microsoft/responsible-ai-workshop) |
+| [SAP Custom Agentic Cookbook](https://github.com/SAP/custom-agentic-cookbook) | Apache-2.0 | SAP | — | [SAP Custom Agentic Cookbook - primary documentation](https://github.com/SAP/custom-agentic-cookbook/blob/0ede449245fb83f608fe73e6a7f99268863540a3/README.md) |
 | [Shannon B1](https://github.com/Oringes9235/Shannon-b1) | MIT | Oringes9235 | — | [Shannon B1 repository](https://github.com/Oringes9235/Shannon-b1) |
+| [Sovereign AI Harness Guide](https://github.com/arthursilas-ai/sovereign-ai-harness) | MIT | arthursilas-ai | — | [Sovereign AI Harness Guide - primary documentation](https://github.com/arthursilas-ai/sovereign-ai-harness/blob/6516dcd5a66477cd5cb3c9d89f8953339be1f742/README.md) |
 | [Stanford CS336 — Language Models from Scratch](https://github.com/stanford-cs336/spring2025-lectures) | MIT | Stanford University | US | [Stanford CS336 — Course website](https://stanford-cs336.github.io/spring2025/); [Stanford CS336 — Lecture repository](https://github.com/stanford-cs336/spring2025-lectures) |
 | [Transformer Pytorch Scratch](https://github.com/IsmaelMousa/transformer-pytorch-scratch) | MIT | IsmaelMousa | — | [Transformer Pytorch Scratch repository](https://github.com/IsmaelMousa/transformer-pytorch-scratch) |
 | [Weights & Biases AI Academy](https://github.com/wandb/edu) | GPL-2.0 | Weights & Biases | US | [Weights & Biases AI Academy — source repository](https://github.com/wandb/edu) |

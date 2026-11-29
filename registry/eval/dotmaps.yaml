@@ -1,0 +1,36 @@
+id: dotmaps
+name: Dot Maps
+category: eval
+subcategory: artifact-verification-dag
+repo_url: https://github.com/metafiopy-tech/dotmaps
+license: MIT
+primary_language: Python
+tagline: Task DAGs with executable artifact verifiers and replayable event journals.
+description: Dot Maps decomposes work into DAG nodes whose completion depends on executable world-state
+  checks rather than agent narration. Recorded runs, replay, and adversarial test maps make unsupported
+  completion and reward-hacking behavior inspectable.
+maturity: alpha
+maintainer:
+  type: individual
+  name: metafiopy-tech
+origin_country: null
+model_agnostic_score: 3
+sovereignty_notes: The primary documentation records local Qwen model runs, supporting score 3 without
+  claiming arbitrary endpoint portability. Offline replay is separate from new inference. A verifier establishes
+  only its encoded predicate; it can be incomplete or exploitable, and the host still needs tool isolation.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- state-harness
+- verirun
+- harness2
+education_resources:
+- title: Dot Maps - primary documentation
+  url: https://github.com/metafiopy-tech/dotmaps/blob/b9214e67ea07391764340a98f9808c8c370c0e88/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-07-15; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit b9214e67ea07391764340a98f9808c8c370c0e88. README: https://github.com/metafiopy-tech/dotmaps/blob/b9214e67ea07391764340a98f9808c8c370c0e88/README.md;
+  LICENSE: https://github.com/metafiopy-tech/dotmaps/blob/b9214e67ea07391764340a98f9808c8c370c0e88/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

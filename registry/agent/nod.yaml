@@ -1,0 +1,36 @@
+id: nod
+name: Nod
+category: agent
+subcategory: personal-computer-agent
+repo_url: https://github.com/n8n-io/nod
+license: Apache-2.0
+primary_language: TypeScript
+tagline: Personal computer agent with server-side approvals, memory, and scheduled work.
+description: Nod runs a Pi-based agent server with browser and workspace containers, a vault, memory,
+  and schedules. Server-side checks mediate app and website actions; the desktop distributions have platform-specific
+  preview limitations.
+maturity: alpha
+maintainer:
+  type: community
+  name: n8n-io
+origin_country: null
+model_agnostic_score: 4
+sovereignty_notes: The README permits commercial providers or the operator's own model server, supporting
+  score 4. Files and saved logins remain on the host, but selected models and connected apps receive task
+  data. Telemetry is enabled by default with a documented opt-out; external connection services and browser
+  destinations still need review.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- browser-use
+- langgraph
+education_resources:
+- title: Nod - primary documentation
+  url: https://github.com/n8n-io/nod/blob/423f170786cc9ce47085ef446795ae709e3ae573/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-09-25; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 423f170786cc9ce47085ef446795ae709e3ae573. README: https://github.com/n8n-io/nod/blob/423f170786cc9ce47085ef446795ae709e3ae573/README.md;
+  LICENSE: https://github.com/n8n-io/nod/blob/423f170786cc9ce47085ef446795ae709e3ae573/LICENSE. See scripts/discovery/refresh-2026-11-30.reviewed.jsonl.
+  Creation date is not a claim about first release. Maturity and component coverage are conservative curator
+  assessments.'

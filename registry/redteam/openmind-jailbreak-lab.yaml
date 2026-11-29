@@ -1,0 +1,36 @@
+id: openmind-jailbreak-lab
+name: OpenMind Jailbreak Lab
+category: redteam
+subcategory: bounded-guardrail-evaluation
+repo_url: https://github.com/tjcrims0nx/OpenMind-Jailbreak-Lab
+license: MIT
+primary_language: Python
+tagline: Authorized guardrail evaluation with bounded campaigns and inspectable traces.
+description: OpenMind Jailbreak Lab combines test cases, provider adapters, bounded concurrent campaigns,
+  robustness checks, and human-reviewed findings. Its local CLI provider matrix is broader than the Gemini-only
+  browser campaign deployment.
+maturity: alpha
+maintainer:
+  type: individual
+  name: tjcrims0nx
+origin_country: null
+model_agnostic_score: 4
+sovereignty_notes: The README documents Ollama and custom compatible endpoints, supporting score 4. Target
+  and judge choices must both be configured locally for an offline campaign. Hosted dashboards have narrower
+  support and different data handling; no probe outcome is a universal bypass or safety guarantee.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- garak
+- pyrit
+- dodoguard
+education_resources:
+- title: OpenMind Jailbreak Lab - primary documentation
+  url: https://github.com/tjcrims0nx/OpenMind-Jailbreak-Lab/blob/52a0a583ae818b25210c9711348459bb0c826d65/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-11-14; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit 52a0a583ae818b25210c9711348459bb0c826d65. README: https://github.com/tjcrims0nx/OpenMind-Jailbreak-Lab/blob/52a0a583ae818b25210c9711348459bb0c826d65/README.md;
+  LICENSE: https://github.com/tjcrims0nx/OpenMind-Jailbreak-Lab/blob/52a0a583ae818b25210c9711348459bb0c826d65/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

@@ -301,6 +301,45 @@ def test_enriched_contains_member_split(build_graph, fake_entries):
     assert members["auto"] == ["epsilon"]
 
 
+def test_sovereign_auto_match_requires_local_posture_and_local_model_support(build_graph):
+    entries = [
+        {"id": "local", "category": "agent", "deployment_posture": "local-first",
+         "model_agnostic_score": 3},
+        {"id": "cloud", "category": "agent", "deployment_posture": "cloud-first",
+         "model_agnostic_score": 5},
+        {"id": "locked", "category": "agent", "deployment_posture": "local-first",
+         "model_agnostic_score": 2},
+        {"id": "course", "category": "education", "deployment_posture": "local-only",
+         "model_agnostic_score": 5},
+        {"id": "unknown", "category": "agent"},
+    ]
+    _, enriched = build_graph.resolve_use_case_membership([{
+        "id": "sovereign", "featured": [], "auto_match": {
+            "categories": ["agent"],
+            "deployment_postures": ["local-first", "local-only"],
+            "min_model_agnostic_score": 3,
+        },
+    }], entries)
+    assert enriched[0]["members"]["auto"] == ["local"]
+
+
+def test_auto_match_zero_score_is_a_filter_and_does_not_match_missing_scores(build_graph):
+    _, enriched = build_graph.resolve_use_case_membership([{
+        "id": "zero", "featured": [], "auto_match": {"min_model_agnostic_score": 0},
+    }], [{"id": "known", "model_agnostic_score": 0}, {"id": "unknown"}])
+    assert enriched[0]["members"]["auto"] == ["known"]
+
+
+@pytest.mark.parametrize("auto_match", [
+    {"min_model_agnostic_score": 6},
+    {"deployment_postures": ["probably-local"]},
+])
+def test_use_case_schema_rejects_invalid_sovereignty_filters(use_cases_schema, auto_match):
+    assert _validate(use_cases_schema, {
+        "version": 1, "use_cases": [_good_use_case(auto_match=auto_match)],
+    })
+
+
 # ---------------------------------------------------------------------------
 # In-repo companion files validate cleanly + graph payload carries fields
 # ---------------------------------------------------------------------------

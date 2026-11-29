@@ -1,0 +1,35 @@
+id: trueforge
+name: TrueForge
+category: agent
+subcategory: sandbox-tools
+repo_url: https://github.com/truefoundry/trueforge
+license: MIT
+primary_language: TypeScript
+tagline: Agent runtime SDK and interface with configurable models and sandbox tools.
+description: TrueForge combines a core agent runtime, SDK, and interface with a sandbox exposed as a tool.
+  The reviewed implementation provisions Daytona environments when that tool is used, rather than making
+  every interaction a sandbox session.
+maturity: alpha
+maintainer:
+  type: community
+  name: truefoundry
+origin_country: null
+model_agnostic_score: 4
+sovereignty_notes: Configurable OpenAI-compatible inference supports score 4. The documented Daytona sandbox
+  path introduces an external execution service, so the complete reviewed sandbox workflow is hybrid,
+  not an asserted fully local stack. Inspect provider, sandbox, artifact, and credential boundaries separately.
+harness_paradigm_alignment: partial
+deployment_posture: hybrid
+adjacent_to:
+- e2b
+- pydanticai
+education_resources:
+- title: TrueForge - primary documentation
+  url: https://github.com/truefoundry/trueforge/blob/bf0fa02236f5e074bc803ee1dd492e26528e9731/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-07-23; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit bf0fa02236f5e074bc803ee1dd492e26528e9731. README: https://github.com/truefoundry/trueforge/blob/bf0fa02236f5e074bc803ee1dd492e26528e9731/README.md;
+  LICENSE: https://github.com/truefoundry/trueforge/blob/bf0fa02236f5e074bc803ee1dd492e26528e9731/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

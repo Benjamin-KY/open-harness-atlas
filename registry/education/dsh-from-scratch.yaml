@@ -1,0 +1,35 @@
+id: dsh-from-scratch
+name: DeepSeek Harness from Scratch
+category: education
+subcategory: runtime-mechanics-tutorial
+repo_url: https://github.com/tsrigo/dsh-from-scratch
+license: MIT
+primary_language: TypeScript
+tagline: Parallel Python and TypeScript lessons on agent runtime mechanisms.
+description: DeepSeek Harness from Scratch teaches context projection, plugin lifecycles, session logs,
+  dynamic plugins, and long-task continuation with small executable implementations. It deliberately does
+  not reproduce the full product's permissions or persistence.
+maturity: alpha
+maintainer:
+  type: individual
+  name: tsrigo
+origin_country: null
+model_agnostic_score: 0
+sovereignty_notes: The reviewed real-model demo targets DeepSeek, supporting score 0 for that implementation.
+  Without its API key, stored model decisions replay offline; this is an educational fixture, not local
+  inference. The tutorial must not be deployed as a production-compatible harness or security boundary.
+harness_paradigm_alignment: partial
+deployment_posture: hybrid
+adjacent_to:
+- deepseek-harness
+- agent-infra-cookbook
+education_resources:
+- title: DeepSeek Harness from Scratch - primary documentation
+  url: https://github.com/tsrigo/dsh-from-scratch/blob/bc4e47f5024f1f7bc6d8b6ac88ce44fa6e4249af/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-08-14; reviewed for the June 30-November 30, 2026 refresh.
+  Pinned commit bc4e47f5024f1f7bc6d8b6ac88ce44fa6e4249af. README: https://github.com/tsrigo/dsh-from-scratch/blob/bc4e47f5024f1f7bc6d8b6ac88ce44fa6e4249af/README.md;
+  LICENSE: https://github.com/tsrigo/dsh-from-scratch/blob/bc4e47f5024f1f7bc6d8b6ac88ce44fa6e4249af/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
+  Maturity and component coverage are conservative curator assessments.'

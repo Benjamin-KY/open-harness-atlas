@@ -5,6 +5,11 @@
   "last_commit_at": "2026-06-08T07:01:41Z",
   "latest_release": null,
   "license_spdx": "MIT",
+  "metadata_fetch_failure": {
+    "checked_at": "2026-11-29T23:21:35Z",
+    "reason": "GitHub repository metadata lookup failed; historical snapshots retained.",
+    "repo_url": "https://github.com/tianyi-zhang-02/monitorstress"
+  },
   "refreshed_at": "2026-06-14T01:59:02Z",
   "stars": 1
 }
