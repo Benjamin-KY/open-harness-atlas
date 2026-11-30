@@ -2,8 +2,7 @@
 
 **Open harnesses for model-agnostic and sovereign AI workloads.**
 
-Created by [Ben Kereopa-Yorke](https://github.com/Benjamin-KY), Co-Founder at
-[Australi.ai](https://australi.ai).
+Created by [Ben Kereopa-Yorke](https://github.com/Benjamin-KY).
 
 A jurisdiction-neutral field guide to free, OSI-licensed governance, agent,
 evaluation, red-team, routing, and education projects. Find the scaffolding
