@@ -24,12 +24,13 @@ Legacy unlabelled numeric entries remain schema-compatible, not newly verified.
 Eighteen November records receive applicability corrections.
 Auxiliary classifiers, integrations, and hosted dependencies still require review.
 
-## Evidence-qualified discovery
+## Candidate discovery and independent evidence
 
-The sovereign lens requires local-first/local-only posture, a source-reviewed
-assessment, and numeric MAS at least 3 or model-independent applicability.
-Five current members are a curated shortlist, not the universe of sovereign
-OSS. An unassessed entry is not a failed or rejected entry.
+The sovereign lens uses recorded local-first/local-only posture and numeric
+MAS at least 3 or model-independent applicability. It is a broad candidate
+pool, not a sovereignty certification. Five source-reviewed starting points
+are featured/recommended within it; source-review status is not a membership
+gate. An unassessed entry is not a failed or rejected entry.
 
 The separate [evidence view](../visuals/sovereignty.html) presents all entries
 and six dimensions: model control, infrastructure, data egress, policy

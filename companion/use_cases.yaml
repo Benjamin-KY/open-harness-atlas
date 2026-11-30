@@ -30,18 +30,16 @@ use_cases:
   - id: sovereign-harness
     name: "Build a sovereign OSS harness"
     icon: "🧭"
-    short: "Find OSS harnesses and local-model building blocks for operator-controlled infrastructure, data, policy, and continuity."
+    short: "Find OSS harness candidates and local-model building blocks for operator-controlled infrastructure, data, policy, and continuity."
     description: |
-      Select source-reviewed OSS building blocks for operator-controlled
-      deployments. This evidence-qualified shortlist is deliberately smaller
-      than the full catalog; unassessed entries are not rejected. Cross-category
-      candidates have a local-first or local-only path and documented local-model
-      support or model-independent control interfaces. A control library is not an
-      inference runtime. Local deployment and source inspection are not a
-      sovereignty certification: verify weight licenses, telemetry, tools,
-      storage, approvals, and egress for the assembled system. Custodians
-      retain authority over consent and knowledge reuse. See the sovereign
-      harness guide for named profiles and deployment caveats.
+      Browse OSS candidates recorded as local-first or local-only, with model
+      portability of at least MAS 3 or an explicitly model-independent interface.
+      This is a discovery pool, not a sovereignty certification. Source-reviewed
+      starting points are featured/recommended; unassessed candidates remain
+      discoverable. Inspect review status and independent claims in the evidence
+      view. A control library is not an inference runtime. Verify weight licenses,
+      telemetry, tools, storage, approvals, and egress for the assembled system.
+      Custodians retain authority over consent and knowledge reuse.
     featured:
       - longhorizon-harness
       - aura
@@ -54,7 +52,6 @@ use_cases:
       deployment_postures: [local-only, local-first]
       min_model_agnostic_score: 3
       include_model_independent: true
-      require_source_review: true
 
   - id: evaluate-llm
     name: "Evaluate an LLM"

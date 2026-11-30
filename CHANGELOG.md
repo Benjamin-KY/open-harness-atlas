@@ -6,6 +6,21 @@ follows [SemVer](https://semver.org/).
 
 ## [Unreleased]
 
+### Fixed - sovereign discovery coverage
+
+- Removed source-review status as a default sovereign-lens membership gate.
+  The v0.5.0 gate hid 731 existing candidates and collapsed the lens from 735
+  to five; this was a selection regression, not evidence that they failed.
+- Restored all 735 original candidates and included LongHorizon Harness:
+  736 candidates, with five source-reviewed featured/recommended starting points.
+  Evidence review remains separately filterable. Counts are discovery coverage,
+  not certification or a completed sovereignty audit.
+- Kept N/A applicability, recorded deployment/portability requirements, registry
+  entries, source assessments, taxonomy, and graph adjacency unchanged. Apply
+  deployment/portability eligibility consistently to manual and auto selections.
+- Corrected stale evidence-view wording that still called the adopted N/A
+  policy a proposal.
+
 ## [v0.5.0] — 2026-11-30
 
 ### Governance - sovereignty applicability and owner-authorized exception

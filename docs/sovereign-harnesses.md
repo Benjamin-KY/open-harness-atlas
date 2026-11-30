@@ -18,11 +18,13 @@ does not establish sovereignty for the complete system.
 ## Cross-category lens
 
 Open the [sovereign OSS harness viewer lens](https://benjamin-ky.github.io/open-harness-atlas/#lens=sovereign-harness).
-**Evidence-qualified selection:** the lens requires a bounded source assessment,
+**Broad candidate discovery:** the lens uses recorded
 `deployment_posture: local-only` or `local-first`, and either numeric MAS
 at least 3 or an explicitly model-independent control/tool interface.
-The [evidence view](../visuals/sovereignty.html) exposes all catalog entries,
-including unassessed ones, without conflating them with the qualified shortlist.
+The [evidence view](../visuals/sovereignty.html) separately filters reviewed
+and unassessed entries. Source review is not a requirement for discovery.
+Featured/recommended entries are five source-reviewed starting points, not the
+full set of candidates or a claim that unreviewed entries fail sovereignty.
 These fields do not prove that a configuration has no external dependencies. A policy
 engine, verifier, or tool library that does not call a model is a building
 block, not an inference runtime. Under the v0.5.0
@@ -55,8 +57,8 @@ must recheck upstream behavior and their own configuration.
 | Policy enforcement | [NeMo Guardrails](../registry/governance/nemo-guardrails.yaml) | Configure every rail's model and external action; distinguish deterministic controls from model-based checks. |
 
 These components are complementary, not a prevalidated integration.
-They remain useful starting points, but are not retained as featured
-source-qualified entries until comparable pinned source assessments exist.
+They remain discoverable in the sovereign lens even though they are not
+featured source-reviewed entries. Missing assessments do not disqualify them.
 Pair the assembled stack with evaluation and adversarial testing from the
 existing atlas categories. Test loss of network connectivity, provider
 withdrawal, prohibited egress, denied tool actions, and state recovery.

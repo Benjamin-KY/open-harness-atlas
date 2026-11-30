@@ -598,6 +598,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -677,6 +681,10 @@
         4236
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -758,6 +766,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -837,6 +849,10 @@
         5093
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -918,6 +934,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -997,6 +1017,10 @@
         6625
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -1158,6 +1182,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -1237,6 +1265,10 @@
         1895
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -1318,6 +1350,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -1397,6 +1433,10 @@
         2102
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -1478,6 +1518,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -1558,6 +1602,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -1634,6 +1682,10 @@
       "days_since_commit": 19,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -1715,6 +1767,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -1794,6 +1850,10 @@
         669
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -1875,6 +1935,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -1954,6 +2018,10 @@
         43060
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -2035,6 +2103,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -2114,6 +2186,10 @@
         965
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -2195,6 +2271,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -2274,6 +2354,10 @@
         2090
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -2355,6 +2439,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -2434,6 +2522,10 @@
         43334
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "recommended"
@@ -2515,6 +2607,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -2595,6 +2691,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -2671,6 +2771,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -2752,6 +2856,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -2832,6 +2940,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -2911,6 +3023,10 @@
         36932
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -3071,6 +3187,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -3150,6 +3270,10 @@
         4465
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -3308,6 +3432,10 @@
       "spark": [],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -3387,6 +3515,10 @@
         2536
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -3468,6 +3600,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -3547,6 +3683,10 @@
         8935
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -3628,6 +3768,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -3707,6 +3851,10 @@
         6351
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -3788,6 +3936,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -3867,6 +4019,10 @@
         61968
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "recommended"
@@ -3948,6 +4104,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -4027,6 +4187,10 @@
         1946
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -4108,6 +4272,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -4184,6 +4352,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -4263,6 +4435,10 @@
         0
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -4344,6 +4520,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -4424,6 +4604,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -4503,6 +4687,10 @@
         122348
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -4664,6 +4852,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "recommended"
         }
@@ -4743,6 +4935,10 @@
         14982
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -4824,6 +5020,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -4903,6 +5103,10 @@
         971
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -4984,6 +5188,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -5060,6 +5268,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -5381,6 +5593,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -5460,6 +5676,10 @@
         7584
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -5618,6 +5838,10 @@
       "spark": [],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -5697,6 +5921,10 @@
         32974
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -5854,6 +6082,10 @@
       "spark": [],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -6008,6 +6240,10 @@
       "spark": [],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -6087,6 +6323,10 @@
         39051
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -6168,6 +6408,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -6248,6 +6492,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -6327,6 +6575,10 @@
         48137
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -6488,6 +6740,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "recommended"
         }
@@ -6567,6 +6823,10 @@
         33266
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -6728,6 +6988,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -6807,6 +7071,10 @@
         20343
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -6888,6 +7156,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -6964,6 +7236,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -7045,6 +7321,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -7124,6 +7404,10 @@
         16881
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -7205,6 +7489,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -7281,6 +7569,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -7360,6 +7652,10 @@
         288759
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -7441,6 +7737,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -7520,6 +7820,10 @@
         64272
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -7601,6 +7905,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -7681,6 +7989,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -7757,6 +8069,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -7838,6 +8154,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -7914,6 +8234,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -7994,6 +8318,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -8073,6 +8401,10 @@
         39306
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "featured"
@@ -8231,6 +8563,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -8310,6 +8646,10 @@
         17136
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -8391,6 +8731,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -8470,6 +8814,10 @@
         4961
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -8551,6 +8899,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -8631,6 +8983,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -8709,6 +9065,10 @@
         4
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -8790,6 +9150,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -8869,6 +9233,10 @@
         6262
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -8950,6 +9318,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -9029,6 +9401,10 @@
         546
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -9187,6 +9563,10 @@
       "spark": [],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -9266,6 +9646,10 @@
         75
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -9347,6 +9731,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -9426,6 +9814,10 @@
         55603
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -9507,6 +9899,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -9585,6 +9981,10 @@
         5453
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -9746,6 +10146,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -9826,6 +10230,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -9905,6 +10313,10 @@
         6395
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -10066,6 +10478,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -10145,6 +10561,10 @@
         57139
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -10226,6 +10646,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -10305,6 +10729,10 @@
         30986
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -10386,6 +10814,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -10462,6 +10894,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -10543,6 +10979,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -10622,6 +11062,10 @@
         9319
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -10703,6 +11147,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "featured"
         }
@@ -10782,6 +11230,10 @@
         81148
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -10863,6 +11315,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -10942,6 +11398,10 @@
         267008
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -11023,6 +11483,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -11102,6 +11566,10 @@
         14000
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -11183,6 +11651,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -11262,6 +11734,10 @@
         11193
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -11343,6 +11819,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -11422,6 +11902,10 @@
         25809
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -11503,6 +11987,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -11582,6 +12070,10 @@
         3402
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -11663,6 +12155,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -11742,6 +12238,10 @@
         6513
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -11823,6 +12323,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -11902,6 +12406,10 @@
         22157
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -11983,6 +12491,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -12062,6 +12574,10 @@
         6578
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -12143,6 +12659,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -12219,6 +12739,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -12300,6 +12824,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -12376,6 +12904,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -12457,6 +12989,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -12536,6 +13072,10 @@
         150156
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "featured"
@@ -12617,6 +13157,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -12696,6 +13240,10 @@
         45582
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "featured"
@@ -12777,6 +13325,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -12857,6 +13409,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -12935,6 +13491,10 @@
         13607
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -13016,6 +13576,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -13095,6 +13659,10 @@
         47651
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -13176,6 +13744,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -13252,6 +13824,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -13333,6 +13909,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -13413,6 +13993,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "featured"
         }
@@ -13492,6 +14076,10 @@
         1904
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -13672,6 +14260,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -13851,6 +14443,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -13927,6 +14523,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -14008,6 +14608,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -14087,6 +14691,10 @@
         8595
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -14168,6 +14776,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -14244,6 +14856,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -14325,6 +14941,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -14404,6 +15024,10 @@
         1794
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -14485,6 +15109,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -14565,6 +15193,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -14644,6 +15276,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -14720,6 +15356,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -14801,6 +15441,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -14880,6 +15524,10 @@
         1537
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -15038,6 +15686,10 @@
       "spark": [],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -15117,6 +15769,10 @@
         23330
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -15198,6 +15854,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -15277,6 +15937,10 @@
         14432
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -15358,6 +16022,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -15438,6 +16106,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -15517,6 +16189,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -15593,6 +16269,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -15754,6 +16434,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -15914,6 +16598,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -15993,6 +16681,10 @@
         68998
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -16150,6 +16842,10 @@
       "spark": [],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -16229,6 +16925,10 @@
         5759
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -16310,6 +17010,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -16389,6 +17093,10 @@
         4868
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -16546,6 +17254,10 @@
         30937
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -16707,6 +17419,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -16783,6 +17499,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -16864,6 +17584,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -16943,6 +17667,10 @@
         94563
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -17024,6 +17752,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -17103,6 +17835,10 @@
         59058
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -17263,6 +17999,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -17343,6 +18083,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -17421,6 +18165,10 @@
         6438
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -17502,6 +18250,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -17581,6 +18333,10 @@
         28288
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -17662,6 +18418,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -17738,6 +18498,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -17819,6 +18583,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -17899,6 +18667,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -17978,6 +18750,10 @@
         21452
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -18235,6 +19011,10 @@
       "spark": [],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -18315,6 +19095,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -18391,6 +19175,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -18552,6 +19340,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -18631,6 +19423,10 @@
         4737
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -18712,6 +19508,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -18792,6 +19592,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -18871,6 +19675,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -18949,6 +19757,10 @@
         0
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -19030,6 +19842,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -19109,6 +19925,10 @@
         31822
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -19190,6 +20010,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -19270,6 +20094,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "recommended"
         }
@@ -19348,6 +20176,10 @@
         9092
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -19429,6 +20261,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -19508,6 +20344,10 @@
         11194
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -19749,6 +20589,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -19828,6 +20672,10 @@
         9319
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -19909,6 +20757,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -19988,6 +20840,10 @@
         22187
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -20069,6 +20925,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -20149,6 +21009,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -20225,6 +21089,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -20305,6 +21173,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -20384,6 +21256,10 @@
         5568
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -20545,6 +21421,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -20624,6 +21504,10 @@
         1770
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -20705,6 +21589,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -20785,6 +21673,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -20864,6 +21756,10 @@
         5774
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -21024,6 +21920,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -21103,6 +22003,10 @@
         1949
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -21263,6 +22167,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -21342,6 +22250,10 @@
         1162
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -21423,6 +22335,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -21502,6 +22418,10 @@
         10250
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -21583,6 +22503,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -21663,6 +22587,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -21742,6 +22670,10 @@
         7970
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -21900,6 +22832,10 @@
       "spark": [],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -21979,6 +22915,10 @@
         28854
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -22060,6 +23000,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -22140,6 +23084,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -22216,6 +23164,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -22297,6 +23249,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -22376,6 +23332,10 @@
         7348
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -22457,6 +23417,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -22536,6 +23500,10 @@
         16674
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -22617,6 +23585,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -22693,6 +23665,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -22774,6 +23750,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -22853,6 +23833,10 @@
         6610
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -22934,6 +23918,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -23014,6 +24002,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "build-rag-agent",
           "level": "auto"
         }
@@ -23092,6 +24084,10 @@
         8978
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -23172,6 +24168,10 @@
         33651
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -23332,6 +24332,10 @@
         1763
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "build-rag-agent",
           "level": "auto"
@@ -29961,6 +30965,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -30041,6 +31049,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -30120,6 +31132,10 @@
         0
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -30281,6 +31297,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -30359,6 +31379,10 @@
         456
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -30440,6 +31464,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -30519,6 +31547,10 @@
         20
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -30600,6 +31632,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -30680,6 +31716,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -30759,6 +31799,10 @@
         2027
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -30920,6 +31964,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -30999,6 +32047,10 @@
         564
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -31080,6 +32132,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "recommended"
         }
@@ -31159,6 +32215,10 @@
         1087
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -31240,6 +32300,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -31320,6 +32384,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -31396,6 +32464,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -31477,6 +32549,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -31553,6 +32629,10 @@
       "days_since_commit": 8,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -31794,6 +32874,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -31873,6 +32957,10 @@
         3242
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -31954,6 +33042,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -32033,6 +33125,10 @@
         517
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -32114,6 +33210,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -32193,6 +33293,10 @@
         12
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -32351,6 +33455,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -32430,6 +33538,10 @@
         81
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -32511,6 +33623,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -32591,6 +33707,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -32670,6 +33790,10 @@
         257
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -32830,6 +33954,10 @@
         519
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -33148,6 +34276,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -33227,6 +34359,10 @@
         3
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -33308,6 +34444,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -33387,6 +34527,10 @@
         1
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -33468,6 +34612,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "featured"
         }
@@ -33547,6 +34695,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -33625,6 +34777,10 @@
         275
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -33706,6 +34862,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -33785,6 +34945,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -33863,6 +35027,10 @@
         1
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -34024,6 +35192,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -34102,6 +35274,10 @@
         0
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -34183,6 +35359,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -34263,6 +35443,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -34342,6 +35526,10 @@
         27
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -34663,6 +35851,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -34743,6 +35935,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -34819,6 +36015,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -34900,6 +36100,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -34978,6 +36182,10 @@
         283
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -35059,6 +36267,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -35138,6 +36350,10 @@
         0
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -35219,6 +36435,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -35298,6 +36518,10 @@
         223
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -35379,6 +36603,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -35458,6 +36686,10 @@
         9
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -35539,6 +36771,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -35618,6 +36854,10 @@
         552
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -35699,6 +36939,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -35778,6 +37022,10 @@
         18
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -35859,6 +37107,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -35938,6 +37190,10 @@
         3334
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -36098,6 +37354,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -36177,6 +37437,10 @@
         231
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -36258,6 +37522,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -36337,6 +37605,10 @@
         2498
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -36418,6 +37690,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -36497,6 +37773,10 @@
         2
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -36578,6 +37858,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -36657,6 +37941,10 @@
         3366
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -36898,6 +38186,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -37138,6 +38430,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -37214,6 +38510,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -37295,6 +38595,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -37374,6 +38678,10 @@
         662
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -37535,6 +38843,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -37695,6 +39007,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "recommended"
         }
@@ -37774,6 +39090,10 @@
         979
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -38015,6 +39335,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -38095,6 +39419,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -38174,6 +39502,10 @@
         73
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -38335,6 +39667,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -38495,6 +39831,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -38574,6 +39914,10 @@
         50
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -38655,6 +39999,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "featured"
         }
@@ -38734,6 +40082,10 @@
         220
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -38815,6 +40167,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -38894,6 +40250,10 @@
         699
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -38975,6 +40335,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -39054,6 +40418,10 @@
         47
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -39135,6 +40503,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -39214,6 +40586,10 @@
         2
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -39295,6 +40671,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -39374,6 +40754,10 @@
         1399
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -39455,6 +40839,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -39534,6 +40922,10 @@
         12
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -39615,6 +41007,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -39695,6 +41091,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -39771,6 +41171,10 @@
       "days_since_commit": 15,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -39852,6 +41256,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "recommended"
         }
@@ -39932,6 +41340,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -40011,6 +41423,10 @@
         1037
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -40172,6 +41588,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -40251,6 +41671,10 @@
         1807
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -40332,6 +41756,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -40412,6 +41840,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -40491,6 +41923,10 @@
         1
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -40649,6 +42085,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -40728,6 +42168,10 @@
         39551
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "recommended"
@@ -40809,6 +42253,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -40885,6 +42333,10 @@
       "days_since_commit": 0,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -40965,6 +42417,10 @@
         58
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -41206,6 +42662,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -41282,6 +42742,10 @@
       "days_since_commit": 15,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -41363,6 +42827,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -41443,6 +42911,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -41519,6 +42991,10 @@
       "days_since_commit": 1,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -41600,6 +43076,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -41676,6 +43156,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -41757,6 +43241,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -41836,6 +43324,10 @@
         19820
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -41917,6 +43409,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "recommended"
         }
@@ -41997,6 +43493,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -42076,6 +43576,10 @@
         7654
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "featured"
@@ -42236,6 +43740,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -42315,6 +43823,10 @@
         3279
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -42396,6 +43908,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -42475,6 +43991,10 @@
         171
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -42556,6 +44076,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -42635,6 +44159,10 @@
         1174
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -42796,6 +44324,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -42875,6 +44407,10 @@
         20
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -42956,6 +44492,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -43036,6 +44576,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -43115,6 +44659,10 @@
         27817
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "featured"
@@ -43199,6 +44747,10 @@
         1289
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -43360,6 +44912,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -43439,6 +44995,10 @@
         65
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -43520,6 +45080,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -43599,6 +45163,10 @@
         0
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -43760,6 +45328,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -43839,6 +45411,10 @@
         16470
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "featured"
@@ -43920,6 +45496,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -43999,6 +45579,10 @@
         47
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -44080,6 +45664,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -44159,6 +45747,10 @@
         27
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -44320,6 +45912,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -44399,6 +45995,10 @@
         109
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -44480,6 +46080,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -44560,6 +46164,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -44639,6 +46247,10 @@
         740
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -44880,6 +46492,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -44959,6 +46575,10 @@
         55
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -45119,6 +46739,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -45195,6 +46819,10 @@
       "days_since_commit": 0,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -45275,6 +46903,10 @@
         2
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -45436,6 +47068,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "recommended"
         }
@@ -45515,6 +47151,10 @@
         93
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -45596,6 +47236,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -45675,6 +47319,10 @@
         2536
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -45756,6 +47404,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -45835,6 +47487,10 @@
         326
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -45916,6 +47572,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -45995,6 +47655,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -46071,6 +47735,10 @@
       "days_since_commit": 0,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -46152,6 +47820,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -46231,6 +47903,10 @@
         3708
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -46312,6 +47988,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -46391,6 +48071,10 @@
         53
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -46472,6 +48156,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -46551,6 +48239,10 @@
         215
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -46711,6 +48403,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -46790,6 +48486,10 @@
         32
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -46871,6 +48571,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -46950,6 +48654,10 @@
         4509
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -47031,6 +48739,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -47110,6 +48822,10 @@
         263
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -47191,6 +48907,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -47270,6 +48990,10 @@
         274
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "evaluate-llm",
           "level": "auto"
@@ -47351,6 +49075,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "evaluate-llm",
           "level": "auto"
         }
@@ -47430,6 +49158,10 @@
         602
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -47511,6 +49243,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -47591,6 +49327,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -47669,6 +49409,10 @@
         11
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -47749,6 +49493,10 @@
         4950
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -47922,6 +49670,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -48001,6 +49753,10 @@
         212
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -48082,6 +49838,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -48161,6 +49921,10 @@
         302
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -48322,6 +50086,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -48401,6 +50169,10 @@
         12483
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "monitor-production-agents",
           "level": "featured"
@@ -48483,6 +50255,10 @@
       "spark": [],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -48562,6 +50338,10 @@
         6332
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -48742,6 +50522,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -48901,6 +50685,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "featured"
         }
@@ -48980,6 +50768,10 @@
         10108
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -49061,6 +50853,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -49139,6 +50935,10 @@
         58
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -49219,6 +51019,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -49298,6 +51102,10 @@
         271
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -49459,6 +51267,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -49538,6 +51350,10 @@
         80
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -49619,6 +51435,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -49698,6 +51518,10 @@
         139
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -49779,6 +51603,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -49858,6 +51686,10 @@
         356
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -49939,6 +51771,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -50015,6 +51851,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -50176,6 +52016,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -50256,6 +52100,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -50335,6 +52183,10 @@
         13462
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "route-multi-provider",
           "level": "featured"
@@ -50420,6 +52272,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -50499,6 +52355,10 @@
         192
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -50679,6 +52539,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "featured"
         }
@@ -50759,6 +52623,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "recommended"
         }
@@ -50835,6 +52703,10 @@
       "days_since_commit": -1,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -50916,6 +52788,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -50995,6 +52871,10 @@
         19863
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "recommended"
@@ -51076,6 +52956,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -51155,6 +53039,10 @@
         14155
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "featured"
@@ -51316,6 +53204,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -51395,6 +53287,10 @@
         59
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -51556,6 +53452,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "monitor-production-agents",
           "level": "featured"
         },
@@ -51640,6 +53540,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -51719,6 +53623,10 @@
         1238
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -51800,6 +53708,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -51879,6 +53791,10 @@
         3224
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "recommended"
@@ -51960,6 +53876,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -52039,6 +53959,10 @@
         2042
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -52120,6 +54044,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -52199,6 +54127,10 @@
         115
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -52280,6 +54212,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -52359,6 +54295,10 @@
         6202
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -52440,6 +54380,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -52520,6 +54464,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -52599,6 +54547,10 @@
         139
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -52760,6 +54712,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -52840,6 +54796,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "featured"
         }
@@ -52919,6 +54879,10 @@
         2212
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -53079,6 +55043,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -53158,6 +55126,10 @@
         11
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -53239,6 +55211,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -53318,6 +55294,10 @@
         7560
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "monitor-production-agents",
           "level": "featured"
@@ -53403,6 +55383,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -53482,6 +55466,10 @@
         23528
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "monitor-production-agents",
           "level": "featured"
@@ -53567,6 +55555,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -53647,6 +55639,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "featured"
         }
@@ -53726,6 +55722,10 @@
         48
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -53887,6 +55887,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -53967,6 +55971,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -54046,6 +56054,10 @@
         496
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -54207,6 +56219,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -54287,6 +56303,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -54366,6 +56386,10 @@
         45
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -54607,6 +56631,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "recommended"
         },
@@ -54690,6 +56718,10 @@
         1862
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -54851,6 +56883,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -54930,6 +56966,10 @@
         152
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -55011,6 +57051,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -55090,6 +57134,10 @@
         20
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -55171,6 +57219,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -55250,6 +57302,10 @@
         138
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -55331,6 +57387,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -55409,6 +57469,10 @@
         3
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -55489,6 +57553,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -55567,6 +57635,10 @@
         0
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -55647,6 +57719,10 @@
         25
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -55808,6 +57884,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -55884,6 +57964,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -55963,6 +58047,10 @@
         977
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -56044,6 +58132,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -56123,6 +58215,10 @@
         22
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -56204,6 +58300,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -56283,6 +58383,10 @@
         1214
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -56523,6 +58627,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -56602,6 +58710,10 @@
         143
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "govern-llm-policy",
           "level": "auto"
@@ -56683,6 +58795,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "govern-llm-policy",
           "level": "auto"
         }
@@ -56762,6 +58878,10 @@
         6332
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -56920,6 +59040,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -56996,6 +59120,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -57076,6 +59204,10 @@
         124
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -57237,6 +59369,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "featured"
         }
@@ -57317,6 +59453,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -57396,6 +59536,10 @@
         7799
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -57557,6 +59701,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -57637,6 +59785,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -57713,6 +59865,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -57871,6 +60027,10 @@
       "spark": [],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -57950,6 +60110,10 @@
         330
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -58031,6 +60195,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -58110,6 +60278,10 @@
         470
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -58191,6 +60363,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -58270,6 +60446,10 @@
         3023
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -58351,6 +60531,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -58431,6 +60615,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -58507,6 +60695,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -58665,6 +60857,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -58744,6 +60940,10 @@
         6458
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -58825,6 +61025,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -58901,6 +61105,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -58982,6 +61190,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -59058,6 +61270,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -59139,6 +61355,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -59218,6 +61438,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -59296,6 +61520,10 @@
         318
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -59457,6 +61685,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -59536,6 +61768,10 @@
         954
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -59617,6 +61853,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "featured"
         }
@@ -59696,6 +61936,10 @@
         5977
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "featured"
@@ -59777,6 +62021,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -59856,6 +62104,10 @@
         230
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -59937,6 +62189,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -60016,6 +62272,10 @@
         51
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -60177,6 +62437,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -60256,6 +62520,10 @@
         3905
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -60337,6 +62605,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -60416,6 +62688,10 @@
         709
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -60497,6 +62773,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -60576,6 +62856,10 @@
         4874
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -60657,6 +62941,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "recommended"
         }
@@ -60736,6 +63024,10 @@
         207
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -60897,6 +63189,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -60976,6 +63272,10 @@
         876
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -61057,6 +63357,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -61137,6 +63441,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -61214,6 +63522,10 @@
       "spark": [],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -61290,6 +63602,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -61371,6 +63687,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -61450,6 +63770,10 @@
         0
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -61531,6 +63855,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -61610,6 +63938,10 @@
         89
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -61691,6 +64023,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -61770,6 +64106,10 @@
         359
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -61851,6 +64191,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -61930,6 +64274,10 @@
         782
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -62011,6 +64359,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -62089,6 +64441,10 @@
         46
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -62170,6 +64526,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -62249,6 +64609,10 @@
         821
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -62330,6 +64694,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -62410,6 +64778,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -62486,6 +64858,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -62567,6 +64943,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -62646,6 +65026,10 @@
         1027
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -62727,6 +65111,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -62803,6 +65191,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -62884,6 +65276,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -62963,6 +65359,10 @@
         533
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -63044,6 +65444,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -63123,6 +65527,10 @@
         721
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -63204,6 +65612,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -63283,6 +65695,10 @@
         5191
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "featured"
@@ -63364,6 +65780,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -63443,6 +65863,10 @@
         78
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -63524,6 +65948,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -63603,6 +66031,10 @@
         98
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -63684,6 +66116,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -63764,6 +66200,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -63840,6 +66280,10 @@
       "days_since_commit": 1,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -64001,6 +66445,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -64077,6 +66525,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -64158,6 +66610,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -64238,6 +66694,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -64315,6 +66775,10 @@
       "spark": [],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -64391,6 +66855,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -64472,6 +66940,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -64548,6 +67020,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -64629,6 +67105,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -64708,6 +67188,10 @@
         279
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -64869,6 +67353,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "recommended"
         }
@@ -64945,6 +67433,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -65025,6 +67517,10 @@
         256
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -65186,6 +67682,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -65266,6 +67766,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -65344,6 +67848,10 @@
         612
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -65425,6 +67933,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -65504,6 +68016,10 @@
         2
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -65585,6 +68101,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "redteam-ai-system",
           "level": "auto"
         }
@@ -65664,6 +68184,10 @@
         1
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "redteam-ai-system",
           "level": "auto"
@@ -65745,6 +68269,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -65824,6 +68352,10 @@
         18
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -65905,6 +68437,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -65985,6 +68521,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -66061,6 +68601,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -66142,6 +68686,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -66222,6 +68770,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -66300,6 +68852,10 @@
         433
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -66380,6 +68936,10 @@
         17388
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -66465,6 +69025,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -66544,6 +69108,10 @@
         17388
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -66625,6 +69193,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -66705,6 +69277,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -66781,6 +69357,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -66860,6 +69440,10 @@
         115
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -66941,6 +69525,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "recommended"
         }
@@ -67020,6 +69608,10 @@
         242
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -67261,6 +69853,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -67341,6 +69937,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -67420,6 +70020,10 @@
         2114
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -67581,6 +70185,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -67660,6 +70268,10 @@
         48650
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -67741,6 +70353,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -67817,6 +70433,10 @@
       "days_since_commit": 1,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -67898,6 +70518,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -67976,6 +70600,10 @@
         272
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -68057,6 +70685,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -68137,6 +70769,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -68213,6 +70849,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -68293,6 +70933,10 @@
         160
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -68453,6 +71097,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "monitor-production-agents",
           "level": "recommended"
         },
@@ -68541,6 +71189,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         },
@@ -68624,6 +71276,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -68704,6 +71360,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "recommended"
         }
@@ -68781,6 +71441,10 @@
       "spark": [],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -68857,6 +71521,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -68938,6 +71606,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -69018,6 +71690,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "recommended"
         }
@@ -69097,6 +71773,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -69174,6 +71854,10 @@
       "spark": [],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -69250,6 +71934,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -69330,6 +72018,10 @@
         5759
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -69415,6 +72107,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         },
@@ -69498,6 +72194,10 @@
         64128
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "monitor-production-agents",
           "level": "recommended"
@@ -69587,6 +72287,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "featured"
         }
@@ -69666,6 +72370,10 @@
         16
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -69747,6 +72455,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -69826,6 +72538,10 @@
         28
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -69907,6 +72623,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -69986,6 +72706,10 @@
         161
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -70067,6 +72791,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "recommended"
         }
@@ -70146,6 +72874,10 @@
         15
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -70227,6 +72959,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "recommended"
         }
@@ -70306,6 +73042,10 @@
         3831
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -70387,6 +73127,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -70466,6 +73210,10 @@
         29020
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "monitor-production-agents",
           "level": "recommended"
@@ -70548,6 +73296,10 @@
       "spark": [],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -70627,6 +73379,10 @@
         23
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -70708,6 +73464,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -70787,6 +73547,10 @@
         52714
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -70872,6 +73636,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -70951,6 +73719,10 @@
         188528
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "featured"
@@ -71032,6 +73804,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -71111,6 +73887,10 @@
         24090
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -71192,6 +73972,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -71271,6 +74055,10 @@
         37485
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -71356,6 +74144,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -71435,6 +74227,10 @@
         92
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -71516,6 +74312,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -71595,6 +74395,10 @@
         756
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -71676,6 +74480,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -71755,6 +74563,10 @@
         19
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -71836,6 +74648,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -71916,6 +74732,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -71995,6 +74815,10 @@
         13462
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "monitor-production-agents",
           "level": "recommended"
@@ -72244,6 +75068,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -72404,6 +75232,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -72483,6 +75315,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -72561,6 +75397,10 @@
         1143
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -72642,6 +75482,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -72722,6 +75566,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -72801,6 +75649,10 @@
         111
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -73041,6 +75893,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -73120,6 +75976,10 @@
         39185
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "featured"
@@ -73201,6 +76061,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -73280,6 +76144,10 @@
         3571
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -73361,6 +76229,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -73441,6 +76313,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -73517,6 +76393,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -73675,6 +76555,10 @@
       "spark": [],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -73832,6 +76716,10 @@
       "spark": [],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -73911,6 +76799,10 @@
         47757
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -73992,6 +76884,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -74072,6 +76968,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -74148,6 +77048,10 @@
       "days_since_commit": null,
       "spark": [],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -74229,6 +77133,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -74308,6 +77216,10 @@
         97831
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "featured"
@@ -74389,6 +77301,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -74469,6 +77385,10 @@
       ],
       "use_cases": [
         {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
+        {
           "id": "serve-inference",
           "level": "auto"
         }
@@ -74548,6 +77468,10 @@
         9684
       ],
       "use_cases": [
+        {
+          "id": "sovereign-harness",
+          "level": "auto"
+        },
         {
           "id": "serve-inference",
           "level": "auto"
@@ -88869,8 +91793,8 @@
       "id": "sovereign-harness",
       "name": "Build a sovereign OSS harness",
       "icon": "\ud83e\udded",
-      "short": "Find OSS harnesses and local-model building blocks for operator-controlled infrastructure, data, policy, and continuity.",
-      "description": "Select source-reviewed OSS building blocks for operator-controlled\ndeployments. This evidence-qualified shortlist is deliberately smaller\nthan the full catalog; unassessed entries are not rejected. Cross-category\ncandidates have a local-first or local-only path and documented local-model\nsupport or model-independent control interfaces. A control library is not an\ninference runtime. Local deployment and source inspection are not a\nsovereignty certification: verify weight licenses, telemetry, tools,\nstorage, approvals, and egress for the assembled system. Custodians\nretain authority over consent and knowledge reuse. See the sovereign\nharness guide for named profiles and deployment caveats.\n",
+      "short": "Find OSS harness candidates and local-model building blocks for operator-controlled infrastructure, data, policy, and continuity.",
+      "description": "Browse OSS candidates recorded as local-first or local-only, with model\nportability of at least MAS 3 or an explicitly model-independent interface.\nThis is a discovery pool, not a sovereignty certification. Source-reviewed\nstarting points are featured/recommended; unassessed candidates remain\ndiscoverable. Inspect review status and independent claims in the evidence\nview. A control library is not an inference runtime. Verify weight licenses,\ntelemetry, tools, storage, approvals, and egress for the assembled system.\nCustodians retain authority over consent and knowledge reuse.\n",
       "featured": [
         "longhorizon-harness",
         "aura",
@@ -88893,8 +91817,7 @@
           "local-first"
         ],
         "min_model_agnostic_score": 3,
-        "include_model_independent": true,
-        "require_source_review": true
+        "include_model_independent": true
       },
       "members": {
         "featured": [
@@ -88906,7 +91829,739 @@
           "guardex-ai",
           "agentgate"
         ],
-        "auto": []
+        "auto": [
+          "9router",
+          "a3m-router",
+          "adala-data-agents",
+          "adalflow",
+          "adarubrics",
+          "adrian",
+          "adversarial-robustness-toolbox",
+          "aegisgate",
+          "ag-ui",
+          "ag2",
+          "agency-swarm",
+          "agent",
+          "agent-arena",
+          "agent-attack",
+          "agent-audit",
+          "agent-eval-arena",
+          "agent-governance-toolkit",
+          "agent-guardrails-template",
+          "agent-policy-fabric",
+          "agent-s",
+          "agent-security-scanner-mcp",
+          "agenta",
+          "agentbench",
+          "agentbench-thudm",
+          "agentdojo",
+          "agentenv-framework",
+          "agentflow-grpo",
+          "agentforge",
+          "agentgate-ai",
+          "agentgpt",
+          "agentic-guardrails",
+          "agentic-radar",
+          "agentica",
+          "agenticseek",
+          "agentkernelarena",
+          "agentlab",
+          "agentlint",
+          "agentlite-salesforce",
+          "agentops",
+          "agentrial",
+          "agents",
+          "agentscope",
+          "agentsims-sandbox",
+          "agenttrace",
+          "agentverse-openbmb",
+          "agi",
+          "agixt",
+          "agno",
+          "ai-agents-reality-check",
+          "ai-api",
+          "ai-dynamo",
+          "ai-gateway",
+          "ai-infra-guard",
+          "ai-protector",
+          "ai-seclists",
+          "ai-worker-proxy",
+          "aiaw",
+          "aichat",
+          "aider",
+          "aigoat",
+          "aionui",
+          "aisuite",
+          "aiwaves-agents",
+          "alpaca-eval",
+          "anamorpher",
+          "anthropic-cybersecurity-skills",
+          "antirion",
+          "anything-llm",
+          "apache-apisix",
+          "apfel",
+          "api-relay-audit",
+          "apisix",
+          "apps",
+          "appworld",
+          "aqbot",
+          "aqueduct",
+          "arc-agi",
+          "archestra",
+          "arena-hard-auto",
+          "ares",
+          "arguslm",
+          "arize-phoenix",
+          "armorer",
+          "art-toolkit",
+          "arxiv-mcp-server",
+          "assetopsbench",
+          "astrbot",
+          "astron-agent",
+          "atmosphere",
+          "atomic-agents",
+          "atopos31-llmio",
+          "augustus",
+          "auto-claude-code-research-in-sleep",
+          "autodan",
+          "autodan-turbo",
+          "autodefense",
+          "autogen",
+          "autojev",
+          "automated-adversial-testing-framework",
+          "autoprompt-calibration",
+          "autorag",
+          "babyagi",
+          "babysitter",
+          "backdoor-llm",
+          "baml",
+          "beeai-framework",
+          "beir",
+          "benchclaw",
+          "bentoml",
+          "bfcl",
+          "bifrost",
+          "big-bench",
+          "bigcode-evaluation-harness",
+          "bigcodebench",
+          "bipia",
+          "bisheng",
+          "bitnet-agent-harness",
+          "bitrouter",
+          "bmtools-tool-platform",
+          "botsharp",
+          "brigade",
+          "browser-use",
+          "browsergym",
+          "cage",
+          "camel",
+          "camel-prompt-injection",
+          "capbencher",
+          "casdoor",
+          "cerbia",
+          "chatdev",
+          "chateval",
+          "chemcrow-science-agent",
+          "cherry-studio",
+          "chrome-devtools-mcp",
+          "cipherchat",
+          "circle-guard-bench",
+          "circuit-breakers",
+          "classeval",
+          "claude-mem",
+          "clawx",
+          "cleverhans",
+          "cline",
+          "clinverdict-physician-curated-clinical-ai-evals-suite",
+          "cloak-cli",
+          "cmb",
+          "coai",
+          "code-review-graph",
+          "cognita",
+          "constrained-diffusion",
+          "continue",
+          "continuous-eval",
+          "copilotkit",
+          "coral",
+          "core",
+          "cowagent",
+          "crewai",
+          "crucible",
+          "crucible-bslm",
+          "cruxeval",
+          "cryptex-oss",
+          "csghub-lite",
+          "cua",
+          "dagu",
+          "datafog",
+          "datafog-python",
+          "db-gpt",
+          "deep-inception",
+          "deep-research",
+          "deep-searcher",
+          "deepchat",
+          "deepcode",
+          "deepeval",
+          "deepeval-evaluation-harness",
+          "deepresearch",
+          "deepresearchagent",
+          "deepsec",
+          "deepseek-harness",
+          "deepseek-reasonix",
+          "deepsiper-enthea",
+          "deepspeed-mii",
+          "deeptutor",
+          "deer-flow",
+          "defender",
+          "design-extract",
+          "detect-pretrain-mink",
+          "detoxify",
+          "devika",
+          "dive",
+          "do-not-answer",
+          "docsgpt",
+          "dodoguard",
+          "dokimos",
+          "dotmaps",
+          "dsh-desktop",
+          "dsh-jailbreak",
+          "dsh-workflows",
+          "dspy",
+          "dspy-dotprompt",
+          "earl",
+          "easyedit-knowledge-attacks",
+          "easyjailbreak",
+          "ecc",
+          "edict",
+          "eidolon",
+          "eko",
+          "eliza",
+          "embabel-agent",
+          "entoli",
+          "envoy-ai-gateway",
+          "err-eval",
+          "eu-reg-copilot",
+          "eval-ai-library",
+          "eval-dev-quality",
+          "eval-kit",
+          "evalbot",
+          "evalplus",
+          "evalscope",
+          "everos",
+          "every-eval-ever",
+          "evidently",
+          "evotrace",
+          "exo",
+          "factscore",
+          "fara",
+          "fast-agent",
+          "fastagency",
+          "fastchat",
+          "fieldtest",
+          "finben",
+          "finsight-ai",
+          "fireagent",
+          "firecrawl-mcp-server",
+          "flask",
+          "flock",
+          "flow-judge",
+          "flowise",
+          "forge",
+          "frai",
+          "freellmpool",
+          "frontier-agent",
+          "funcchain",
+          "garak",
+          "gateway",
+          "gauntlet",
+          "gdpval-realworks",
+          "generative-agents-stanford",
+          "genericagent",
+          "ghidra-mcp",
+          "ghost-infer",
+          "giskard",
+          "goinfer",
+          "gollm",
+          "gomodel",
+          "google-workspace-mcp",
+          "goose",
+          "gorilla-api-llm",
+          "gpqa",
+          "gpt-researcher",
+          "gptfuzz",
+          "gptme",
+          "gpustack",
+          "granite-guardian",
+          "graphrag",
+          "griptape-framework",
+          "groundcheck",
+          "grps-trtllm",
+          "guard-eval-harness",
+          "guardrails-ai",
+          "guessarena",
+          "guidance",
+          "hacxgpt-jailbreak-prompts",
+          "hallucination-leaderboard",
+          "harmbench",
+          "harmless-harnesses",
+          "harness-sdk",
+          "haystack",
+          "headroom",
+          "helicone",
+          "helm",
+          "helmet",
+          "helmor",
+          "hermes-agent",
+          "hermes-katana",
+          "hermes-rubric",
+          "hermes-webui",
+          "hexstrike-ai",
+          "hf-evaluate",
+          "higress",
+          "hindsight",
+          "hiroute",
+          "hive",
+          "holmesgpt",
+          "holon-bench",
+          "hortator",
+          "htr",
+          "huggingface-tgi",
+          "huggingface-trl",
+          "hugginggpt-jarvis",
+          "humaneval",
+          "ida-pro-mcp",
+          "idun-agent-platform",
+          "ii-agent",
+          "inference-benchmarker",
+          "inferrs",
+          "insforge",
+          "inspect-ai",
+          "instructor",
+          "intentkit",
+          "ix-autonomous-agent",
+          "izwi",
+          "jailbreak-evaluation",
+          "jailbreak-hub",
+          "jailbreak-llms",
+          "jailbreakbench",
+          "jan",
+          "jcode",
+          "jev-style",
+          "jido",
+          "jsonformer",
+          "jsonschema",
+          "judgelm",
+          "julep",
+          "jundot-omlx",
+          "kaibanjs",
+          "keel",
+          "keras-hub",
+          "kgateway",
+          "khoj",
+          "kieranklaassen-leva",
+          "klavis",
+          "kong",
+          "kuzu",
+          "lamda",
+          "langchain",
+          "langeval",
+          "langflow",
+          "langfuse",
+          "langgraph",
+          "langkit",
+          "langroid",
+          "langtrace",
+          "langwatch",
+          "lean-ctx",
+          "learnharness",
+          "legalbench",
+          "letta",
+          "librechat",
+          "lightagent",
+          "lighteval",
+          "lightrag",
+          "linkedin-mcp-server",
+          "litellm",
+          "livebench",
+          "livecodebench",
+          "llama-cpp",
+          "llama-index-agents",
+          "llm-adaptive-attacks",
+          "llm-attacks",
+          "llm-attacks-gcg",
+          "llm-backdoor",
+          "llm-eval-ci",
+          "llm-eval-harness",
+          "llm-eval-simple",
+          "llm-evalbox",
+          "llm-guard",
+          "llm-jailbreaking-defense",
+          "llm-jailbreaks",
+          "llm-landscape",
+          "llm-prompt-injection-tester",
+          "llm-router",
+          "llm-server",
+          "llm-watermark-robustness",
+          "llmapigateway",
+          "llmbar",
+          "llmbench",
+          "llmcompiler-parallel",
+          "llmio",
+          "llmmap",
+          "lm-evaluation-harness",
+          "lm-format-enforcer",
+          "lm-proxy",
+          "lmdeploy",
+          "lmeterx",
+          "lmms-eval",
+          "lmql",
+          "local-ai-toolkit",
+          "localai",
+          "localmod",
+          "long-form-factuality",
+          "longbench",
+          "lorax",
+          "lotti",
+          "luckypipewrench-pipelock",
+          "mac-llm-bench",
+          "mac-mini-llm-roster",
+          "magentic",
+          "maibot",
+          "makerbench-hwe",
+          "markdownify-mcp",
+          "marvin",
+          "mastra",
+          "mateval",
+          "math",
+          "mathbench",
+          "mcp-agent",
+          "mcp-context-forge",
+          "mcp-playwright",
+          "mcp-server",
+          "mcp-use",
+          "mcphub-nvim",
+          "mda",
+          "medqa",
+          "medusa",
+          "mem0-memory-layer",
+          "memory-poisoning-persistence",
+          "memorylens",
+          "mental-health-llm-eval",
+          "metagpt",
+          "metorial",
+          "metr-task-standard",
+          "metrillm",
+          "microsoft-agent-framework",
+          "microsoft-mcp",
+          "mimir",
+          "mind2web",
+          "mini-omega-lock",
+          "mini-swe-agent",
+          "mirascope",
+          "mlc-llm",
+          "mle-bench",
+          "mlflow-ai-gateway",
+          "mlx-omni-server",
+          "mm-plan",
+          "mmlu-pro",
+          "mmmu",
+          "mnemebrain-benchmark",
+          "mobile-mcp",
+          "model-flux",
+          "modelbench",
+          "modelscan",
+          "moonshot",
+          "mt-bench",
+          "mteb",
+          "multiagent-ai-evaluator",
+          "multilingual-llm-safety-bench",
+          "musr",
+          "n8n-mcp",
+          "nadirclaw",
+          "nanobot",
+          "nanobrowser",
+          "nanogcg",
+          "needle-in-haystack",
+          "nemo-guardrails",
+          "neo",
+          "neuroguard",
+          "new-api",
+          "nexa-gauge",
+          "nexent",
+          "nod",
+          "node-llama-cpp",
+          "nyro",
+          "ogx",
+          "oh-my-knowledge",
+          "oh-my-pi",
+          "ollama",
+          "ollive-ai-assistant",
+          "olmes",
+          "ome",
+          "omlx",
+          "omniroute",
+          "one-api",
+          "open-design",
+          "open-instruct",
+          "open-interpreter",
+          "open-next-router",
+          "open-prompt-injection",
+          "open-rag-eval",
+          "open-swe",
+          "openagent",
+          "openagentbench",
+          "openagents-org",
+          "openagents-xlang",
+          "openai-agents-sdk",
+          "openai-evals",
+          "openai-preparedness",
+          "openattack",
+          "openclaw-llm-bench",
+          "openclaw-middleware-suite",
+          "openclaw-skills-security",
+          "opencli",
+          "opencode",
+          "opencode-llm-proxy",
+          "opencode-models-discovery",
+          "opencompass",
+          "openfang",
+          "openhands",
+          "openinfer",
+          "openinterpreter",
+          "openlit",
+          "openllm",
+          "openllmetry",
+          "openmanus",
+          "openmind-jailbreak-lab",
+          "openrlhf",
+          "opik",
+          "or-bench",
+          "oss-llmops-stack",
+          "osworld",
+          "otoroshi-llm-extension",
+          "otter",
+          "ouro-loop",
+          "ouroboros",
+          "outlines",
+          "outputguard",
+          "page-agent",
+          "pair-jailbreak",
+          "pairjudge",
+          "pandalm",
+          "pandaprobe",
+          "parallax",
+          "parry-guard",
+          "pdf-prompt-injection-toolkit",
+          "pentestagent",
+          "phone-harness",
+          "pint-benchmark",
+          "pipelock",
+          "plandex",
+          "planning-with-files",
+          "plano",
+          "play-bench",
+          "plexiglass",
+          "portkey-gateway",
+          "praetorian-inc-augustus",
+          "praisonai",
+          "precisionmembench",
+          "presidio",
+          "privategpt",
+          "prometheus-eval",
+          "prompt-guard",
+          "prompt-hacker-collections",
+          "promptbench",
+          "promptfoo",
+          "promptimize",
+          "promptinject",
+          "promptmap",
+          "prompttools",
+          "prompty",
+          "proofrag",
+          "ps-fuzz",
+          "purple-llama",
+          "py-xiaozhi",
+          "pydantic-ai",
+          "pydantic-ai-shields",
+          "pydanticai",
+          "pyrit",
+          "pytector",
+          "qa-metrics",
+          "quantum-free-router",
+          "r-judge",
+          "r2r",
+          "rag-benchmarking",
+          "rag-eval-pack",
+          "rag-security-scanner",
+          "ragaai-catalyst",
+          "ragas",
+          "ragas-evaluation-harness",
+          "ragchecker",
+          "ragflow",
+          "ragrank",
+          "raguard",
+          "rain-self-alignment",
+          "ramalama",
+          "rd-agent-microsoft",
+          "reame",
+          "rebuff",
+          "redairange",
+          "redamon",
+          "redforge-ai",
+          "refusebench",
+          "renellm",
+          "repoagentbench",
+          "respan-gateway",
+          "responsible-ai-toolbox",
+          "reverseclabs-spikee",
+          "rewardbench",
+          "rewardharness",
+          "rivet",
+          "routectl",
+          "routellm",
+          "routerly",
+          "row-bot",
+          "ruflo",
+          "safe-zone",
+          "safedecoding",
+          "safetybench",
+          "salad-bench",
+          "sandbase-harness",
+          "sandlock",
+          "scaffold-bench",
+          "scicode",
+          "scienceqa",
+          "sea-star",
+          "secureagentics-adrian",
+          "securemcp",
+          "semantic-kernel",
+          "sentinel-ai",
+          "seojoonkim-prompt-guard",
+          "serena",
+          "serverlessllm",
+          "sglang",
+          "shekel",
+          "shieldlm",
+          "shimmy",
+          "sie",
+          "sim",
+          "simonw-llm",
+          "simple-evals",
+          "skill-lab",
+          "skillcorpus",
+          "smarterrouter",
+          "smg",
+          "smolagents",
+          "smooth-llm",
+          "sob",
+          "soduwork",
+          "solace-agent-mesh",
+          "sorry-bench",
+          "sovereign-harness-guard",
+          "spikee",
+          "spring-ai-alibaba",
+          "spring-ai-privacy-guardrails",
+          "sral-framework",
+          "state-harness",
+          "statebind-guard",
+          "storm",
+          "strands",
+          "strong-reject",
+          "superagent",
+          "superagi",
+          "suprawall",
+          "swarm-openai",
+          "swarms",
+          "swe-agent",
+          "swe-bench",
+          "swiftlm",
+          "swt-bench",
+          "symphony",
+          "t-eval",
+          "t3mp3st",
+          "tabularis",
+          "tambo",
+          "tap-jailbreak",
+          "tarsier-web-perception",
+          "taskweaver",
+          "tau2-bench",
+          "text-embeddings-inference",
+          "text-generation-webui",
+          "textattack",
+          "textgrad",
+          "theagentcompany",
+          "tiny-vllm",
+          "tokencost",
+          "tokligence-gateway",
+          "tonic-validate",
+          "toolbench",
+          "toolbench-tool-learning",
+          "toolemu",
+          "tracecat",
+          "tracekit",
+          "traceloop-hub",
+          "tracely-ai",
+          "trellm",
+          "tribe",
+          "trpc-agent-go",
+          "trulens",
+          "trulens-agent-starter",
+          "trustllm",
+          "trustloopguard",
+          "trustmebro",
+          "truthfulqa",
+          "turix-cua",
+          "turtle",
+          "tuui",
+          "txtai",
+          "typechat",
+          "ufo",
+          "ui-tars-desktop",
+          "ultraeval",
+          "unitxt",
+          "unity-mcp",
+          "upsonic",
+          "uqlm",
+          "verba",
+          "verirun",
+          "vero-eval",
+          "vibe-kanban",
+          "vibe-skills",
+          "vibe-trading",
+          "vietnamese-secretary-llm",
+          "vigil-llm",
+          "vllm",
+          "vllm-qwen",
+          "vlmeval-kit",
+          "vocode-core",
+          "voltagent",
+          "voyager",
+          "wanwu",
+          "web-llm",
+          "web-ui",
+          "webarena",
+          "webvoyager-multimodal",
+          "webwright",
+          "wildbench",
+          "wildguard",
+          "windsurfapi",
+          "wmdp",
+          "workarena",
+          "wraith-challenges",
+          "www-project-llm-verification-standard",
+          "xagent",
+          "xcodebuildmcp",
+          "xgrammar",
+          "xiaozhi-esp32",
+          "xinference",
+          "yaicli",
+          "yaramint",
+          "zcode",
+          "zeroclaw",
+          "zeroeval",
+          "zerostack",
+          "zpokenclaw"
+        ]
       }
     },
     {

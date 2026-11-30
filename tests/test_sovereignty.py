@@ -8,7 +8,7 @@ import pytest
 import yaml
 from jsonschema import Draft202012Validator, ValidationError
 
-from scripts.build_graph import resolve_use_case_membership
+from scripts.build_graph import load_entries, load_use_cases, resolve_use_case_membership
 from scripts.sovereignty import DIMENSIONS, REPO, load_evidence, validate_source
 
 SOURCE = {
@@ -142,7 +142,8 @@ def test_model_score_applicability():
             validator.validate({**entry, "model_interface": interface, "model_agnostic_score": score})
 
 
-def test_source_qualified_lens_keeps_na_controls_without_unassessed_matches():
+@pytest.mark.parametrize("require_source", [False, True])
+def test_lens_keeps_eligibility_separate_from_optional_source_review(require_source):
     entries = [
         {
             "id": "control",
@@ -184,7 +185,7 @@ def test_source_qualified_lens_keeps_na_controls_without_unassessed_matches():
             "deployment_postures": ["local-only", "local-first"],
             "min_model_agnostic_score": 3,
             "include_model_independent": True,
-            "require_source_review": True,
+            "require_source_review": require_source,
         },
     }
     membership, enriched = resolve_use_case_membership(
@@ -195,8 +196,21 @@ def test_source_qualified_lens_keeps_na_controls_without_unassessed_matches():
             for id_ in ["control", "runtime", "hosted", "low-score"]
         },
     )
-    assert set(membership) == {"control", "runtime"}
-    assert enriched[0]["members"]["featured"] == []
+    expected = {"control", "runtime"} if require_source else {"control", "runtime", "unknown"}
+    assert set(membership) == expected
+    assert enriched[0]["members"]["featured"] == ([] if require_source else ["unknown"])
+
+
+def test_sovereign_discovery_does_not_depend_on_assessment_coverage():
+    entries = load_entries()
+    lens = next(item for item in load_use_cases()[0] if item["id"] == "sovereign-harness")
+    assessments, _ = load_evidence(entries)
+    without_reviews, _ = resolve_use_case_membership([lens], entries)
+    with_reviews, _ = resolve_use_case_membership([lens], entries, assessments=assessments)
+    assert without_reviews == with_reviews
+    assert "langgraph" in without_reviews
+    assert "llama-cpp" in without_reviews
+    assert any(entry_id not in assessments for entry_id in without_reviews)
 
 
 def test_html_payload_cannot_terminate_data_script(tmp_path, monkeypatch):
