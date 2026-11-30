@@ -26,8 +26,16 @@ No backend-equivalence, zero-egress, or safety-effectiveness result is claimed.
 The [evidence view](../visuals/sovereignty.html) exposes independent dimensions,
 source ranges, metadata availability, applicability, and a directed optional
 component relationship. The graph's general adjacency remains unchanged in
-meaning. The sovereign lens now has five qualified candidates rather than
-hundreds of auto-matches; broader starting points remain in the full atlas.
+meaning. The original v0.5.0 lens mistakenly made source-review coverage a
+membership gate and reduced 735 candidates to five. All 731 hidden candidates
+still existed in the registry; no entries had been removed.
+
+The discovery correction removes that gate while preserving posture,
+portability, and N/A applicability. The candidate pool has **736 entries**:
+all 735 original candidates plus LongHorizon Harness. Five source-reviewed
+starting points remain featured/recommended within that pool. The separate
+evidence filter distinguishes reviewed from unassessed entries; neither
+membership nor source review certifies an assembled deployment as sovereign.
 
 ## Follow-up admission decisions
 
@@ -87,7 +95,7 @@ JSON, and the evidence view without writing files. A standalone
 Pages site assembly copies the evidence artifact alongside the two graph
 viewers. Workflow permissions, triggers, and pinned actions are unchanged.
 
-Verification passed all 166 hermetic tests, Ruff lint/format, registry and
+Verification passed all 168 hermetic tests, Ruff lint/format, registry and
 evidence schemas, generator drift, semantic differences from the published
 baseline, and credential-pattern scanning. Isolated Chromium checks exercised
 2D/3D N/A details/filtering, evidence filters, source anchors, both themes,

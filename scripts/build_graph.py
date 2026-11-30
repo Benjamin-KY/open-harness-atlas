@@ -214,7 +214,7 @@ def resolve_use_case_membership(
                 eid for eid, assessment in (assessments or {}).items()
                 if assessment["evidence_level"] == "source-reviewed"
             }
-        if require_source:
+        if require_source or postures or min_score is not None or include_independent:
             featured = [eid for eid in featured if _matches_use_case(by_id[eid], auto_match, eligible)]
             recommended = [
                 eid for eid in recommended if _matches_use_case(by_id[eid], auto_match, eligible)

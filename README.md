@@ -22,7 +22,9 @@ or [read the deployment and sovereignty guide](docs/sovereign-harnesses.md).
 **Evidence-first sovereignty:** [inspect the sovereign evidence view](visuals/sovereignty.html)
 and [the applicability/governance decision](docs/sovereignty-evidence-proposal.md).
 It separates runtimes from controls/tools, independent evidence dimensions,
-unknowns, and sourced relationships. Six bounded source assessments are not
+unknowns, and sourced relationships. The sovereign lens is a broad discovery
+pool; source-review status is separate, not a requirement for appearing in it.
+Six bounded source assessments are not
 a whole-atlas audit; no live-backend equivalence was tested. The v0.5.0
 N/A applicability policy was owner-approved on November 30, 2026 under a
 [documented one-time governance exception](GOVERNANCE.md#v050-owner-authorized-exception).
