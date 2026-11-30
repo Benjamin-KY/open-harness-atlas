@@ -52537,10 +52537,10 @@
   "use_cases": [
     {
       "id": "sovereign-harness",
-      "name": "Build a sovereign harness",
+      "name": "Build a sovereign OSS harness",
       "icon": "\ud83e\udded",
-      "short": "Find local-model building blocks for operator-controlled infrastructure, data, policy, and continuity.",
-      "description": "Cross-category candidates with a local-first or local-only deployment\npath and documented local-model support or model-independent control\ninterfaces. A control library is not an inference runtime. Local deployment is not a\nsovereignty certification: verify weight licenses, telemetry, tools,\nstorage, approvals, and egress for the assembled system. Custodians\nretain authority over consent and knowledge reuse. See the sovereign\nharness guide for named profiles and deployment caveats.\n",
+      "short": "Find OSS harnesses and local-model building blocks for operator-controlled infrastructure, data, policy, and continuity.",
+      "description": "Select registry-admitted OSS harnesses and building blocks for sovereign,\noperator-controlled deployments. Cross-category candidates have a\nlocal-first or local-only path and documented local-model support or\nmodel-independent control interfaces. A control library is not an\ninference runtime. Local deployment is not a\nsovereignty certification: verify weight licenses, telemetry, tools,\nstorage, approvals, and egress for the assembled system. Custodians\nretain authority over consent and knowledge reuse. See the sovereign\nharness guide for named profiles and deployment caveats.\n",
       "featured": [
         "llama-cpp",
         "litellm",

@@ -6,6 +6,14 @@ follows [SemVer](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed - explicit sovereign OSS positioning
+
+- Made sovereign OSS harnesses prominent in the README introduction,
+  quick links, named examples, guide, viewer lens, and social descriptions.
+- Distinguished registry-admitted OSS runtimes and controls from educational,
+  hosted-dependent, and unpublished profiles. No registry entries, counts,
+  selection criteria, or lens IDs changed.
+
 ### Added - five-month discovery refresh and sovereign harness lens
 
 - Added 68 source-backed projects created within June 30-November 30, 2026;

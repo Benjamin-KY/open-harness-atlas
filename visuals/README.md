@@ -24,12 +24,19 @@ survive the next build — change the generator (or the YAML source) instead.
 
 | File | Notes |
 |------|-------|
-| `index.html` | Primary 3D WebGL viewer (3d-force-graph + Three.js, bundled). Camera orbit, fly-to-focus, particle-flow edges, faceted filters, 9-lens "I need a harness for…" entry points including sovereign harnesses, 6 curated supply-chain overlays, BFS path finder, CSV export, share link, deep-link via URL fragment. |
+| `index.html` | Primary 3D WebGL viewer (3d-force-graph + Three.js, bundled). Camera orbit, fly-to-focus, particle-flow edges, faceted filters, 9-lens "I need a harness for…" entry points including sovereign OSS harnesses, 6 curated supply-chain overlays, BFS path finder, CSV export, share link, deep-link via URL fragment. |
 | `2d.html` | Classic 2D layout (D3 force-directed). Same data + same filter/search/lens/chain UX as the 3D viewer; adds mini-map, compare mode, cluster-layout toggle, PNG export. |
 
 Both viewers consume `graph-data.json` + `companion/use_cases.yaml` +
 `companion/supply_chains.yaml`. They are served by the GitHub Pages
 deployment from `.github/workflows/pages.yml` on every push to `main`.
+
+The **sovereign OSS harnesses** lens uses the stable
+`#lens=sovereign-harness` URL in both viewers. It highlights OSS candidates
+for local-model, operator-controlled stacks, not every atlas entry or a
+certified sovereign deployment. The
+[sovereign OSS guide](../docs/sovereign-harnesses.md) separates runtime and
+control building blocks from educational, hosted-dependent, and unpublished profiles.
 
 ## Palette (mirrors `harmless-harnesses` `BRAND.md`)
 

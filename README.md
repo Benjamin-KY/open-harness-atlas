@@ -2,17 +2,22 @@
 
 > *Created by **[Ben Kereopa-Yorke](https://github.com/Benjamin-KY)**, Co-Founder at **[Australi.ai](https://australi.ai)**.*
 
-### **The OSS layer that makes model-agnostic AI workloads possible.**
+### **OSS harnesses for model-agnostic and sovereign AI workloads.**
 
 *A curated, jurisdiction-neutral catalog and knowledge graph of free,
 open-source harnesses — governance, agent, evaluation, red-team,
-routing — and free education resources.*
+routing — and free education resources, including **sovereign OSS harnesses**
+and building blocks for **operator-controlled AI**.*
 
 [![License: Apache 2.0](https://img.shields.io/badge/code-Apache--2.0-blue?style=flat-square)](LICENSE)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/content-CC%20BY--SA%204.0-d68910?style=flat-square)](LICENSE-DOCS)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue?style=flat-square)](pyproject.toml)
 [![Entries: 928](https://img.shields.io/badge/entries-928-1f3a5f?style=flat-square)](docs/)
 [![OSI-licensed](https://img.shields.io/badge/license_filter-OSI_only-28a745?style=flat-square)](GOVERNANCE.md)
+
+**Looking for sovereign OSS harnesses?**
+[Browse the sovereign OSS lens](https://benjamin-ky.github.io/open-harness-atlas/#lens=sovereign-harness)
+or [read the deployment and sovereignty guide](docs/sovereign-harnesses.md).
 
 ---
 
@@ -38,7 +43,7 @@ routing — and free education resources.*
 > **🎯 Entry points** ("I need a harness for…") — nine curated lenses
 > (evaluate an LLM, red-team an AI system, monitor production agents, build a
 > RAG agent, serve inference, route across providers, govern LLM policy,
-> learn the stack, build a sovereign harness) filter the graph to candidate entries for
+> learn the stack, build a sovereign OSS harness) filter the graph to candidate entries for
 > that job, with featured / recommended / auto-matched tiers. Deep-link
 > with `#lens=evaluate-llm`.
 > **🔗 Harness supply chains** — six curated directional stacks
@@ -166,16 +171,33 @@ comparable.
 
 ---
 
-## Sovereign harnesses
+## Sovereign OSS harnesses
 
-The [sovereign harness guide](docs/sovereign-harnesses.md) covers local-model
-operation, infrastructure and data control, enforceable policy, auditability,
-and custodian authority across the six categories. It includes explicitly
-sovereign project profiles with publication and hosted-dependency caveats.
-This is a selection lens, not a sovereignty certification or a seventh category.
-Open the [sovereign viewer lens](https://benjamin-ky.github.io/open-harness-atlas/#lens=sovereign-harness);
-the [dated refresh report](docs/refresh-2026-11-30.md) records admissions
-and coverage limits.
+**The atlas includes sovereign OSS harnesses and open-source building blocks
+for local-model, operator-controlled deployments.** These cover agent execution,
+policy enforcement, auditable decisions, and control over infrastructure and data.
+
+Examples already admitted to the registry:
+
+| Project | OSS license | Catalogued role |
+|---|---|---|
+| [Entoli](registry/agent/entoli.yaml) | AGPL-3.0 | Desktop/Android agent with configurable endpoints and a local llama-server path. |
+| [Sea-Star](registry/agent/sea-star.yaml) | MIT | Local-model agent with cited vault retrieval and MCP interfaces. |
+| [Sovereign Harness Guard](registry/governance/sovereign-harness-guard.yaml) | MIT | Deterministic local action checks and Git validation gates; not an inference runtime. |
+| [CAGE](registry/governance/cage.yaml) | Apache-2.0 | Reference action-policy engine with signed decisions and independently verifiable receipts. |
+
+These examples are early-stage projects, not certified production stacks.
+The [sovereign OSS guide](docs/sovereign-harnesses.md) separates local inference
+from model-independent controls and labels educational material,
+hosted dependencies, and unpublished designs separately. Check model-weight
+licenses, telemetry, tool egress, permissions, and custodian authority for
+the assembled deployment.
+
+**Not all 928 atlas entries are sovereign harnesses.** The
+[sovereign OSS viewer lens](https://benjamin-ky.github.io/open-harness-atlas/#lens=sovereign-harness)
+is a cross-category candidate selection, not a seventh category, an air-gap
+guarantee, or a sovereignty certification. The
+[dated refresh report](docs/refresh-2026-11-30.md) records admissions and coverage limits.
 
 ## The six categories
 

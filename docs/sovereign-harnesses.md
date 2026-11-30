@@ -1,4 +1,10 @@
-# Sovereign harnesses
+# Sovereign OSS harnesses
+
+**The atlas catalogues sovereign OSS harnesses and open-source building
+blocks for local-model, operator-controlled AI.** Registry-admitted runtime
+and control examples follow the OSI-license inclusion policy. Educational
+material, hosted-dependent tooling, and unpublished designs are labelled
+separately; appearing in a profile does not establish an OSS runtime admission.
 
 Sovereignty is a cross-category deployment and governance concern, not a
 seventh harness category. A sovereign deployment gives its operators and
@@ -11,7 +17,7 @@ does not establish sovereignty for the complete system.
 
 ## Cross-category lens
 
-Open the [sovereign harness viewer lens](https://benjamin-ky.github.io/open-harness-atlas/#lens=sovereign-harness).
+Open the [sovereign OSS harness viewer lens](https://benjamin-ky.github.io/open-harness-atlas/#lens=sovereign-harness).
 Start with `deployment_posture: local-only` or `local-first` and a
 `model_agnostic_score` of at least 3. These fields identify candidates for
 local-model deployment and model-independent controls; they do not prove
@@ -59,6 +65,8 @@ the corresponding model-portability and deployment assessments.
 
 ### Local inference and operator-owned execution
 
+**Registry-admitted OSS runtime examples.**
+
 | Project | Published surface | Important boundary |
 |---|---|---|
 | [Entoli](../registry/agent/entoli.yaml) | Desktop and Android coding runtime; Android llama-server integration and configurable endpoints. | Review model downloads, weight licenses, local command access, and any hosted endpoint selected by the operator. |
@@ -73,6 +81,8 @@ Its safety guide explicitly warns that plugins and commands can access
 host files, networks, and credentials.
 
 ### Local authority and independently checkable evidence
+
+**Registry-admitted OSS control building blocks, not model runtimes.**
 
 [Sovereign Harness Guard](../registry/governance/sovereign-harness-guard.yaml)
 publishes a deterministic Python action guard and Git validation gates.
@@ -93,6 +103,11 @@ tool-mediation, receipt, or attestation surfaces. They do not require a
 particular generating model. Verify key custody, policy distribution,
 signer separation, and mediation of all relevant actions; an offline-valid
 receipt cannot prove that an uninstrumented action never occurred.
+
+## Education, hosted tooling, and unpublished designs
+
+These profiles supply context and document boundaries. They are not
+endorsements of complete, locally sovereign OSS execution stacks.
 
 ### Reusable sovereign workflow material is not a runtime
 
