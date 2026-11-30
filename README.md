@@ -19,12 +19,13 @@ and building blocks for **operator-controlled AI**.*
 [Browse the sovereign OSS lens](https://benjamin-ky.github.io/open-harness-atlas/#lens=sovereign-harness)
 or [read the deployment and sovereignty guide](docs/sovereign-harnesses.md).
 
-**Evidence-first review proposal:** [inspect the sovereign evidence view](visuals/sovereignty.html)
-and [the applicability/governance proposal](docs/sovereignty-evidence-proposal.md).
+**Evidence-first sovereignty:** [inspect the sovereign evidence view](visuals/sovereignty.html)
+and [the applicability/governance decision](docs/sovereignty-evidence-proposal.md).
 It separates runtimes from controls/tools, independent evidence dimensions,
 unknowns, and sourced relationships. Six bounded source assessments are not
-a whole-atlas audit; no live-backend equivalence was tested. The proposed
-N/A scoring policy is awaiting the required governance discussion before merge.
+a whole-atlas audit; no live-backend equivalence was tested. The v0.5.0
+N/A applicability policy was owner-approved on November 30, 2026 under a
+[documented one-time governance exception](GOVERNANCE.md#v050-owner-authorized-exception).
 
 ---
 
@@ -82,7 +83,7 @@ N/A scoring policy is awaiting the required governance discussion before merge.
 > for immutable sources, exclusions, and 13 deferred candidates. This is a
 > curated snapshot, not an exhaustive inventory or security certification.
 > The [quality follow-up](docs/sovereignty-quality-2026-11-30.md) admits two
-> previously deferred agent runtimes in this review branch (**930 total**);
+> previously deferred agent runtimes in v0.5.0 (**930 total**);
 > 11 retain specific source-review blockers. The original snapshot is unchanged.
 >
 > 🚀 **June 2026 snapshot — v0.4.0 → v0.4.3 (all shipped 2026-06-15).** The registry held **860 entries** across

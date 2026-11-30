@@ -1,10 +1,10 @@
 # Sovereignty quality follow-up - November 30, 2026
 
-**Review proposal, not a whole-atlas audit or deployed release.**
+**v0.5.0 quality follow-up, not a whole-atlas audit or sovereignty certification.**
 
 The original [November snapshot](refresh-2026-11-30.md) remains historically
 accurate: 68 additions and 928 entries. This follow-up adds two of its
-13 deferred projects, bringing the review branch to **930 entries**.
+13 deferred projects, bringing the registry to **930 entries**.
 The original discovery window remains June 30-November 30, 2026.
 
 ## Evidence and honest limits
@@ -56,12 +56,14 @@ finding that the project is unsafe.
 
 Eighteen controls, tool interfaces, evaluation helpers, and conceptual resources
 previously received MAS 5 despite lacking a demonstrated inference-portability
-surface. The review branch proposes N/A with explicit applicability instead.
+surface. v0.5.0 uses N/A with explicit applicability instead.
 These corrections do not establish effectiveness, egress safety, or consent.
 
-The [policy proposal](sovereignty-evidence-proposal.md) preserves numeric MAS
-definitions and explains the required review gate. Discussions-disabled blocks
-the required 14-day process; no automatic merge or policy publication is intended.
+The [policy rationale and decision](sovereignty-evidence-proposal.md) preserves
+numeric MAS definitions. On November 30, 2026, the owner explicitly authorized
+merge of PR #4 under a one-time exception to the discussion window.
+Discussions was disabled; no 14-day review was held or claimed. The normal
+process remains unchanged for future substantive policy changes.
 
 ## Reproduction and verification
 
@@ -82,7 +84,10 @@ CI/security boundaries do not need modification. Check mode compares SVG,
 JSON, and the evidence view without writing files. A standalone
 `python scripts/build_sovereignty.py --check` is also available.
 
-Verification passed all 165 hermetic tests, Ruff lint/format, registry and
+Pages site assembly copies the evidence artifact alongside the two graph
+viewers. Workflow permissions, triggers, and pinned actions are unchanged.
+
+Verification passed all 166 hermetic tests, Ruff lint/format, registry and
 evidence schemas, generator drift, semantic differences from the published
 baseline, and credential-pattern scanning. Isolated Chromium checks exercised
 2D/3D N/A details/filtering, evidence filters, source anchors, both themes,

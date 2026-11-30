@@ -1,6 +1,6 @@
-# Proposed v0.5.0: applicability and evidence, not a new ranking
+# v0.5.0: applicability and evidence, not a new ranking
 
-**Status: review branch only. Not approved or merged policy.**
+**Status: owner-approved for v0.5.0 on November 30, 2026; adopted through PR #4.**
 
 ## Preserve the atlas's reasoning
 
@@ -10,18 +10,18 @@ properties, not proof of data/custodian sovereignty. Keep the six categories,
 jurisdiction neutrality, conservative capability descriptions, OSI/free-use
 admission criteria, and independent axes. No composite sovereignty score.
 
-## Proposed model-score applicability
+## Model-score applicability
 
 Numeric MAS 0-5 retains every definition in the
 [existing rubric](sovereignty-rubric.md). Five means demonstrated interchangeable
 inference behaviour, not merely that a library is independent of generating
 models. Zero means provider lock-in, not absence of a model call.
 
-Add optional `model_interface`: `inference`, `model-independent`, or
+Optional `model_interface` declares `inference`, `model-independent`, or
 `educational`. Explicit inference requires an integer MAS. Non-inference
 interfaces require `model_agnostic_score: null`, rendered **N/A (non-inference)**.
 Legacy unlabelled numeric entries remain schema-compatible, not newly verified.
-Eighteen November records are proposed applicability corrections.
+Eighteen November records receive applicability corrections.
 Auxiliary classifiers, integrations, and hosted dependencies still require review.
 
 ## Evidence-qualified discovery
@@ -43,21 +43,25 @@ relationship describes an optional external CLI, not a mandatory dependency.
 No relationship is inferred from general graph adjacency.
 
 Backend checks support `not-run` and `not-applicable`.
-This proposal deliberately cannot express fixture or live-backend success without a
+This evidence schema deliberately cannot express fixture or live-backend success without a
 future schema and reproducible execution-record design. All inference
 assessments here are **not-run**. Upstream fixtures are source evidence,
 not tests executed by the atlas.
 
-## Review and release gate
+## Owner authorization and release decision
 
-This is a material rubric change under GOVERNANCE §7/§9. The proposed minor
-release is v0.5.0; `0.5.0.dev0` is only a review-branch version.
-GitHub Discussions was disabled when checked on November 30, 2026.
-The owner must enable Discussions, open a substantive proposal thread,
-allow the required **14-day discussion window**, resolve review objections,
-and approve the PR before merge. A draft PR or issue alone does not satisfy
-that process. No repository settings or CI/security boundaries are changed.
+This is treated as a material rubric change under GOVERNANCE §7/§9 and
+released as minor version v0.5.0. The implementation was first published
+as a draft PR with version `0.5.0.dev0`.
 
-Rollback before merge: close the draft PR; `main` is unaffected.
-After an approved merge: revert the implementation commit normally, regenerate
-artifacts, and record any policy reversal through the same governance process.
+On **November 30, 2026**, the repository owner explicitly authorized a
+one-time exception to the discussion window and merge of
+[PR #4](https://github.com/Benjamin-KY/open-harness-atlas/pull/4).
+GitHub Discussions was disabled; no 14-day discussion was held or claimed.
+The exception is recorded in GOVERNANCE and CHANGELOG and applies only to
+this PR. Future substantive policy changes retain the normal process.
+Repository settings, security protections, workflow permissions, triggers,
+and pinned actions remain unchanged; Pages assembly adds only an asset-copy step.
+
+Rollback: revert the PR's merge commit normally, regenerate artifacts, and
+record any policy reversal through the normal governance process.

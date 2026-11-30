@@ -18,18 +18,19 @@ does not establish sovereignty for the complete system.
 ## Cross-category lens
 
 Open the [sovereign OSS harness viewer lens](https://benjamin-ky.github.io/open-harness-atlas/#lens=sovereign-harness).
-**Review-branch proposal:** the lens now requires a bounded source assessment,
+**Evidence-qualified selection:** the lens requires a bounded source assessment,
 `deployment_posture: local-only` or `local-first`, and either numeric MAS
 at least 3 or an explicitly model-independent control/tool interface.
 The [evidence view](../visuals/sovereignty.html) exposes all catalog entries,
 including unassessed ones, without conflating them with the qualified shortlist.
 These fields do not prove that a configuration has no external dependencies. A policy
 engine, verifier, or tool library that does not call a model is a building
-block, not an inference runtime. Under the proposed
+block, not an inference runtime. Under the v0.5.0
 [applicability policy](sovereignty-evidence-proposal.md), such a surface
 has N/A, not MAS 5 or 0. The six bounded assessments are not a full audit.
-The original numeric 0-5 meanings are unchanged; the proposal requires
-governance review before publication on `main`.
+The original numeric 0-5 meanings are unchanged. The owner authorized this
+policy under the [one-time governance exception](../GOVERNANCE.md#v050-owner-authorized-exception)
+recorded for PR #4.
 
 | Dimension | Evidence to require before deployment |
 |---|---|

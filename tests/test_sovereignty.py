@@ -1,4 +1,8 @@
 from copy import deepcopy
+from html.parser import HTMLParser
+from shlex import split
+from shutil import copyfile
+from urllib.parse import urlsplit
 
 import pytest
 import yaml
@@ -250,3 +254,37 @@ def test_graph_check_reports_drift_without_creating_files(tmp_path, monkeypatch)
     before = {path.name: path.read_bytes() for path in tmp_path.iterdir()}
     assert build_graph.main(["--check"]) == 1
     assert before == {path.name: path.read_bytes() for path in tmp_path.iterdir()}
+
+
+def test_pages_packages_evidence_links_from_both_viewers(tmp_path):
+    workflow = yaml.safe_load((REPO / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8"))
+    assemble = next(
+        step["run"] for step in workflow["jobs"]["build"]["steps"] if step["name"] == "Assemble site"
+    )
+    site = tmp_path / "_site"
+    site.mkdir()
+    for line in assemble.splitlines():
+        command = split(line)
+        if len(command) == 3 and command[0] == "cp" and command[1].endswith(".html"):
+            source = (REPO / command[1]).resolve()
+            destination = (tmp_path / command[2]).resolve()
+            assert source.parent == (REPO / "visuals").resolve()
+            assert destination.parent == site.resolve()
+            copyfile(source, destination)
+
+    class EvidenceLinks(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.paths = []
+
+        def handle_starttag(self, tag, attrs):
+            href = dict(attrs).get("href") or ""
+            if tag == "a" and urlsplit(href).path == "sovereignty.html":
+                self.paths.append(urlsplit(href).path)
+
+    for name in ("index.html", "2d.html"):
+        links = EvidenceLinks()
+        links.feed((site / name).read_text(encoding="utf-8"))
+        assert links.paths, f"{name} has no evidence link"
+        for path in links.paths:
+            assert (site / path).read_bytes() == (REPO / "visuals" / path).read_bytes()
