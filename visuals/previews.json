@@ -1,12 +1,15 @@
 {
-  "captured_at": "2026-11-30T03:26:39.812751+00:00",
+  "captured_at": "2026-11-30T05:12:09.598734+00:00",
   "coverage": {
     "entries": 930,
     "edges": 3517,
     "candidates": 736,
-    "assessments": 6
+    "assessments": 6,
+    "lenses": 9,
+    "chains": 7,
+    "stack_revision": "6a7a644defd2ef1f4a20221a59df0cc5ae5099681d8a137daae624c1e8699eff"
   },
-  "source_data_revision": "f1c664b259352db2",
+  "source_data_revision": "f5b0b94fdf5c077b",
   "rendering": "Isolated sandboxed browser; loopback files; verified local JS; system fonts; HTTPS blocked.",
   "browser_channel": "msedge",
   "assets": [
@@ -33,10 +36,96 @@
       "revalidated_count": 736
     }
   ],
+  "stack_rendering": [
+    {
+      "viewer": "index.html",
+      "chain": "sovereign-harness-stack",
+      "layers": 9,
+      "links": 8
+    },
+    {
+      "viewer": "index.html",
+      "chain": "serve-and-ship-agent",
+      "layers": 5,
+      "links": 4
+    },
+    {
+      "viewer": "index.html",
+      "chain": "eval-driven-development",
+      "layers": 4,
+      "links": 3
+    },
+    {
+      "viewer": "index.html",
+      "chain": "redteam-then-harden",
+      "layers": 5,
+      "links": 4
+    },
+    {
+      "viewer": "index.html",
+      "chain": "rag-pipeline",
+      "layers": 4,
+      "links": 3
+    },
+    {
+      "viewer": "index.html",
+      "chain": "alignment-train-and-eval",
+      "layers": 4,
+      "links": 3
+    },
+    {
+      "viewer": "index.html",
+      "chain": "multi-tenant-gateway",
+      "layers": 4,
+      "links": 3
+    },
+    {
+      "viewer": "2d.html",
+      "chain": "sovereign-harness-stack",
+      "layers": 9,
+      "links": 8
+    },
+    {
+      "viewer": "2d.html",
+      "chain": "serve-and-ship-agent",
+      "layers": 5,
+      "links": 4
+    },
+    {
+      "viewer": "2d.html",
+      "chain": "eval-driven-development",
+      "layers": 4,
+      "links": 3
+    },
+    {
+      "viewer": "2d.html",
+      "chain": "redteam-then-harden",
+      "layers": 5,
+      "links": 4
+    },
+    {
+      "viewer": "2d.html",
+      "chain": "rag-pipeline",
+      "layers": 4,
+      "links": 3
+    },
+    {
+      "viewer": "2d.html",
+      "chain": "alignment-train-and-eval",
+      "layers": 4,
+      "links": 3
+    },
+    {
+      "viewer": "2d.html",
+      "chain": "multi-tenant-gateway",
+      "layers": 4,
+      "links": 3
+    }
+  ],
   "previews": {
     "all": {
       "path": "viewer-3d/preview.png",
-      "sha256": "2888c533de0bd0d350c9b21482eff6c82cb0f269dc7c06b930f805ba136d9884",
+      "sha256": "c9640092ad2dac88e2a3b32689f9f1b09756e91d74050d1f354a44d6ac215729",
       "viewport": {
         "width": 1600,
         "height": 1000
@@ -44,7 +133,7 @@
     },
     "sovereign": {
       "path": "viewer-sovereign/preview.png",
-      "sha256": "01c1e0a40b6eaacc4e6a265be24bfc399e8486309e32d52f37b0ef1f9d0ec405",
+      "sha256": "b6587cb71916e646ccdb9f314b7fe99cbd84a2af7d7f40d5e19e1a2ac8dd208c",
       "viewport": {
         "width": 1600,
         "height": 1000
@@ -53,6 +142,14 @@
     "evidence": {
       "path": "sovereignty-evidence/preview.png",
       "sha256": "3f83fbe062603206c03e7bd5d40d8d2f28fa707da9c68982d55058c0fbe76cb2",
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      }
+    },
+    "stack": {
+      "path": "viewer-stack/preview.png",
+      "sha256": "24404341b7f1edcfe7d79a29cea61db097008249ddeafa4d1e5496bc3bacfa10",
       "viewport": {
         "width": 1600,
         "height": 1000

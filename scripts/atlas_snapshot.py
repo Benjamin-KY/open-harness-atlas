@@ -13,9 +13,11 @@ import yaml
 
 try:
     from scripts.sovereignty import evidence_summary, load_evidence
+    from scripts.stack_graph import build_stack_links
     from scripts.validate_registry import iter_entry_files, load_entry
 except ModuleNotFoundError:
     from sovereignty import evidence_summary, load_evidence
+    from stack_graph import build_stack_links
     from validate_registry import iter_entry_files, load_entry
 
 REPO = Path(__file__).resolve().parents[1]
@@ -35,6 +37,9 @@ class AtlasSnapshot:
     metadata_missing: int
     lenses: int
     chains: int
+    stack_links: int
+    stack_layers: dict[str, int]
+    stack_revision: str
     revision: str
 
 
@@ -69,6 +74,9 @@ def load_snapshot(root: Path = REPO) -> AtlasSnapshot:
     chains = yaml.safe_load((root / "companion" / "supply_chains.yaml").read_text(encoding="utf-8"))
     if graph["supply_chains"] != chains["supply_chains"]:
         raise ValueError("Graph stacks lag the canonical supply-chain configuration")
+    expected_stack_links = build_stack_links(chains["supply_chains"], entries)
+    if graph.get("stack_links", []) != expected_stack_links:
+        raise ValueError("Graph composition links lag the declared stack steps")
     lens = next(item for item in graph["use_cases"] if item["id"] == "sovereign-harness")
     candidates = frozenset(entry_id for ids in lens["members"].values() for entry_id in ids)
     node_candidates = {
@@ -103,5 +111,10 @@ def load_snapshot(root: Path = REPO) -> AtlasSnapshot:
         metadata_missing=sum(node["data_missing"] for node in graph["nodes"]),
         lenses=len(graph["use_cases"]),
         chains=len(graph["supply_chains"]),
+        stack_links=len(expected_stack_links),
+        stack_layers={chain["id"]: len(chain["chain"]) for chain in graph["supply_chains"]},
+        stack_revision=sha256(
+            json.dumps(graph["supply_chains"], sort_keys=True, separators=(",", ":")).encode("utf-8")
+        ).hexdigest(),
         revision=sha256(graph_text.encode("utf-8")).hexdigest()[:16],
     )

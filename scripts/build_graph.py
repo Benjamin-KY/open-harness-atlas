@@ -42,6 +42,11 @@ try:
 except ModuleNotFoundError:
     from build_frontdoor import main as build_frontdoor
 
+try:
+    from scripts.stack_graph import build_stack_links
+except ModuleNotFoundError:
+    from stack_graph import build_stack_links
+
 REPO = Path(__file__).resolve().parent.parent
 REG = REPO / "registry"
 OUT_SVG = REPO / "visuals" / "graph.svg"
@@ -371,6 +376,8 @@ def build_graph(entries: list[dict]) -> nx.Graph:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Detect SVG/JSON drift without writing files.")
+    parser.add_argument("--skip-frontdoor", action="store_true",
+                        help="Build graph/evidence before refreshing preview coverage.")
     args = parser.parse_args(argv)
     entries = load_entries()
     by_entry = {entry["id"]: entry for entry in entries}
@@ -640,6 +647,7 @@ def main(argv: list[str] | None = None) -> int:
         "links": [{"source": s, "target": t} for s, t in G.edges],
         "use_cases": use_cases_enriched,
         "supply_chains": supply_chains,
+        "stack_links": build_stack_links(supply_chains, entries),
         "sovereignty_relationships": sovereignty_relationships,
     }
     json_text = json.dumps(payload, indent=2)
@@ -657,12 +665,12 @@ def main(argv: list[str] | None = None) -> int:
             print("Sovereignty evidence view drift detected")
             return 1
         print("Graph SVG, JSON, and evidence view are current; no files were written.")
-        return build_frontdoor(["--check"])
+        return 0 if args.skip_frontdoor else build_frontdoor(["--check"])
     atomic_write_text(OUT_JSON, json_text)
     atomic_write_text(OUT_EVIDENCE, render_evidence())
     print(f"wrote {OUT_JSON.relative_to(REPO)}")
     print(f"wrote {OUT_EVIDENCE.relative_to(REPO)}")
-    return build_frontdoor([])
+    return 0 if args.skip_frontdoor else build_frontdoor([])
 
 
 if __name__ == "__main__":

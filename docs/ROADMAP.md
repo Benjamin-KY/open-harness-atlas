@@ -17,7 +17,8 @@ graph membership, and evidence records; they are not a sovereignty certification
 | Reviewed starting points within the candidate pool | **5** |
 | Explicit N/A model-score records (non-inference) | **18** |
 | Adjacency edges | **3,517** |
-| Entry-point lenses / directional supply chains | **9 / 6** |
+| Directed curated stack links (not verified dependencies) | **28** |
+| Entry-point lenses / directional supply chains | **9 / 7** |
 | Entries with unavailable or stale adoption metadata | **86** |
 
 Unreviewed candidates remain discoverable.

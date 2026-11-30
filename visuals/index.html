@@ -7,18 +7,18 @@
 <!-- BEGIN ATLAS META -->
 <meta name="description" content="930 OSS projects and education resources; 736 sovereign discovery candidates. Review status is separate; candidate membership is not certification.">
 <meta name="atlas-version" content="0.5.0">
-<meta name="atlas-data-revision" content="f1c664b259352db2">
+<meta name="atlas-data-revision" content="f5b0b94fdf5c077b">
 <meta property="og:title" content="open-harness-atlas - 3D knowledge graph">
 <meta property="og:description" content="930 OSS projects and education resources; 736 sovereign discovery candidates. Review status is separate; candidate membership is not certification.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://benjamin-ky.github.io/open-harness-atlas/">
-<meta property="og:image" content="https://benjamin-ky.github.io/open-harness-atlas/hero.png?v=eb1ac60da28e6220">
+<meta property="og:image" content="https://benjamin-ky.github.io/open-harness-atlas/hero.png?v=eebf2e9a4c92769b">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="930 catalog entries; 736 sovereign candidates; 6 source assessments">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://benjamin-ky.github.io/open-harness-atlas/hero.png?v=eb1ac60da28e6220">
+<meta name="twitter:image" content="https://benjamin-ky.github.io/open-harness-atlas/hero.png?v=eebf2e9a4c92769b">
 <!-- END ATLAS META -->
 <!-- Content-Security-Policy: defence-in-depth even though GitHub Pages can't
      set the HTTP header equivalent. `'unsafe-inline'` is required because the
@@ -471,6 +471,29 @@
     padding-top: 8px; text-align: center;
   }
   .footer a { color: var(--brand-deep); }
+  .stack-map { position:absolute; inset:0; z-index:2; overflow:auto; padding:16px; background:var(--brand-bg); color:var(--brand-ink); }
+  .stack-map[hidden] { display:none; }
+  .stack-title { margin:0 0 8px; font-size:21px; }
+  .stack-caption { font-size:12px; color:var(--brand-mute); line-height:1.5; }
+  .stack-toolbar { display:flex; gap:8px; margin:10px 0; }
+  .stack-toolbar button, .stack-choices select, .stack-accessible-list button { font:inherit; padding:8px; border:1px solid var(--brand-line); border-radius:8px; background:var(--brand-panel); color:var(--brand-ink); cursor:pointer; }
+  .stack-diagram { width:100%; max-height:calc(100dvh - 230px); }
+  .stack-diagram text { fill:var(--brand-ink); font:14px Inter,"Segoe UI",sans-serif; }
+  .stack-diagram .stack-card { fill:var(--brand-panel); stroke:var(--brand-line); }
+  .stack-diagram .stack-name { font-size:17px; font-weight:700; }
+  .stack-diagram .stack-role, .stack-diagram .stack-meta { font-size:12px; }
+  .stack-diagram .stack-number { font-size:18px; font-weight:700; }
+  .stack-diagram .stack-link path { fill:none; stroke:var(--brand-accent); stroke-width:3; }
+  .stack-diagram .stack-arrow-head { fill:var(--brand-accent); }
+  .stack-diagram .stack-link-label { font-size:10px; fill:var(--brand-mute); }
+  .stack-diagram .stack-filter-mismatch .stack-card { stroke:var(--warn); stroke-dasharray:4 3; }
+  .stack-node { cursor:pointer; }
+  .stack-node:focus .stack-card { stroke:var(--brand-accent); stroke-width:3; }
+  .stack-choices { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; margin:12px 0; }
+  .stack-choices label { display:flex; flex-direction:column; gap:6px; font-size:12px; }
+  .stack-text-view, .stack-alternatives { margin:8px 0; font-size:13px; }
+  .stack-accessible-list li { margin:10px 0; }
+  @media(max-width:600px) { .stack-diagram { display:none; } .stack-map { padding:12px; } }
 </style>
 </head>
 <body>
@@ -521,6 +544,7 @@
          + visible-on-focus skip-link to the 2D viewer (above). -->
     <div id="graph-3d" role="img"
          aria-label="Interactive 3D WebGL knowledge graph of OSS projects and education resources. Visual content not exposed to screen readers — use the 2D viewer link in the header for accessible navigation."></div>
+    <section id="stack-map" class="stack-map" hidden aria-label="Layered stack composition"></section>
 
     <div class="hud hud-bottom-left" id="hud-stats"><span id="hud-line">—</span></div>
     <div class="hud hud-top-right" id="hud-actions">
@@ -704,6 +728,219 @@
         integrity="sha384-GNPicn8pBA2/PGSyPTpxIlPurgLUYcNYJ2zskIq782dE9+gp5E32WSyuxZqA7J+u"
         crossorigin="anonymous"
         referrerpolicy="no-referrer"></script>
+<!-- BEGIN ATLAS STACK SCRIPT -->
+<script>
+(function (root, factory) {
+  'use strict';
+  const api = factory();
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  if (root) root.AtlasStackView = api;
+})(typeof globalThis !== 'undefined' ? globalThis : this, function () {
+  'use strict';
+  const SVG = 'http://www.w3.org/2000/svg';
+  const COLORS = {
+    governance: '#6f8cb8', agent: '#f0a634', eval: '#4dd07a',
+    redteam: '#e57063', routing: '#5fb6f0', education: '#b478d4'
+  };
+
+  function plan(chain, entries, selections = {}) {
+    if (!chain || !/^[a-z0-9-]+$/.test(chain.id) || !Array.isArray(chain.chain) || chain.chain.length < 2) {
+      throw new Error('Invalid declared stack');
+    }
+    const byId = new Map(entries.map(node => [node.id, node]));
+    const stages = chain.chain.map((step, index) => {
+      const allowed = [step.id, ...(step.alternatives || [])];
+      const projectId = selections[index] || step.id;
+      if (!allowed.includes(projectId) || !byId.has(projectId)) {
+        throw new Error('Unknown or undeclared stack choice: ' + projectId);
+      }
+      return {
+        id: chain.id + ':stage:' + index, projectId, index,
+        role: step.role, node: byId.get(projectId),
+        alternatives: allowed.filter(id => byId.has(id))
+      };
+    });
+    const links = stages.slice(1).map((target, index) => ({
+      source: stages[index].id, target: target.id,
+      sourceProject: stages[index].projectId, targetProject: target.projectId,
+      relation: 'curated-composition', label: 'assembly order',
+      verification: 'curator-declared; integration not prevalidated'
+    }));
+    return {stages, links};
+  }
+
+  function element(tag, text, className) {
+    const node = document.createElement(tag);
+    if (text !== undefined) node.textContent = text;
+    if (className) node.className = className;
+    return node;
+  }
+
+  function svgElement(tag, attributes, text) {
+    const node = document.createElementNS(SVG, tag);
+    for (const [name, value] of Object.entries(attributes || {})) node.setAttribute(name, String(value));
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function short(text, length) {
+    const value = String(text || '');
+    return value.length <= length ? value : value.slice(0, length - 3) + '...';
+  }
+
+  function serialize(svg) {
+    const copy = svg.cloneNode(true);
+    const originalNodes = [svg, ...svg.querySelectorAll('*')];
+    const copiedNodes = [copy, ...copy.querySelectorAll('*')];
+    for (let index = 0; index < originalNodes.length; index++) {
+      const style = getComputedStyle(originalNodes[index]);
+      for (const key of ['fill', 'stroke', 'stroke-width', 'font-family', 'font-size', 'font-weight']) {
+        copiedNodes[index].style.setProperty(key, style.getPropertyValue(key));
+      }
+    }
+    return new XMLSerializer().serializeToString(copy);
+  }
+
+  function download(svg, chain) {
+    const blob = new Blob([serialize(svg)], {type: 'image/svg+xml'});
+    const url = URL.createObjectURL(blob);
+    const link = element('a');
+    link.href = url; link.download = chain.id + '.svg';
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 0);
+  }
+
+  function mount(host, chain, entries, options = {}) {
+    const selections = {};
+    let currentSvg = null;
+    const onSelect = node => { if (options.onSelect) options.onSelect(node); };
+    const isMatch = node => !options.isMatch || options.isMatch(node);
+
+    function render() {
+      const graph = plan(chain, entries, selections);
+      host.replaceChildren();
+      host.append(element('h2', chain.name, 'stack-title'));
+      host.append(element('p',
+        graph.stages.length + ' layers | ' + graph.links.length +
+        ' directed curated connections. Build order, not verified dependency or runtime call order.',
+        'stack-caption'));
+      const toolbar = element('div', undefined, 'stack-toolbar');
+      const clear = element('button', 'Return to catalog');
+      clear.type = 'button';
+      clear.onclick = () => { if (options.onClear) options.onClear(); };
+      const exportButton = element('button', 'Export stack SVG');
+      exportButton.type = 'button'; exportButton.onclick = () => download(currentSvg, chain);
+      toolbar.append(clear, exportButton);
+      host.append(toolbar);
+      const svg = svgElement('svg', {
+        viewBox: '0 0 1100 ' + (graph.stages.length * 68 + 28),
+        class: 'stack-diagram', role: 'img',
+        'aria-label': chain.name + ': complete labelled assembly path; not a prevalidated integration'
+      });
+      const definitions = svgElement('defs');
+      const markerId = 'stack-arrow-' + chain.id;
+      const marker = svgElement('marker', {
+        id: markerId, viewBox: '0 0 10 10', refX: 9, refY: 5,
+        markerWidth: 4, markerHeight: 4, orient: 'auto-start-reverse'
+      });
+      marker.append(svgElement('path', {d: 'M 0 0 L 10 5 L 0 10 Z', class: 'stack-arrow-head'}));
+      definitions.append(marker); svg.append(definitions);
+      graph.links.forEach((link, index) => {
+        const y = 16 + index * 68 + 50;
+        const group = svgElement('g', {
+          class: 'stack-link', 'data-source': link.source, 'data-target': link.target,
+          'data-relation': link.relation
+        });
+        group.append(svgElement('path', {
+          d: 'M 430 ' + y + ' L 430 ' + (y + 18 - 4),
+          'marker-end': 'url(#' + markerId + ')'
+        }));
+        group.append(svgElement('text', {x: 448, y: y + 13, class: 'stack-link-label'}, link.label));
+        group.append(svgElement('title', {}, link.verification));
+        svg.append(group);
+      });
+      const accessible = element('ol', undefined, 'stack-accessible-list');
+      graph.stages.forEach(stage => {
+        const y = 16 + stage.index * 68;
+        const matches = isMatch(stage.node);
+        const group = svgElement('g', {
+          class: 'stack-node' + (matches ? '' : ' stack-filter-mismatch'),
+          tabindex: 0, role: 'button', 'data-project-id': stage.projectId,
+          'data-stage': stage.index,
+          'aria-label': 'Layer ' + (stage.index + 1) + ': ' + stage.role + ', ' +
+            stage.node.name + (matches ? '' : ', outside active catalog filters')
+        });
+        group.append(svgElement('rect', {x: 180, y, width: 500, height: 50, rx: 8, class: 'stack-card'}));
+        group.append(svgElement('rect', {
+          x: 180, y, width: 6, height: 50, rx: 3,
+          fill: COLORS[stage.node.category] || COLORS.governance
+        }));
+        group.append(svgElement('text', {x: 146, y: y + 34, class: 'stack-number'}, stage.index + 1));
+        group.append(svgElement('text', {x: 200, y: y + 23, class: 'stack-name'}, short(stage.node.name, 48)));
+        group.append(svgElement('text', {x: 200, y: y + 46, class: 'stack-role'}, short(stage.role, 60)));
+        const mas = Number.isInteger(stage.node.mas) ? stage.node.mas + '/5' : 'N/A (non-inference)';
+        group.append(svgElement('text', {x: 704, y: y + 23, class: 'stack-meta'},
+          (stage.node.license || 'License unrecorded') + ' | MAS ' + mas));
+        group.append(svgElement('text', {x: 704, y: y + 46, class: 'stack-meta'},
+          matches ? stage.node.deployment_posture : 'Outside active filters — retained to show the full stack'));
+        group.append(svgElement('title', {},
+          stage.node.name + ' - ' + stage.role + '. Candidate composition; validate interfaces and deployment.'));
+        group.onclick = () => onSelect(stage.node);
+        group.onkeydown = event => {
+          if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); onSelect(stage.node); }
+        };
+        svg.append(group);
+        const item = element('li');
+        const button = element('button', (stage.index + 1) + '. ' + stage.node.name + ' - ' + stage.role);
+        button.type = 'button'; button.onclick = () => onSelect(stage.node);
+        item.append(button, element('p',
+          (matches ? '' : 'Outside active filters. ') + (stage.node.license || '') + ' | MAS ' + mas));
+        accessible.append(item);
+      });
+      currentSvg = svg;
+      const textView = element('details', undefined, 'stack-text-view');
+      textView.append(element('summary', 'Text stack and project details'), accessible);
+      textView.open = window.matchMedia('(max-width: 600px)').matches;
+      host.append(svg, textView);
+      const alternatives = element('details', undefined, 'stack-alternatives');
+      alternatives.append(element('summary', 'Explore candidate alternatives - compatibility is not prevalidated'));
+      const choices = element('div', undefined, 'stack-choices');
+      graph.stages.forEach(stage => {
+        const label = element('label', (stage.index + 1) + '. ' + stage.role);
+        const select = element('select');
+        select.setAttribute('aria-label', 'Candidate project for layer ' + (stage.index + 1));
+        for (const id of stage.alternatives) {
+          const node = entries.find(item => item.id === id);
+          const option = element('option', node.name + (isMatch(node) ? '' : ' (outside active filters)'));
+          option.value = id; select.append(option);
+        }
+        select.value = stage.projectId;
+        select.onchange = () => { selections[stage.index] = select.value; render(); };
+        label.append(select); choices.append(label);
+      });
+      alternatives.append(choices); host.append(alternatives);
+      host.append(element('p',
+        'Source: companion/supply_chains.yaml. Arrows show curator-selected assembly order. ' +
+        'Verify APIs, licences, model/config choices, egress, state, and custodian authority in the actual deployment.',
+        'stack-caption'));
+    }
+    const resize = () => {
+      const textView = host.querySelector('.stack-text-view');
+      if (textView && window.matchMedia('(max-width: 600px)').matches) textView.open = true;
+    };
+    window.addEventListener('resize', resize);
+    render();
+    return {refresh: render, serialize: () => serialize(currentSvg), destroy: () => {
+      window.removeEventListener('resize', resize);
+      host.replaceChildren();
+    }};
+  }
+
+  return Object.freeze({plan, mount});
+});
+
+</script>
+<!-- END ATLAS STACK SCRIPT -->
 <script>
 (async () => {
   const $ = (id) => document.getElementById(id);
@@ -913,6 +1150,8 @@
   let particlesOn = !reduceMotion;
   let autoSpin = false;
   let focused = null;
+  let currentChain = null;
+  let stackController = null;
   let pathHighlight = null;  // Set of ids for nodes on highlighted path
   let pathEdges = null;      // Set of "src|dst" strings for edges on path
 
@@ -945,7 +1184,7 @@
         const s = l.source.id || l.source, t = l.target.id || l.target;
         return (s === focused.id || t === focused.id) ? '#f0b35a' : 'rgba(120,140,170,0.05)';
       }
-      return 'rgba(180,200,225,0.18)';
+      return '#9aafca';
     })
     .linkWidth(l => {
       if (pathEdges && pathEdges.has(edgeKey(l))) return 1.6;
@@ -953,9 +1192,15 @@
         const s = l.source.id || l.source, t = l.target.id || l.target;
         return (s === focused.id || t === focused.id) ? 0.8 : 0.18;
       }
-      return 0.28;
+      return 0.55;
     })
     .linkOpacity(0.55)
+    .linkLabel(l => {
+      const source = byId.get(l.source.id || l.source);
+      const target = byId.get(l.target.id || l.target);
+      return escapeHtml((source?.name || '') + ' / ' + (target?.name || '') +
+        ': curated adjacency, not a dependency or verified integration.');
+    })
     .linkDirectionalParticles(l => {
       if (!particlesOn) return 0;
       if (pathEdges && pathEdges.has(edgeKey(l))) return 4;
@@ -1460,6 +1705,7 @@
     }
   }
   function setLens(ucId, opts = {}) {
+    if (currentChain) applySupplyChain(null, {skipHash: true});
     filterState.useCase = ucId || null;
     applyFilters();
     renderLens();
@@ -1499,6 +1745,7 @@
     return null;
   }
   function runPath(fromId, toId, opts = {}) {
+    if (currentChain) applySupplyChain(null, {skipHash: true});
     const path = bfsPath(fromId, toId);
     const out = $('pf-result');
     if (!path) {
@@ -1531,12 +1778,10 @@
 
   // ============================================================
   // Harness supply chains — directed, curated stack overlays.
-  // Renders chain as a highlighted path even when steps are not
-  // adjacent in the graph (uses pathHighlight/pathEdges machinery).
+  // The layered composition graph is independent of ordinary adjacency.
   // ============================================================
   const supplyChains = data.supply_chains || [];
   const chainById = new Map(supplyChains.map(c => [c.id, c]));
-  let currentChain = null;
   function renderChainSelector() {
     const sel = $('chain-select');
     sel.innerHTML = '<option value="">— pick a stack —</option>';
@@ -1552,6 +1797,13 @@
     const detail = $('chain-detail');
     const steps  = $('chain-steps');
     if (!chainId) {
+      if (stackController) stackController.destroy();
+      stackController = null;
+      $('stack-map').hidden = true;
+      $('graph-3d').hidden = false;
+      $('hud-actions').style.display = '';
+      $('hud-stats').style.display = '';
+      if (typeof G.resumeAnimation === 'function') G.resumeAnimation();
       currentChain = null;
       detail.hidden = true;
       detail.textContent = '';
@@ -1561,7 +1813,9 @@
       $('chain-select').value = '';
       G.nodeColor(G.nodeColor()).linkColor(G.linkColor()).linkWidth(G.linkWidth()).linkDirectionalParticles(G.linkDirectionalParticles());
       if (!opts.skipHash && location.hash.startsWith('#chain=')) {
-        history.replaceState(null, '', location.pathname + location.search);
+        const url = new URL(location.href);
+        url.hash = filterState.useCase ? 'lens=' + encodeURIComponent(filterState.useCase) : '';
+        history.replaceState(null, '', url);
       }
       return;
     }
@@ -1569,6 +1823,17 @@
     if (!c) return;
     currentChain = c;
     $('chain-select').value = chainId;
+    if (stackController) stackController.destroy();
+    $('stack-map').hidden = false;
+    $('graph-3d').hidden = true;
+    $('hud-actions').style.display = 'none';
+    $('hud-stats').style.display = 'none';
+    if (typeof G.pauseAnimation === 'function') G.pauseAnimation();
+    stackController = AtlasStackView.mount($('stack-map'), c, gData.nodes, {
+      isMatch: node => node._visible,
+      onSelect: node => focus(node, {center: false}),
+      onClear: () => applySupplyChain(null)
+    });
 
     // Build highlight set (chain nodes + alternative IDs that resolve)
     const knownIds = [];
@@ -1609,7 +1874,7 @@
       }
       if (known) {
         stepEl.style.cursor = 'pointer';
-        stepEl.onclick = () => focus(node, {center: true});
+        stepEl.onclick = () => focus(node, {center: false});
       }
       steps.appendChild(stepEl);
     });
@@ -1619,19 +1884,9 @@
       code.onclick = ev => {
         ev.stopPropagation();
         const n = byId.get(code.dataset.id);
-        if (n) focus(n, {center: true});
+        if (n) focus(n, {center: false});
       };
     });
-
-    // Fly camera to centroid of chain nodes once positions exist.
-    setTimeout(() => {
-      const present = knownIds.map(id => byId.get(id)).filter(n => n && n.x != null);
-      if (!present.length) return;
-      const cx = present.reduce((a,n) => a + (n.x||0), 0) / present.length;
-      const cy = present.reduce((a,n) => a + (n.y||0), 0) / present.length;
-      const cz = present.reduce((a,n) => a + (n.z||0), 0) / present.length;
-      G.cameraPosition({x: cx*2.2, y: cy*2.2, z: cz*2.2 + 240}, {x:cx,y:cy,z:cz}, flyDur(1100));
-    }, 80);
 
     if (!opts.skipHash) {
       const url = new URL(location.href);
@@ -1641,6 +1896,11 @@
   }
   $('chain-select').onchange = e => applySupplyChain(e.target.value);
   renderChainSelector();
+  const applyAtlasFilters = applyFilters;
+  applyFilters = function() {
+    applyAtlasFilters();
+    if (stackController) stackController.refresh();
+  };
 
   // ============================================================
   // Tours (same definitions as 2D, fly camera to each stop)
@@ -1833,24 +2093,29 @@
   }
 
   function applyHash() {
+    const requestedHash = location.hash;
     const h = location.hash.replace(/^#/, '');
     if (!h) return;
     const params = new URLSearchParams(h);
     restoreFiltersFromParams(params);
     if (params.has('node')) {
       const n = byId.get(params.get('node'));
-      if (n) setTimeout(() => focus(n, {center: true, skipHash: true}), 1500);
+      if (n) setTimeout(() => {
+        if (location.hash === requestedHash) focus(n, {center: true, skipHash: true});
+      }, 1500);
     } else if (params.has('path')) {
       const [f, t] = (params.get('path')||'').split(',');
       if (f && t) { $('pf-from').value = f; $('pf-to').value = t;
-        setTimeout(() => runPath(f, t, {skipHash: true}), 1500);
+        setTimeout(() => {
+          if (location.hash === requestedHash) runPath(f, t, {skipHash: true});
+        }, 1500);
       }
     } else if (params.has('lens')) {
       const lensId = params.get('lens');
       if (useCaseById.has(lensId)) setLens(lensId, {skipHash: true});
     } else if (params.has('chain')) {
       const chainId = params.get('chain');
-      if (chainById.has(chainId)) setTimeout(() => applySupplyChain(chainId, {skipHash: true}), 1500);
+      if (chainById.has(chainId)) applySupplyChain(chainId, {skipHash: true});
     }
   }
   window.addEventListener('hashchange', applyHash);
@@ -1905,8 +2170,6 @@
   // Init
   // ============================================================
   applyFilters();
-  // After the sim settles + node positions exist, apply any hash
-  setTimeout(applyHash, 1500);
 })();
 </script>
 </body>

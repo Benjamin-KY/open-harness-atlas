@@ -92,6 +92,8 @@ jobs:
           cp visuals/viewer-sovereign/preview.png _site/viewer-sovereign/preview.png
           cp visuals/sovereignty-evidence/preview.png _site/sovereignty-evidence/preview.png
           cp visuals/previews.json _site/previews.json
+          mkdir -p _site/viewer-stack
+          cp visuals/viewer-stack/preview.png _site/viewer-stack/preview.png
           cp README.md _site/README.md
           # Mirror docs/*.md so cross-links (sovereignty-rubric, adjacencies, rising) resolve.
           cp docs/*.md _site/docs/ 2>/dev/null || true

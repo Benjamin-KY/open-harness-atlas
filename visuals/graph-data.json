@@ -93772,6 +93772,87 @@
   ],
   "supply_chains": [
     {
+      "id": "sovereign-harness-stack",
+      "name": "Sovereign harness reference stack",
+      "icon": "\ud83e\udded",
+      "description": "Assemble local inference, controlled routing, evidence access, prompt\ncomposition, agent state, output rails,\nidentity/policy authority, release evaluation, and audit visibility.\nThis is a curator-selected reference assembly, not a prevalidated\nintegration. Configure each component's model, data, tools, telemetry,\nstorage, and permissions. Local hosting does not establish zero egress\nor custodian consent; model-weight licences and data authority remain\nseparate deployment requirements.\n",
+      "chain": [
+        {
+          "id": "llama-cpp",
+          "role": "Local inference",
+          "alternatives": [
+            "vllm",
+            "ollama",
+            "sglang"
+          ]
+        },
+        {
+          "id": "litellm",
+          "role": "Model routing / controlled fallback",
+          "alternatives": [
+            "gateway",
+            "aisuite"
+          ]
+        },
+        {
+          "id": "llama-index-agents",
+          "role": "Evidence access / citation configuration",
+          "alternatives": [
+            "haystack",
+            "langchain"
+          ]
+        },
+        {
+          "id": "dspy",
+          "role": "Structured prompt composition",
+          "alternatives": [
+            "instructor",
+            "outlines"
+          ]
+        },
+        {
+          "id": "langgraph",
+          "role": "Agent state / tool orchestration",
+          "alternatives": [
+            "pydanticai",
+            "smolagents"
+          ]
+        },
+        {
+          "id": "nemo-guardrails",
+          "role": "Policy rails / output validation",
+          "alternatives": [
+            "guardrails-ai",
+            "llm-guard"
+          ]
+        },
+        {
+          "id": "aura",
+          "role": "Identity / policy authority",
+          "alternatives": [
+            "agentgate",
+            "sovereign-harness-guard"
+          ]
+        },
+        {
+          "id": "promptfoo",
+          "role": "Regression / adversarial release gate",
+          "alternatives": [
+            "deepeval",
+            "garak"
+          ]
+        },
+        {
+          "id": "langfuse",
+          "role": "Audit / trace visibility",
+          "alternatives": [
+            "opik",
+            "openllmetry"
+          ]
+        }
+      ]
+    },
+    {
       "id": "serve-and-ship-agent",
       "name": "Build & ship an agent",
       "icon": "\ud83d\ude80",
@@ -94018,6 +94099,400 @@
           ]
         }
       ]
+    }
+  ],
+  "stack_links": [
+    {
+      "id": "sovereign-harness-stack:0",
+      "chain_id": "sovereign-harness-stack",
+      "source": "llama-cpp",
+      "target": "litellm",
+      "source_step": 0,
+      "target_step": 1,
+      "source_role": "Local inference",
+      "target_role": "Model routing / controlled fallback",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "sovereign-harness-stack:1",
+      "chain_id": "sovereign-harness-stack",
+      "source": "litellm",
+      "target": "llama-index-agents",
+      "source_step": 1,
+      "target_step": 2,
+      "source_role": "Model routing / controlled fallback",
+      "target_role": "Evidence access / citation configuration",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "sovereign-harness-stack:2",
+      "chain_id": "sovereign-harness-stack",
+      "source": "llama-index-agents",
+      "target": "dspy",
+      "source_step": 2,
+      "target_step": 3,
+      "source_role": "Evidence access / citation configuration",
+      "target_role": "Structured prompt composition",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "sovereign-harness-stack:3",
+      "chain_id": "sovereign-harness-stack",
+      "source": "dspy",
+      "target": "langgraph",
+      "source_step": 3,
+      "target_step": 4,
+      "source_role": "Structured prompt composition",
+      "target_role": "Agent state / tool orchestration",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "sovereign-harness-stack:4",
+      "chain_id": "sovereign-harness-stack",
+      "source": "langgraph",
+      "target": "nemo-guardrails",
+      "source_step": 4,
+      "target_step": 5,
+      "source_role": "Agent state / tool orchestration",
+      "target_role": "Policy rails / output validation",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "sovereign-harness-stack:5",
+      "chain_id": "sovereign-harness-stack",
+      "source": "nemo-guardrails",
+      "target": "aura",
+      "source_step": 5,
+      "target_step": 6,
+      "source_role": "Policy rails / output validation",
+      "target_role": "Identity / policy authority",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "sovereign-harness-stack:6",
+      "chain_id": "sovereign-harness-stack",
+      "source": "aura",
+      "target": "promptfoo",
+      "source_step": 6,
+      "target_step": 7,
+      "source_role": "Identity / policy authority",
+      "target_role": "Regression / adversarial release gate",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "sovereign-harness-stack:7",
+      "chain_id": "sovereign-harness-stack",
+      "source": "promptfoo",
+      "target": "langfuse",
+      "source_step": 7,
+      "target_step": 8,
+      "source_role": "Regression / adversarial release gate",
+      "target_role": "Audit / trace visibility",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "serve-and-ship-agent:0",
+      "chain_id": "serve-and-ship-agent",
+      "source": "vllm",
+      "target": "litellm",
+      "source_step": 0,
+      "target_step": 1,
+      "source_role": "Inference engine",
+      "target_role": "Provider router",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "serve-and-ship-agent:1",
+      "chain_id": "serve-and-ship-agent",
+      "source": "litellm",
+      "target": "langgraph",
+      "source_step": 1,
+      "target_step": 2,
+      "source_role": "Provider router",
+      "target_role": "Agent framework",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "serve-and-ship-agent:2",
+      "chain_id": "serve-and-ship-agent",
+      "source": "langgraph",
+      "target": "promptfoo",
+      "source_step": 2,
+      "target_step": 3,
+      "source_role": "Agent framework",
+      "target_role": "Eval gate",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "serve-and-ship-agent:3",
+      "chain_id": "serve-and-ship-agent",
+      "source": "promptfoo",
+      "target": "langfuse",
+      "source_step": 3,
+      "target_step": 4,
+      "source_role": "Eval gate",
+      "target_role": "Observability",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "eval-driven-development:0",
+      "chain_id": "eval-driven-development",
+      "source": "lm-evaluation-harness",
+      "target": "deepeval",
+      "source_step": 0,
+      "target_step": 1,
+      "source_role": "Public-benchmark baseline",
+      "target_role": "Custom eval framework",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "eval-driven-development:1",
+      "chain_id": "eval-driven-development",
+      "source": "deepeval",
+      "target": "promptfoo",
+      "source_step": 1,
+      "target_step": 2,
+      "source_role": "Custom eval framework",
+      "target_role": "Regression gate (CI)",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "eval-driven-development:2",
+      "chain_id": "eval-driven-development",
+      "source": "promptfoo",
+      "target": "langfuse",
+      "source_step": 2,
+      "target_step": 3,
+      "source_role": "Regression gate (CI)",
+      "target_role": "Eval traces in prod",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "redteam-then-harden:0",
+      "chain_id": "redteam-then-harden",
+      "source": "garak",
+      "target": "agentdojo",
+      "source_step": 0,
+      "target_step": 1,
+      "source_role": "Adversarial probe suite",
+      "target_role": "Agentic-attack simulator",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "redteam-then-harden:1",
+      "chain_id": "redteam-then-harden",
+      "source": "agentdojo",
+      "target": "instructor",
+      "source_step": 1,
+      "target_step": 2,
+      "source_role": "Agentic-attack simulator",
+      "target_role": "Schema-validated output",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "redteam-then-harden:2",
+      "chain_id": "redteam-then-harden",
+      "source": "instructor",
+      "target": "guardrails-ai",
+      "source_step": 2,
+      "target_step": 3,
+      "source_role": "Schema-validated output",
+      "target_role": "Policy validator",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "redteam-then-harden:3",
+      "chain_id": "redteam-then-harden",
+      "source": "guardrails-ai",
+      "target": "promptfoo",
+      "source_step": 3,
+      "target_step": 4,
+      "source_role": "Policy validator",
+      "target_role": "Re-probe in CI",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "rag-pipeline:0",
+      "chain_id": "rag-pipeline",
+      "source": "llama-index-agents",
+      "target": "dspy",
+      "source_step": 0,
+      "target_step": 1,
+      "source_role": "Retrieval + reasoning",
+      "target_role": "Structured prompting",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "rag-pipeline:1",
+      "chain_id": "rag-pipeline",
+      "source": "dspy",
+      "target": "ragas",
+      "source_step": 1,
+      "target_step": 2,
+      "source_role": "Structured prompting",
+      "target_role": "RAG eval (faithfulness, recall)",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "rag-pipeline:2",
+      "chain_id": "rag-pipeline",
+      "source": "ragas",
+      "target": "langfuse",
+      "source_step": 2,
+      "target_step": 3,
+      "source_role": "RAG eval (faithfulness, recall)",
+      "target_role": "Trace + retrieval logging",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "alignment-train-and-eval:0",
+      "chain_id": "alignment-train-and-eval",
+      "source": "huggingface-trl",
+      "target": "lm-evaluation-harness",
+      "source_step": 0,
+      "target_step": 1,
+      "source_role": "Preference fine-tuning (RLHF/DPO/GRPO)",
+      "target_role": "Public-benchmark eval",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "alignment-train-and-eval:1",
+      "chain_id": "alignment-train-and-eval",
+      "source": "lm-evaluation-harness",
+      "target": "arc-agi",
+      "source_step": 1,
+      "target_step": 2,
+      "source_role": "Public-benchmark eval",
+      "target_role": "Reasoning landmark",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "alignment-train-and-eval:2",
+      "chain_id": "alignment-train-and-eval",
+      "source": "arc-agi",
+      "target": "promptfoo",
+      "source_step": 2,
+      "target_step": 3,
+      "source_role": "Reasoning landmark",
+      "target_role": "Behavioural regression gate",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "multi-tenant-gateway:0",
+      "chain_id": "multi-tenant-gateway",
+      "source": "kong",
+      "target": "litellm",
+      "source_step": 0,
+      "target_step": 1,
+      "source_role": "API gateway / auth",
+      "target_role": "Model router / cost",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "multi-tenant-gateway:1",
+      "chain_id": "multi-tenant-gateway",
+      "source": "litellm",
+      "target": "guardrails-ai",
+      "source_step": 1,
+      "target_step": 2,
+      "source_role": "Model router / cost",
+      "target_role": "Output policy",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
+    },
+    {
+      "id": "multi-tenant-gateway:2",
+      "chain_id": "multi-tenant-gateway",
+      "source": "guardrails-ai",
+      "target": "openllmetry",
+      "source_step": 2,
+      "target_step": 3,
+      "source_role": "Output policy",
+      "target_role": "OTEL traces",
+      "relation": "curated-composition",
+      "label": "assembly order",
+      "verification": "curator-declared; integration not prevalidated",
+      "provenance": "companion/supply_chains.yaml"
     }
   ],
   "sovereignty_relationships": [
