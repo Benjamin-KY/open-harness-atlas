@@ -65,8 +65,10 @@ Related patterns, supply chains, use cases.
 
 ## Pattern → supply chain map
 
-The shipped `companion/supply_chains.yaml` already includes 6 of these
-patterns as named, validated stacks. Patterns 1, 3, 4, and 5 map directly:
+`companion/supply_chains.yaml` declares ordered reference assemblies, including
+a layered sovereign stack. The graph draws every declared assembly arrow;
+these are not claims of verified dependency, runtime call order, or drop-in
+compatibility. Application invariants still need implementation and testing.
 
 | Pattern                                  | Supply chain (companion) |
 |------------------------------------------|---------------------------|
@@ -76,10 +78,10 @@ patterns as named, validated stacks. Patterns 1, 3, 4, and 5 map directly:
 | Audit-log FSM escalation                 | (new chain candidate)     |
 | Sovereignty-preserving routing           | (subset of `multi-tenant-gateway`) |
 | Provider fallback chain                  | (subset of `serve-and-ship-agent`) |
-| Local-possible spine                     | (new chain candidate)     |
+| Local-possible spine                     | `sovereign-harness-stack` (reference assembly, not certification) |
 
-Patterns 4 and 7 are tracked as candidate supply chains for a follow-up
-release.
+The audit-log FSM pattern remains a distinct design requirement; traces alone
+do not establish deterministic refusal/escalation or tamper-evident custody.
 
 ## Contributing patterns
 

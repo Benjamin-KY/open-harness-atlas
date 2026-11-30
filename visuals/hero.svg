@@ -46,7 +46,7 @@
 <text x="814" y="443" class="category">Free education</text>
 <text x="814" y="490" class="count">82</text>
 <text x="904" y="486" class="label">entries</text>
-<text x="48" y="566" class="footer">3,517 adjacency edges · 9 entry-point lenses · 6 directional stacks</text>
+<text x="48" y="566" class="footer">3,517 adjacency edges · 9 entry-point lenses · 7 directional stacks</text>
 <text x="48" y="596" class="footer">Discovery is not certification. Independent evidence, no composite ranking. v0.5.0</text>
 <text x="48" y="620" style="font-size:11px;fill:#555">CC BY-SA 4.0 · generated from registry, graph, and evidence by scripts/build_visuals.py</text>
 </svg>

@@ -199,6 +199,75 @@ def verify_cache(
     return results
 
 
+def verify_stacks(playwright, channel: str, profiles: Path, base: str, state: dict) -> list[dict]:
+    from playwright.sync_api import expect
+
+    data = json.loads(state["current"])
+    sovereign = next(lens for lens in data["use_cases"] if lens["id"] == "sovereign-harness")
+    candidate_count = sum(len(ids) for ids in sovereign["members"].values())
+    results = []
+    for viewer in ("index.html", "2d.html"):
+        context, page = browser_page(
+            playwright, channel, profiles / ("stacks-" + viewer), {"width": 1600, "height": 1000}
+        )
+        try:
+            page.goto(base + viewer)
+            expect(page.locator("#chain-select option")).to_have_count(len(data["supply_chains"]) + 1)
+            for chain in data["supply_chains"]:
+                page.locator("#chain-select").select_option(chain["id"])
+                expect(page.locator("#stack-map")).to_be_visible()
+                expect(page.locator("#stack-map .stack-node")).to_have_count(len(chain["chain"]))
+                expect(page.locator("#stack-map .stack-link")).to_have_count(len(chain["chain"]) - 1)
+                expect(page.locator("#stack-map .stack-caption").first).to_contain_text(
+                    "not verified dependency or runtime call order"
+                )
+                for index, step in enumerate(chain["chain"]):
+                    expect(page.locator(f'#stack-map .stack-node[data-stage="{index}"]')).to_have_attribute(
+                        "data-project-id", step["id"]
+                    )
+                results.append(
+                    {
+                        "viewer": viewer,
+                        "chain": chain["id"],
+                        "layers": len(chain["chain"]),
+                        "links": len(chain["chain"]) - 1,
+                    }
+                )
+            page.locator("#stack-map button", has_text="Return to catalog").click()
+            expect(page.locator("#stack-map")).to_be_hidden()
+            expect(page.locator("#filter-visible")).to_have_text(f"{len(data['nodes'])} visible")
+            page.locator('.lens-card[data-id="sovereign-harness"]').click()
+            page.locator("#chain-select").select_option("sovereign-harness-stack")
+            page.locator("#stack-map .stack-alternatives summary").click()
+            page.get_by_label("Candidate project for layer 1").select_option("vllm")
+            expect(page.locator('#stack-map .stack-node[data-stage="0"]')).to_have_attribute(
+                "data-project-id", "vllm"
+            )
+            page.locator("#stack-map button", has_text="Return to catalog").click()
+            expect(page.locator("#filter-visible")).to_have_text(f"{candidate_count} visible")
+            safe = page.evaluate("""() => {
+                const host=document.createElement('section'); document.body.append(host);
+                const chain={id:'safety',name:'Safety',chain:[
+                    {id:'one',role:'<img onerror=alert(1)>'},{id:'two',role:'Audit'}]};
+                const nodes=[{id:'one',name:'<img src=x onerror=alert(1)>',mas:null},
+                    {id:'two',name:'Second',mas:3}];
+                const controller=AtlasStackView.mount(host,chain,nodes,{isMatch:()=>false});
+                const safe=host.querySelectorAll('img').length===0 &&
+                    host.querySelectorAll('.stack-filter-mismatch').length===2;
+                const exported=new DOMParser().parseFromString(controller.serialize(),'image/svg+xml');
+                const valid=exported.querySelectorAll('parsererror,img,script').length===0 &&
+                    exported.querySelectorAll('.stack-node').length===2 &&
+                    exported.querySelectorAll('.stack-link').length===1;
+                controller.destroy(); host.remove(); return safe && valid;
+            }""")
+            if not safe:
+                raise ValueError("Unsafe stack labels or missing filtered layers")
+            print(f"Stack browser verified: {viewer}; paths, alternatives, clear, and safe labels.")
+        finally:
+            context.close()
+    return results
+
+
 def main(argv: list[str] | None = None) -> int:
     from playwright.sync_api import expect, sync_playwright
 
@@ -233,6 +302,7 @@ def main(argv: list[str] | None = None) -> int:
             cache_results = verify_cache(
                 playwright, args.channel, profiles, base, state, len(snapshot.candidates)
             )
+            stack_results = verify_stacks(playwright, args.channel, profiles, base, state)
             context, page = browser_page(
                 playwright, args.channel, profiles / "capture", {"width": 1600, "height": 1000}
             )
@@ -241,6 +311,8 @@ def main(argv: list[str] | None = None) -> int:
                     target_url = "sovereignty.html?scoutTheme=light" if key == "evidence" else "index.html"
                     if key == "sovereign":
                         target_url += "#lens=sovereign-harness"
+                    if key == "stack":
+                        target_url += "#chain=sovereign-harness-stack"
                     page.goto(base + target_url)
                     if key == "evidence":
                         expect(page.locator("#level")).to_have_value("source-reviewed", timeout=30_000)
@@ -248,6 +320,16 @@ def main(argv: list[str] | None = None) -> int:
                             f"{snapshot.source_reviewed} of {snapshot.total} catalog entries", timeout=30_000
                         )
                         expect(page.locator("#results > article")).to_have_count(snapshot.source_reviewed)
+                    elif key == "stack":
+                        stack = next(
+                            chain
+                            for chain in json.loads(state["current"])["supply_chains"]
+                            if chain["id"] == "sovereign-harness-stack"
+                        )
+                        expect(page.locator("#stack-map .stack-node")).to_have_count(
+                            len(stack["chain"]), timeout=30_000
+                        )
+                        expect(page.locator("#stack-map .stack-link")).to_have_count(len(stack["chain"]) - 1)
                     else:
                         expect(
                             page.locator('.lens-card[data-id="sovereign-harness"] .lens-count')
@@ -298,6 +380,9 @@ def main(argv: list[str] | None = None) -> int:
             "edges": snapshot.edges,
             "candidates": len(snapshot.candidates),
             "assessments": snapshot.source_reviewed,
+            "lenses": snapshot.lenses,
+            "chains": snapshot.chains,
+            "stack_revision": snapshot.stack_revision,
         },
         "source_data_revision": snapshot.revision,
         "rendering": "Isolated sandboxed browser; loopback files; verified local JS; "
@@ -305,6 +390,7 @@ def main(argv: list[str] | None = None) -> int:
         "browser_channel": args.channel,
         "assets": asset_provenance,
         "cache_regression": cache_results,
+        "stack_rendering": stack_results,
         "previews": previews,
     }
     atomic_write_text(REPO / "visuals" / "previews.json", json.dumps(metadata, indent=2) + "\n")

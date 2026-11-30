@@ -15,7 +15,7 @@ continuity. **Capabilities and evidence, not a leaderboard.**
 [![OSI-only inclusion](https://img.shields.io/badge/inclusion-OSI_only-1f3a5f?style=flat-square)](GOVERNANCE.md)
 
 <!-- BEGIN ATLAS HERO -->
-![Current catalog, candidate, and source coverage](visuals/hero.svg?v=eb1ac60da28e6220)
+![Current catalog, candidate, and source coverage](visuals/hero.svg?v=eebf2e9a4c92769b)
 <!-- END ATLAS HERO -->
 
 ## Start here
@@ -24,6 +24,7 @@ continuity. **Capabilities and evidence, not a leaderboard.**
 |---|---|
 | Browse the whole ecosystem | [3D knowledge graph](https://benjamin-ky.github.io/open-harness-atlas/) |
 | Find sovereign OSS building blocks | [Sovereign candidate lens](https://benjamin-ky.github.io/open-harness-atlas/#lens=sovereign-harness) |
+| Inspect a whole application stack | [Layered sovereign reference stack](https://benjamin-ky.github.io/open-harness-atlas/#chain=sovereign-harness-stack) |
 | Use a classic graph with compare/path tools | [2D viewer](https://benjamin-ky.github.io/open-harness-atlas/2d.html) |
 | Inspect sources, unknowns, and control boundaries | [Sovereignty evidence](https://benjamin-ky.github.io/open-harness-atlas/sovereignty.html) |
 | Understand the selection criteria | [Sovereign guide](docs/sovereign-harnesses.md), [taxonomy](docs/taxonomy.md), and [rubric](docs/sovereignty-rubric.md) |
@@ -44,7 +45,8 @@ graph membership, and evidence records; they are not a sovereignty certification
 | Reviewed starting points within the candidate pool | **5** |
 | Explicit N/A model-score records (non-inference) | **18** |
 | Adjacency edges | **3,517** |
-| Entry-point lenses / directional supply chains | **9 / 6** |
+| Directed curated stack links (not verified dependencies) | **28** |
+| Entry-point lenses / directional supply chains | **9 / 7** |
 | Entries with unavailable or stale adoption metadata | **86** |
 
 Unreviewed candidates remain discoverable.
@@ -53,20 +55,30 @@ Missing metadata is not evidence that a project failed.
 
 The graph provides search, category/license/posture filters, adoption metadata,
 path finding, comparison, curated tours, and shareable entry/lens/stack links.
+Select a **Harness supply chain** to switch from the catalog network to a
+role-labelled stack diagram. Every declared assembly connection is drawn,
+including pairs that are not adjacent in the catalog. Explore candidate
+alternatives per layer, inspect the project records, or export the stack SVG.
+Layers outside active filters remain visible and are explicitly marked.
 Degree drives node size, with adoption/freshness styling overlaid; base color
 follows category. Popularity and
 adoption metadata are **not** sovereignty scores.
 
+Catalog edges mean **curated adjacency**. Stack arrows mean **curator-selected
+assembly order**, not runtime call direction, dependency, or verified
+interoperability. Source-backed component relationships retain their separate
+provenance. No arbitrary links are added just to make the graph look connected.
+
 <!-- BEGIN ATLAS PREVIEWS -->
 ### 3D catalog
 
-[![3D catalog: 930 catalog entries and 3,517 adjacency edges](visuals/viewer-3d/preview.png?v=2888c533de0bd0d3)](https://benjamin-ky.github.io/open-harness-atlas/)
+[![3D catalog: 930 catalog entries and 3,517 adjacency edges](visuals/viewer-3d/preview.png?v=c9640092ad2dac88)](https://benjamin-ky.github.io/open-harness-atlas/)
 
 *Captured November 30, 2026: 930 catalog entries and 3,517 adjacency edges. Click to open the live view.*
 
 ### Sovereign candidate lens
 
-[![Sovereign candidate lens: 736 discovery candidates, not certified deployments](visuals/viewer-sovereign/preview.png?v=01c1e0a40b6eaacc)](https://benjamin-ky.github.io/open-harness-atlas/#lens=sovereign-harness)
+[![Sovereign candidate lens: 736 discovery candidates, not certified deployments](visuals/viewer-sovereign/preview.png?v=b6587cb71916e646)](https://benjamin-ky.github.io/open-harness-atlas/#lens=sovereign-harness)
 
 *Captured November 30, 2026: 736 discovery candidates, not certified deployments. Click to open the live view.*
 
@@ -75,6 +87,12 @@ adoption metadata are **not** sovereignty scores.
 [![Independent source evidence: 6 bounded source assessments, with unknowns explicit](visuals/sovereignty-evidence/preview.png?v=3f83fbe062603206)](https://benjamin-ky.github.io/open-harness-atlas/sovereignty.html)
 
 *Captured November 30, 2026: 6 bounded source assessments, with unknowns explicit. Click to open the live view.*
+
+### Layered sovereign stack
+
+[![Layered sovereign stack: 9 role-labelled layers with 8 curated links; integration is not prevalidated](visuals/viewer-stack/preview.png?v=24404341b7f1edcf)](https://benjamin-ky.github.io/open-harness-atlas/#chain=sovereign-harness-stack)
+
+*Captured November 30, 2026: 9 role-labelled layers with 8 curated links; integration is not prevalidated. Click to open the live view.*
 <!-- END ATLAS PREVIEWS -->
 
 The viewers load a revision-specific dataset and revalidate it on load. Their
@@ -171,6 +189,11 @@ Not every catalog entry implements this whole pattern. The
 [governance matrix](docs/governance-matrix.md) and
 [component overlay](visuals/five-component-overlay.svg) show declared coverage,
 not winners. Backend replacement still needs workload-specific testing.
+The reference stack spans inference, routing, evidence access, prompt
+composition, orchestration, policy, authority, evaluation, and audit visibility.
+Source allowlists, the authoritative prompt surface, deterministic escalation,
+egress, and custodian consent still need implementation and verification;
+selecting the listed projects does not automatically establish those invariants.
 See [CHARTER.md](CHARTER.md) for the motivating context, jurisdiction neutrality,
 and Indigenous-data-governance framing.
 

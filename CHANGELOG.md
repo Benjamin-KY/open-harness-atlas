@@ -6,6 +6,19 @@ follows [SemVer](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed - usable full-stack graph
+
+- Made catalog adjacency visible rather than nearly transparent.
+- Replaced incomplete stack highlighting with role-labelled layered diagrams
+  that draw every directed curator-declared assembly connection in both viewers.
+  Curated composition remains distinct from verified dependency/runtime evidence.
+- Added a nine-role sovereign reference stack covering inference, routing,
+  evidence, prompts, orchestration, policy, authority, evaluation, and audit.
+- Added candidate substitution controls, explicit filter-mismatch markers,
+  accessible text views, and stack SVG export. No stages disappear silently.
+- Preserved catalog membership, model scores, registry adjacency, and source
+  claims; composition links are derived separately from the stack definitions.
+
 ### Changed - complete front-door presentation refresh
 
 - Rebuilt the README around current source-derived coverage, direct navigation,

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 from datetime import datetime
 from hashlib import sha256
 from html import escape
@@ -29,6 +30,7 @@ PREVIEWS = {
     "all": ("viewer-3d/preview.png", "", "3D catalog"),
     "sovereign": ("viewer-sovereign/preview.png", "#lens=sovereign-harness", "Sovereign candidate lens"),
     "evidence": ("sovereignty-evidence/preview.png", "sovereignty.html", "Independent source evidence"),
+    "stack": ("viewer-stack/preview.png", "#chain=sovereign-harness-stack", "Layered sovereign stack"),
 }
 
 
@@ -58,6 +60,7 @@ def render_status(snapshot: AtlasSnapshot) -> str:
             f"| Reviewed starting points within the candidate pool | **{snapshot.reviewed_candidates}** |",
             f"| Explicit N/A model-score records (non-inference) | **{snapshot.not_applicable}** |",
             f"| Adjacency edges | **{snapshot.edges:,}** |",
+            f"| Directed curated stack links (not verified dependencies) | **{snapshot.stack_links}** |",
             f"| Entry-point lenses / directional supply chains | **{snapshot.lenses} / {snapshot.chains}** |",
             f"| Entries with unavailable or stale adoption metadata | **{snapshot.metadata_missing}** |",
             "",
@@ -138,6 +141,9 @@ def render_previews(snapshot: AtlasSnapshot, root: Path) -> str:
         "edges": snapshot.edges,
         "candidates": len(snapshot.candidates),
         "assessments": snapshot.source_reviewed,
+        "lenses": snapshot.lenses,
+        "chains": snapshot.chains,
+        "stack_revision": snapshot.stack_revision,
     }
     if metadata["coverage"] != expected:
         raise ValueError("Screenshots have stale coverage; run scripts/capture_previews.py")
@@ -152,6 +158,9 @@ def render_previews(snapshot: AtlasSnapshot, root: Path) -> str:
             "all": f"{snapshot.total} catalog entries and {snapshot.edges:,} adjacency edges",
             "sovereign": f"{len(snapshot.candidates)} discovery candidates, not certified deployments",
             "evidence": f"{snapshot.source_reviewed} bounded source assessments, with unknowns explicit",
+            "stack": f"{snapshot.stack_layers['sovereign-harness-stack']} role-labelled layers with "
+            f"{snapshot.stack_layers['sovereign-harness-stack'] - 1} curated links; "
+            "integration is not prevalidated",
         }[key]
         lines.extend(
             [
@@ -169,10 +178,16 @@ def render_previews(snapshot: AtlasSnapshot, root: Path) -> str:
 def outputs(snapshot: AtlasSnapshot, root: Path, metadata_only: bool = False) -> dict[Path, str]:
     result = {}
     hero_revision = figure_revision(root, "hero.svg")
+    stack_script = (root / "visuals" / "stack-view.js").read_text(encoding="utf-8")
+    if re.search(r"</script", stack_script, re.IGNORECASE):
+        raise ValueError("Stack renderer contains a reserved closing-script token")
     for filename, kind in (("index.html", "3D"), ("2d.html", "2D")):
         path = root / "visuals" / filename
         result[path] = replace_block(
             path.read_text(encoding="utf-8"), "ATLAS META", render_metadata(snapshot, kind, hero_revision)
+        )
+        result[path] = replace_block(
+            result[path], "ATLAS STACK SCRIPT", "<script>\n" + stack_script + "\n</script>"
         )
     if metadata_only:
         return result

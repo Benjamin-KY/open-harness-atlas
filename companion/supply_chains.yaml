@@ -1,19 +1,20 @@
 # open-harness-atlas — harness supply chains
 # ----------------------------------------------------------------------------
 # Curated end-to-end paths through the registry. Each chain represents a
-# sequenced stack you'd actually deploy: e.g. inference engine →
+# candidate assembly sequence: e.g. inference engine →
 # provider router → agent framework → eval gate → observability.
 #
 # Unlike `adjacent_to` (undirected, "they're related"), a chain is
-# DIRECTED and ORDERED — `chain[n+1]` is downstream of `chain[n]`.
+# DIRECTED and ORDERED for assembly — not proof of runtime call order,
+# compatibility, dependency, or a prevalidated deployment.
 #
 # Editing rules:
 #   * `id` is kebab-case, stable, used as the URL filter key.
 #   * Every entry ID in `chain` MUST exist in the registry; validation
 #     fails loudly otherwise.
 #   * Each chain step has `id` (required) + `role` (required, ≤ 60 chars).
-#   * Chains should be 3–7 steps. Longer chains lose narrative value.
-#   * `alternatives` (optional) lists drop-in swaps for any step, by ID.
+#   * Keep chains concise; up to nine roles can express a full reference stack.
+#   * `alternatives` (optional) lists candidate substitutions, by ID.
 #     Useful when there are 2–3 idiomatic choices at a level.
 #
 # Schema: companion/_supply_chains.schema.yaml
@@ -22,6 +23,47 @@
 version: 1
 
 supply_chains:
+
+  - id: sovereign-harness-stack
+    name: "Sovereign harness reference stack"
+    icon: "🧭"
+    description: |
+      Assemble local inference, controlled routing, evidence access, prompt
+      composition, agent state, output rails,
+      identity/policy authority, release evaluation, and audit visibility.
+      This is a curator-selected reference assembly, not a prevalidated
+      integration. Configure each component's model, data, tools, telemetry,
+      storage, and permissions. Local hosting does not establish zero egress
+      or custodian consent; model-weight licences and data authority remain
+      separate deployment requirements.
+    chain:
+      - id: llama-cpp
+        role: "Local inference"
+        alternatives: [vllm, ollama, sglang]
+      - id: litellm
+        role: "Model routing / controlled fallback"
+        alternatives: [gateway, aisuite]
+      - id: llama-index-agents
+        role: "Evidence access / citation configuration"
+        alternatives: [haystack, langchain]
+      - id: dspy
+        role: "Structured prompt composition"
+        alternatives: [instructor, outlines]
+      - id: langgraph
+        role: "Agent state / tool orchestration"
+        alternatives: [pydanticai, smolagents]
+      - id: nemo-guardrails
+        role: "Policy rails / output validation"
+        alternatives: [guardrails-ai, llm-guard]
+      - id: aura
+        role: "Identity / policy authority"
+        alternatives: [agentgate, sovereign-harness-guard]
+      - id: promptfoo
+        role: "Regression / adversarial release gate"
+        alternatives: [deepeval, garak]
+      - id: langfuse
+        role: "Audit / trace visibility"
+        alternatives: [opik, openllmetry]
 
   - id: serve-and-ship-agent
     name: "Build & ship an agent"
