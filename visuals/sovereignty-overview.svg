@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 570" role="img" aria-labelledby="sovereign-title sovereign-desc">
+<title id="sovereign-title">Sovereign discovery and source evidence are independent</title>
+<desc id="sovereign-desc">736 discovery candidates out of 930 catalog entries. 6 source assessments, of which 5 are within the candidate pool. Unreviewed is not rejected.</desc>
+<style>text{font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#1f3a5f}.title{font-size:29px;font-weight:800}.heading{font-size:22px;font-weight:700}.number{font-size:48px;font-weight:800}.body{font-size:17px}.small{font-size:14px;fill:#555}</style>
+<rect width="1200" height="570" fill="#ffffff"/>
+<text x="40" y="52" class="title">Discovery and evidence answer different questions</text>
+<text x="40" y="84" class="body">930 catalog entries across six categories</text>
+<rect x="40" y="112" width="548" height="234" rx="12" fill="#f5f8fc" stroke="#d8e1eb"/>
+<rect x="612" y="112" width="548" height="234" rx="12" fill="#f5f8fc" stroke="#d8e1eb"/>
+<text x="64" y="150" class="heading">Broad candidate discovery</text>
+<text x="64" y="213" class="number">736</text>
+<text x="64" y="248" class="body">Recorded local-first/local-only posture</text>
+<text x="64" y="278" class="body">MAS ≥ 3 or explicit model-independent interface</text>
+<text x="64" y="315" class="small">Membership is not certification; unassessed stays visible.</text>
+<text x="636" y="150" class="heading">Bounded source evidence</text>
+<text x="636" y="213" class="number">6</text>
+<text x="636" y="248" class="body">Immutable source references and line ranges</text>
+<text x="636" y="278" class="body">5 source-reviewed starting points in the pool</text>
+<text x="636" y="315" class="small">No live backend, zero-egress, or safety certification.</text>
+<text x="40" y="389" class="heading">Six independent evidence dimensions; unknowns remain explicit</text>
+<rect x="40" y="413" width="360" height="41" rx="8" fill="#fafbfd" stroke="#d8e1eb"/>
+<text x="54" y="440" class="body">Model control</text>
+<rect x="420" y="413" width="360" height="41" rx="8" fill="#fafbfd" stroke="#d8e1eb"/>
+<text x="434" y="440" class="body">Infrastructure</text>
+<rect x="800" y="413" width="360" height="41" rx="8" fill="#fafbfd" stroke="#d8e1eb"/>
+<text x="814" y="440" class="body">Data egress</text>
+<rect x="40" y="466" width="360" height="41" rx="8" fill="#fafbfd" stroke="#d8e1eb"/>
+<text x="54" y="493" class="body">Policy authority</text>
+<rect x="420" y="466" width="360" height="41" rx="8" fill="#fafbfd" stroke="#d8e1eb"/>
+<text x="434" y="493" class="body">Audit continuity</text>
+<rect x="800" y="466" width="360" height="41" rx="8" fill="#fafbfd" stroke="#d8e1eb"/>
+<text x="814" y="493" class="body">Custodian authority</text>
+<text x="40" y="548" class="small">Registry + graph + companion/sovereignty_evidence.yaml · v0.5.0 · CC BY-SA 4.0 · scripts/build_visuals.py</text>
+</svg>

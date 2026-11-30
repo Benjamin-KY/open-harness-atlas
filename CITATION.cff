@@ -21,15 +21,13 @@ abstract: >-
   open-harness-atlas is a publicly-visible, jurisdiction-neutral
   catalog and knowledge graph of free, open-source harnesses
   (governance, agent, evaluation, red-team, routing) and free
-  education resources. It is the technical answer to the
-  closed-garden trend in closed-weights model provision — most
-  recently the 2026-06-13 Fable / Mythos export-control recall,
-  which removed two frontier Anthropic models from worldwide
-  access under a US national-security directive within hours.
-  Harnesses are the structural scaffolding *around* the model
-  that lets operators swap providers, jurisdictions, and weights
-  classes without re-architecting the system. This atlas curates
-  the open-source layer that makes that swap practical.
+  education resources. Harnesses are the structural scaffolding around
+  a model: application policy, tool execution, evidence, state, and
+  continuity remain distinct from the replaceable inference backend.
+  The atlas provides a broad sovereign-candidate discovery lens and
+  separate source-reviewed evidence across independent dimensions.
+  Licensing, local hosting, review coverage, and model portability are
+  not combined into a sovereignty ranking or deployment certification.
 keywords:
   - LLM safety
   - AI governance
@@ -48,8 +46,8 @@ keywords:
 license:
   - Apache-2.0
   - CC-BY-SA-4.0
-version: 0.4.5
-date-released: 2026-06-16
+version: 0.5.0
+date-released: 2026-11-30
 references:
   - type: software
     title: "Harmless Harnesses"

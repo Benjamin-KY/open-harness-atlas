@@ -52,11 +52,19 @@ matrices:  ## Regenerate comparison matrices under docs/
 	$(PY) scripts/build_matrices.py
 
 .PHONY: visuals
-visuals:  ## Regenerate data-driven SVGs under visuals/
+visuals: graph  ## Regenerate data-driven SVGs under visuals/
 	$(PY) scripts/build_visuals.py
 
+.PHONY: graph
+graph:  ## Regenerate graph, evidence viewer, and current front-door metadata
+	$(PY) scripts/build_graph.py
+
+.PHONY: frontdoor
+frontdoor: graph  ## Synchronize README/docs figures and preview provenance
+	$(PY) scripts/build_frontdoor.py
+
 .PHONY: build
-build: matrices visuals  ## Regenerate all build artefacts
+build: matrices visuals frontdoor  ## Regenerate all build artefacts
 
 # ---------------------------------------------------------------------------
 # Metadata refresh (weekly)

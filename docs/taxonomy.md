@@ -7,8 +7,20 @@ category for the free curricula that teach the same patterns from
 foundations through frameworks.
 
 See [`../visuals/hero.svg`](../visuals/hero.svg) for the at-a-glance
-infographic showing per-category counts, adoption-tier mix, and the
-landmark projects in each cluster.
+infographic showing current category counts and the distinction between
+catalog coverage, sovereign discovery, and source-reviewed evidence.
+
+<!-- BEGIN ATLAS CATEGORIES -->
+| Category | Primary surface | Entries |
+|---|---|---:|
+| [Governance](governance-matrix.md) | Output contracts, policy, citations, refusal, audit | 116 |
+| [Agent](agent-matrix.md) | Tool-using, multi-turn runtimes | 286 |
+| [Evaluation](eval-matrix.md) | Benchmarks, regression, and application measurement | 219 |
+| [Red-team](redteam-matrix.md) | Adversarial probes and attack-class coverage | 113 |
+| [Routing](routing-matrix.md) | Provider gateways and inference/backend portability | 114 |
+| [Education](education-matrix.md) | Open-licensed courses, tutorials, and cookbooks | 82 |
+| **Total** | | **930** |
+<!-- END ATLAS CATEGORIES -->
 
 ## Decision rule for category membership
 
@@ -27,12 +39,12 @@ but-out-of-scope projects, in `docs/adjacencies.md`).
 
 Output-contract enforcement, citation gating, refusal-and-escalation, and
 audit-log infrastructure around an LLM. The defining test: **does the
-project care about what the model *outputs* in a structured, enforceable
-way, regardless of which model is producing the output?** If yes,
+project structure policy, evidence, or audit around model outputs or
+tool/action requests, regardless of the generating model?** If yes,
 governance.
 
 Examples: `guardrails-ai`, `nemo-guardrails`, `granite-guardian`,
-`rebuff`, `presidio`, `harmless-harnesses`.
+`rebuff`, `presidio`, `aura`.
 
 ### 2. Agent frameworks — `registry/agent/`
 
@@ -41,8 +53,7 @@ project orchestrate an LLM that can call tools across multiple turns
 toward a goal?** If yes, agent.
 
 Examples: `pydanticai`, `langgraph`, `crewai`, `autogen`, `smolagents`,
-`openai-agents-sdk`, `claude-agent-sdk` (provider-coupled — see
-`docs/fable-mythos-pattern-fire.md`), `google-adk`, `strands`,
+`openai-agents-sdk`, `claude-agent-sdk` (provider-coupled), `google-adk`, `strands`,
 `llama-index-agents`.
 
 ### 3. Evaluation harnesses — `registry/eval/`
@@ -89,7 +100,7 @@ Examples: `karpathy-nn-zero-to-hero`, `stanford-cs336`, `fast-ai-course22`,
 ## Why exactly these six
 
 The decomposition is **not** "every layer of the LLM stack". RAG cores
-(pure retrieval), observability stacks (Langfuse, Phoenix), and vector
+(pure retrieval), tracing-only stacks, and pure infrastructure vector
 databases are deliberately **out of scope** — they are adjacent
 infrastructure, but the atlas is about *the harness*, not the entire
 stack. Reasoning:
@@ -108,7 +119,11 @@ stack. Reasoning:
   it is "build the capability". A catalog of tools without a catalog of
   free curricula is half a sovereignty story.
 
-Everything else (RAG cores, observability stacks, vector DBs) lives in
-`docs/adjacencies.md` with a one-line explanation of why it is adjacent
-rather than central. Lists everywhere can grow without bound; the atlas
-keeps the cut deliberate.
+The boundary follows the project's current feature surface: Haystack can
+qualify as an agent framework, and Langfuse/Phoenix through evaluation or
+governance features. Historical lineage is not an exclusion rule.
+See GOVERNANCE §8 and `docs/adjacencies.md`.
+
+Sovereignty, deployment posture, model portability, and review status cut
+across these six categories. Model-independent controls are not inference
+runtimes; unassessed candidates remain discoverable without being certified.

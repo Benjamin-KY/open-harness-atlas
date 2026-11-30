@@ -104,19 +104,13 @@ svg line, svg path { stroke: var(--cp-accent); fill: var(--cp-accent); }
 <a class="skip" href="#results">Skip to evidence</a>
 <main>
 <nav aria-label="Atlas navigation"><a href="index.html">3D atlas</a> / <a href="2d.html">2D atlas</a></nav>
-<h1>Sovereign OSS harnesses</h1>
+<h1>Sovereignty evidence</h1>
 <p>Independent evidence about model control, infrastructure, data egress, policy, audit continuity, and custodian authority.</p>
 <div class="notice">
-<strong>Review proposal - not a certification or ranking.</strong>
-<p>Source-reviewed means bounded implementation excerpts were inspected, not that the runtime was executed or security-audited. No live-backend checks were performed. Model-independent controls are not inference runtimes. Unknown custody or consent is never inferred from OSS licensing or local hosting.</p>
-<p>The sovereign lens is a broad candidate discovery pool, not a sovereignty certification. This evidence view separately filters source-reviewed and unassessed entries; absence of review does not exclude a candidate. N/A marks non-inference applicability under the v0.5.0 policy.</p>
+<strong>Bounded source evidence - not certification or ranking.</strong>
+<p>Implementation excerpts were inspected; upstream runtimes, backend equivalence, and deployment security were not executed or certified. Model-independent controls are not inference runtimes. Unknown custody or consent is never inferred from licensing or local hosting.</p>
+<p>The sovereign candidate lens remains broad. Review status is separate: unassessed is not rejected. N/A marks non-inference applicability under the v0.5.0 policy.</p>
 </div>
-<section class="graph" aria-labelledby="relationships-title">
-<h2 id="relationships-title">Evidence-backed relationships</h2>
-<p>Directed, typed, individually sourced edges only. General atlas adjacency is not a dependency claim. Optional components are not mandatory dependencies.</p>
-<div id="relationship-graph"></div>
-<ul id="relationship-list"></ul>
-</section>
 <form class="controls" onsubmit="return false" aria-label="Evidence filters">
 <label>Search<input id="search" type="search" placeholder="Name, category, or ID"></label>
 <label>Surface<select id="surface"><option value="">All surfaces</option></select></label>
@@ -125,6 +119,12 @@ svg line, svg path { stroke: var(--cp-accent); fill: var(--cp-accent); }
 </form>
 <p id="count" role="status" aria-live="polite"></p>
 <section id="results" aria-label="Sovereignty evidence"></section>
+<section class="graph" aria-labelledby="relationships-title">
+<h2 id="relationships-title">Evidence-backed relationships</h2>
+<p>Directed, typed, individually sourced edges only. General atlas adjacency is not a dependency claim. Optional components are not mandatory dependencies.</p>
+<div id="relationship-graph"></div>
+<ul id="relationship-list"></ul>
+</section>
 <noscript>This interactive view requires JavaScript. The canonical evidence is companion/sovereignty_evidence.yaml in the repository.</noscript>
 </main>
 <script id="atlas-data" type="application/json">__ATLAS_DATA__</script>

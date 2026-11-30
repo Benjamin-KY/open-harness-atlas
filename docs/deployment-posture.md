@@ -1,92 +1,98 @@
 # Deployment posture
 
-> "Where does it run?" is the question this dimension answers.
+**Where does the harness run?** This dimension is independent of model
+portability, licensing, adoption, and evidence-review coverage.
 
-Every entry in the registry has a `deployment_posture` field with one of five values. The dimension exists to make a single question first-class: **if I install this today, can I run it locally, or am I tied to someone else's infrastructure?**
+Every registry record declares one of five postures. A classification is a
+curated description, **not** an installation test, egress audit, or guarantee
+that a particular assembled configuration is sovereign.
 
-| Posture | Means | Litmus test |
+| Posture | Recorded meaning | Check in your deployment |
 |---|---|---|
-| `local-only` | Air-gappable. No network egress required after install. | Does it run with the network cable unplugged? |
-| `local-first` | Self-host is the documented default. Cloud is optional. | Does `docker compose up` or `pip install && python -m` work without a SaaS account? |
-| `hybrid` | **Requires both** local and cloud at runtime, by design. | Does it call a third-party API as part of its normal flow (e.g. local classifier → cloud generator)? |
-| `cloud-first` | SaaS is the primary path. Self-host docs are thin or labelled-advanced. | Is the "Getting Started" page a SaaS sign-up? |
-| `api-only` | No local path exists. | If the third-party API goes down, is the project unusable? |
+| `local-only` | Intended to run without required runtime network access after installation | Test disconnected execution, model/asset availability, and all tool paths. |
+| `local-first` | Self-hosted/local operation is the primary documented path; cloud is optional | Check vendor accounts, updates, telemetry, storage, and chosen models. |
+| `hybrid` | Local and cloud components are required together in the normal runtime path | Inventory required services, retention, credentials, and failure modes. |
+| `cloud-first` | Managed/hosted operation is primary; local operation is secondary | Verify that the local option actually covers your workload. |
+| `api-only` | The catalogued surface has no independent local execution path | Plan for service withdrawal, terms, availability, and data custody. |
 
-## Why this dimension exists
+## Current distribution
 
-The Atlas was built in response to the **closed-garden trend** — managed-only AI infrastructure where the "open source" label conceals a SaaS-only path. The model-agnostic score (`mas`) already captures provider-portability, but a project can score MAS 5 (works with any model) and still be `cloud-first` (only runs on their managed platform).
+<!-- BEGIN ATLAS POSTURES -->
+Recorded deployment posture across **930** entries.
+These are curated classifications,
+not installation tests or independently verified air-gap guarantees.
 
-`deployment_posture` is the orthogonal axis: **provider-portability × infrastructure-portability**. The two together describe the actual sovereignty story.
-
-## How it's computed
-
-1. **Heuristic baseline** (`scripts/compute_deployment_posture.py`) — regex over `description + sovereignty_notes + tagline + tags`. Looks for:
-   - `air-gap`, `offline`, `self-contained` → `local-only`
-   - `docker compose`, `helm`, `ollama`, `local model` → `local-first`
-   - "managed service", "SaaS", "sign up at" → `cloud-first`
-   - "API key", explicit "no local path" → `api-only`
-   - Containerization alone is **not** a hybrid signal (it's table-stakes for almost everything in the registry)
-2. **3-model ensemble curation** for low-confidence cases (heuristic confidence < 0.7).
-   - 447 entries went through three independent reviewers: `claude-sonnet-4.5`, `claude-opus-4.7-xhigh`, `gpt-5.4`.
-   - Each reviewer read the YAML + (where available) the project README and emitted a `{posture, confidence, rationale}` JSON.
-   - Consensus rule: **3/3 same** = strong (applied), **2/3 same** = majority (applied), **3 distinct** = split (heuristic kept, `needs_human_review: true`).
-3. **Tie-breaker policy** when reviewers were ambiguous: lean toward the **less optimistic** value. A project sitting between `local-first` and `cloud-first` with no clear self-host story is `cloud-first`. This keeps the dimension honest — sovereignty claims need evidence, not benefit-of-the-doubt.
-
-## Distribution
-
-Current registry (860 entries, 2026-06-15 v0.4.3):
-
-| Posture | Count | % |
+| Posture | Count | Share |
 |---|---:|---:|
-| `local-first` | 630 | 73% |
-| `local-only` | 140 | 16% |
-| `cloud-first` | 37 | 4% |
-| `hybrid` | 33 | 4% |
-| `api-only` | 20 | 2% |
+| `local-only` | 140 | 15.1% |
+| `local-first` | 682 | 73.3% |
+| `hybrid` | 48 | 5.2% |
+| `cloud-first` | 39 | 4.2% |
+| `api-only` | 21 | 2.3% |
+<!-- END ATLAS POSTURES -->
 
-Exact counts vary as the registry grows; the live values are in `visuals/graph-data.json` under `meta.deployment_posture`.
+<!-- BEGIN ATLAS POSTURE FIGURE -->
+![Current recorded deployment posture by category](../visuals/deployment-posture.svg?v=d86858005f05b489)
+<!-- END ATLAS POSTURE FIGURE -->
 
-## How to use the dimension
+The source of these counts is `registry/*/*.yaml`; the graph mirrors them in
+`meta.deployment_posture`. The old June 860-entry distribution is historical,
+not the current catalog.
 
-### In the 3D / 2D viewer
-- The **Deployment posture** panel in the right rail lists all five postures with counts. Click any row to hide that posture.
-- The **Local-possible only** quick chip filters to `local-only + local-first + hybrid` — i.e. anything you can realistically self-host (even if cloud is in the loop somewhere).
-- The per-node detail panel shows the posture as a coloured pill alongside the category, tier and license pills.
+## Canonical records versus classifier suggestions
 
-### In your own code
+The curated YAML field is canonical. `scripts/compute_deployment_posture.py`
+is an auxiliary heuristic over descriptions and sovereignty notes; it writes
+`registry/_metadata/_deployment.json`, not the registry records themselves.
+It is not a substitute for inspecting implementation and configuration.
+
+For N/A model-score entries, that helper preserves the explicitly declared
+posture and flags low-confidence review. It rejects missing posture rather
+than deriving infrastructure claims from a nonexistent inference score.
+
+The June curation used heuristics and an ensemble review for some records.
+That historical review is not evidence that every current entry has been
+source-reviewed or executed. The separate
+[sovereignty evidence view](../visuals/sovereignty.html) records its much narrower,
+bounded source scope and unassessed dimensions explicitly.
+
+## Use it without conflating dimensions
+
+In both graph viewers, the posture panel filters the recorded values.
+**Local-possible only** includes `local-only`, `local-first`, and `hybrid`.
+It therefore does **not** mean offline, no third-party service, or no egress.
+
+The sovereign candidate lens uses only `local-only`/`local-first`, plus
+model-portability/applicability criteria. It remains discovery, not certification.
+See the [sovereign guide](sovereign-harnesses.md).
+
+To select records locally:
+
 ```python
-import yaml, pathlib
-local = [
-    y for p in pathlib.Path("registry").glob("*.yaml")
-    if (y := yaml.safe_load(p.read_text(encoding="utf-8")))
-    and y.get("deployment_posture") in ("local-only", "local-first")
+from pathlib import Path
+from scripts.validate_registry import iter_entry_files, load_entry
+
+local_candidates = [
+    entry
+    for path in iter_entry_files(Path("registry"))
+    if (entry := load_entry(path))["deployment_posture"] in {"local-only", "local-first"}
 ]
 ```
 
-### As a curator
-- An entry with `needs_human_review: true` in `registry/_metadata/_deployment.json` had a three-way reviewer split — it's the highest-value entry to inspect and correct.
-- To override a posture, edit the YAML directly: `deployment_posture: local-first`. The next `compute_deployment_posture.py` run will respect explicit overrides if you also add a sentence to `sovereignty_notes` (and remove the `auto-ingested` boilerplate).
+As a curator, change the YAML posture only with source-backed justification
+in `sovereignty_notes`. Rebuild the graph, figures, and front-door counts;
+do not manually change an auxiliary sidecar to imply a reviewed deployment.
 
-## Relationship to other dimensions
+## Boundaries still to verify
 
-| Dimension | What it measures | Why posture is different |
-|---|---|---|
-| `model_agnostic_score` (MAS) | Can I swap the underlying LLM provider? | Posture asks the **infrastructure** question: where does the harness itself live, regardless of which model it talks to. |
-| `tier` (adoption) | How mature / widely-adopted? | Posture is independent of adoption — a 50k-star project can still be `api-only` (e.g. a CLI wrapper around a closed API) and a 50-star project can be `local-only`. |
-| `category` (governance/agent/eval/redteam/routing/education) | What does it do? | Posture is a cross-cutting concern; every category contains all five postures. |
-| `maturity` | Release stage? | Posture is about runtime, not lifecycle. |
+- A local harness can use a hosted model, tool, browser, identity service,
+  or observability backend.
+- Downloads and model-weight licences are separate from runtime locality.
+- Infrastructure location does not establish consent, access, reuse, or
+  revocation authority for the relevant data custodians.
+- Posture can drift as projects add managed offerings or change requirements.
+- A category is a primary feature surface; it does not predict posture.
 
-## Caveats
-
-- **Heuristic baseline is intentionally conservative.** When in doubt, the classifier picked `local-first` (the modal posture). The ensemble corrected 142 entries (32% of the 447 reviewed) where the heuristic was wrong.
-- **Posture can change over time.** A project that ships a managed-cloud edition later may drift from `local-first` to `cloud-first`. Periodic re-curation is required.
-- **"Local" includes "on a server you control."** A model that requires a 96-GB H200 to run is technically `local-only` even though most readers can't actually run it on a laptop. The dimension is about *who owns the infrastructure*, not *how big it is*.
-- **`hybrid` is rare** (≈9% of entries) because it has a specific meaning: both local **and** cloud are required at runtime by design. A project where cloud is optional is `local-first`, not `hybrid`.
-
-## Source
-
-- Schema: `registry/_schema.yaml` → `deployment_posture` enum
-- Heuristic classifier: `scripts/compute_deployment_posture.py`
-- Per-entry record: `registry/_metadata/_deployment.json`
-- Live counts: `visuals/graph-data.json` → `meta.deployment_posture`
-- Ensemble run notes: `docs/CURATION_BACKLOG.md`
+Model portability asks whether the backend can be replaced. Posture asks
+where the harness runs. The [independent evidence dimensions](sovereignty-evidence-proposal.md)
+also address data egress, policy, audit continuity, and custodian authority.

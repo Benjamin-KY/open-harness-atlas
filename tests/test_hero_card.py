@@ -12,8 +12,10 @@ image library needed — matching ``build_visuals._png_dimensions``.
 
 from __future__ import annotations
 
+import re
 import struct
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import pytest
 
@@ -51,10 +53,11 @@ def test_viewer_og_image_is_png_not_svg(viewer: Path):
     """og:image (and twitter:image) must point at hero.png. An SVG og:image
     renders as a blank/broken card on every major platform except Discord."""
     html = viewer.read_text(encoding="utf-8")
-    png_url = "https://benjamin-ky.github.io/open-harness-atlas/hero.png"
-    assert f'property="og:image" content="{png_url}"' in html, (
-        f"{viewer.name}: og:image must be hero.png, not an SVG"
-    )
+    image = re.search(r'property="og:image" content="([^"]+)"', html)[1]
+    parsed = urlsplit(image)
+    assert parsed.scheme == "https" and parsed.netloc == "benjamin-ky.github.io"
+    assert parsed.path == "/open-harness-atlas/hero.png"
+    assert parsed.query.startswith("v="), "Social cards need a source-derived cache version"
     assert "hero.svg" not in html.split("</head>")[0], (
         f"{viewer.name}: hero.svg must not appear in the OG meta block"
     )

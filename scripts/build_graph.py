@@ -37,6 +37,11 @@ except ModuleNotFoundError:
     from build_sovereignty import OUTPUT as OUT_EVIDENCE
     from build_sovereignty import render as render_evidence
 
+try:
+    from scripts.build_frontdoor import main as build_frontdoor
+except ModuleNotFoundError:
+    from build_frontdoor import main as build_frontdoor
+
 REPO = Path(__file__).resolve().parent.parent
 REG = REPO / "registry"
 OUT_SVG = REPO / "visuals" / "graph.svg"
@@ -652,12 +657,12 @@ def main(argv: list[str] | None = None) -> int:
             print("Sovereignty evidence view drift detected")
             return 1
         print("Graph SVG, JSON, and evidence view are current; no files were written.")
-        return 0
+        return build_frontdoor(["--check"])
     atomic_write_text(OUT_JSON, json_text)
     atomic_write_text(OUT_EVIDENCE, render_evidence())
     print(f"wrote {OUT_JSON.relative_to(REPO)}")
     print(f"wrote {OUT_EVIDENCE.relative_to(REPO)}")
-    return 0
+    return build_frontdoor([])
 
 
 if __name__ == "__main__":

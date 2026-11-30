@@ -1,0 +1,62 @@
+{
+  "captured_at": "2026-11-30T03:26:39.812751+00:00",
+  "coverage": {
+    "entries": 930,
+    "edges": 3517,
+    "candidates": 736,
+    "assessments": 6
+  },
+  "source_data_revision": "f1c664b259352db2",
+  "rendering": "Isolated sandboxed browser; loopback files; verified local JS; system fonts; HTTPS blocked.",
+  "browser_channel": "msedge",
+  "assets": [
+    {
+      "source": "https://unpkg.com/3d-force-graph@1.73.4/dist/3d-force-graph.min.js",
+      "mirror": "https://cdn.jsdelivr.net/npm/3d-force-graph@1.73.4/dist/3d-force-graph.min.js",
+      "integrity": "sha384-GNPicn8pBA2/PGSyPTpxIlPurgLUYcNYJ2zskIq782dE9+gp5E32WSyuxZqA7J+u"
+    },
+    {
+      "source": "https://d3js.org/d3.v7.min.js",
+      "mirror": "https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js",
+      "integrity": "sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i"
+    }
+  ],
+  "cache_regression": [
+    {
+      "viewer": "index.html",
+      "stale_count": 5,
+      "revalidated_count": 736
+    },
+    {
+      "viewer": "2d.html",
+      "stale_count": 5,
+      "revalidated_count": 736
+    }
+  ],
+  "previews": {
+    "all": {
+      "path": "viewer-3d/preview.png",
+      "sha256": "2888c533de0bd0d350c9b21482eff6c82cb0f269dc7c06b930f805ba136d9884",
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      }
+    },
+    "sovereign": {
+      "path": "viewer-sovereign/preview.png",
+      "sha256": "01c1e0a40b6eaacc4e6a265be24bfc399e8486309e32d52f37b0ef1f9d0ec405",
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      }
+    },
+    "evidence": {
+      "path": "sovereignty-evidence/preview.png",
+      "sha256": "3f83fbe062603206c03e7bd5d40d8d2f28fa707da9c68982d55058c0fbe76cb2",
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      }
+    }
+  }
+}

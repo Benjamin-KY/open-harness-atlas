@@ -6,6 +6,27 @@ follows [SemVer](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed - complete front-door presentation refresh
+
+- Rebuilt the README around current source-derived coverage, direct navigation,
+  sovereign candidates versus bounded evidence, current screenshots, and honest
+  limitations. Moved June statistics and release promises into historical context.
+- Updated contributor, taxonomy, deployment, roadmap/status, companion, and
+  citation documentation. The optional Neo4j app remains explicitly a stub.
+- Replaced the old banner with catalog/candidate/evidence metrics and added a
+  source-derived sovereignty overview. Captured current 3D, sovereign-lens,
+  and evidence previews with timestamp, source revision, SRI, and file-hash provenance.
+- Generate README/docs counts and viewer social metadata from the same
+  registry/graph/evidence snapshot, with read-only drift and preview-coverage checks.
+- Fingerprint image and social-card URLs to avoid serving old graphics from
+  caches; expand the Pages input path filter to include presentation sources.
+- Fixed warm-cache viewer loading: dataset requests use a generated revision
+  and revalidate on load. Both viewers display version/revision and provide
+  a reload control. A real browser regression reproduced stale five-entry
+  views and confirmed 736 after revalidation.
+- Kept registry records, scores, evidence claims, lens criteria, and adjacency
+  unchanged. Build/deploy changes do not alter action pins, permissions, or protections.
+
 ### Fixed - sovereign discovery coverage
 
 - Removed source-review status as a default sovereign-lens membership gate.

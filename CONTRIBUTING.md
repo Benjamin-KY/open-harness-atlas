@@ -2,7 +2,7 @@
 
 Thanks for considering a contribution. This atlas is **hand-curated**, so
 inclusion is an editorial decision — but the schema is open, the
-process is transparent, and the bar is low for adding a well-formed entry
+process is transparent, and a well-formed entry still needs source-backed review
 for a project that fits the [scope](#what-counts-as-a-harness).
 
 ---
@@ -14,7 +14,8 @@ medium-scope cut covers six categories:
 
 1. **Governance harnesses** — frameworks that enforce output contracts,
    citation discipline, refusal calibration, or audit trails on LLM
-   responses (e.g., Guardrails AI, NeMo Guardrails, Llama Guard 3).
+   responses or tool/action requests (e.g., Guardrails AI, NeMo Guardrails,
+   AURA). Model-weight licences are checked separately; non-OSI work is excluded.
 2. **Agent frameworks** — runtimes for tool-using, multi-turn agents
    (e.g., PydanticAI, LangGraph, CrewAI).
 3. **Eval harnesses** — runners that measure model or system behaviour
@@ -26,13 +27,19 @@ medium-scope cut covers six categories:
    that let one application target many providers (e.g., LiteLLM,
    RouteLLM, Aisuite).
 6. **Free education resources** — courses, tutorials, cookbooks at
-   zero monetary cost (e.g., DeepLearning.AI shorts, Hugging Face
-   Agents course, Karpathy nano-series).
+   zero monetary cost with an underlying OSS repository (e.g., the OpenAI
+   Cookbook, Hugging Face Agents course, Karpathy nano-series).
 
-Out-of-scope categories — pure RAG cores (LlamaIndex, Haystack) and
-observability stacks (Langfuse, Phoenix/Arize) — are not catalogued as
-registry entries; they are cross-linked in
-[`docs/adjacencies.md`](docs/adjacencies.md).
+The boundary is the **current feature surface**, not project lineage.
+Pure retrieval, pure infrastructure databases, and tracing-only stacks are
+out of scope. Projects such as Haystack, Langfuse, and Phoenix can qualify
+through their shipped agent/eval/governance surfaces. See GOVERNANCE §8.
+
+Sovereignty is a lens, not a seventh category. Source-review coverage is
+separate from candidate eligibility. Explicit non-inference controls/tools
+use `model_interface: model-independent` and `model_agnostic_score: null`
+(N/A), not an invented maximum score. Educational non-inference surfaces
+use `model_interface: educational`; inference scores retain their 0-5 meanings.
 
 ---
 
@@ -53,11 +60,24 @@ registry entries; they are cross-linked in
    python -m pytest -q
    ```
 5. **Open a PR** using the *Add entry* issue template — the maintainer
-   reviews against `GOVERNANCE.md`, runs CI (schema, uniqueness, links),
+   reviews against `GOVERNANCE.md`, runs CI (schema, uniqueness, tests, and drift),
    and either merges, requests changes, or explains a rejection.
 
-You do not need to run the metadata refresh or generate matrices — both
-happen automatically on merge and on a weekly schedule.
+Do not hand-edit generated matrices or figures. After changing a registry
+record, rebuild the dependent artifacts before opening the PR:
+
+```powershell
+python scripts\compute_tier.py
+python scripts\compute_velocity.py --rising
+python scripts\build_matrices.py
+python scripts\build_graph.py
+python scripts\build_visuals.py
+python scripts\build_frontdoor.py --check
+```
+
+Metadata refresh is a separate network operation; do not fabricate sidecars.
+If entry counts or lens coverage change, refresh previews with
+`python scripts\capture_previews.py --channel msedge` (the optional `previews` extra).
 
 ---
 
@@ -74,7 +94,7 @@ repo_url: https://github.com/BerriAI/litellm
 homepage: https://www.litellm.ai/
 license: MIT
 primary_language: Python
-tagline: Call 100+ LLM APIs in the OpenAI format.
+tagline: Configure model backends behind a unified provider gateway.
 description: |
   LiteLLM is a unified SDK and proxy that normalises calls to most major
   LLM providers (OpenAI, Anthropic, Google, Cohere, Hugging Face, local
@@ -83,15 +103,16 @@ description: |
   primitives built in.
 
   In the context of this atlas, LiteLLM is the canonical example of a
-  *routing harness*: it does not constrain model output, but it makes
-  the model tier itself swappable, which is the necessary precondition
-  for every other harness category to be sovereign-by-construction.
+  *routing harness*: it does not constrain model output. A configurable
+  provider interface is a useful building block; it does not by itself
+  establish sovereignty or equivalent backend behaviour.
 maturity: ga
 maintainer:
   type: company
   name: BerriAI
 origin_country: US
 model_agnostic_score: 5
+deployment_posture: local-first
 five_component_coverage:
   policy_router: none
   source_authority: none
@@ -145,8 +166,9 @@ Common reasons we will ask you to change or withdraw a PR:
 - `default_branch`
 - `refreshed_at`
 
-If your PR modifies a `_metadata/` file, CI will flag it. The metadata
-sidecar is owned by the bot, not by humans.
+Normally these are bot-generated. Curated bulk refreshes must preserve the
+fetch provenance and failure state; changing a number by hand does not establish
+freshness. Do not claim unavailable metadata is a successful current fetch.
 
 ---
 
@@ -164,12 +186,14 @@ the weekly refresh bot will flag most of these automatically.
 
 ## Visuals and matrices
 
-You do not need to touch these by hand — every committed visual under
-`visuals/` is generated. `hero.svg`, `five-component-overlay.svg`, and
+Do not edit derived graphics by hand. `hero.svg`, `five-component-overlay.svg`, and
 `model-agnostic-spectrum.svg` are emitted by `scripts/build_visuals.py`;
 `graph.svg` / `graph.png` / `graph-data.json` by `scripts/build_graph.py`;
-the docs matrices by `scripts/build_matrices.py`. Run `make build` to
-regenerate them all. To propose a *new* visual, follow `BRAND.md` and add
+the docs matrices by `scripts/build_matrices.py`. Current README/docs counts,
+viewer metadata, and preview captions come from `scripts/build_frontdoor.py`.
+PNG previews are real browser captures with provenance in `visuals/previews.json`,
+not hand-drawn or a guarantee of deployment behaviour. Run `make build` to
+regenerate derived artifacts. To propose a *new* visual, follow `BRAND.md` and add
 the generator to `scripts/build_visuals.py` so the SVG can never silently
 drift from the registry data.
 

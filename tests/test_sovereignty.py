@@ -258,6 +258,7 @@ def test_graph_check_reports_drift_without_creating_files(tmp_path, monkeypatch)
     monkeypatch.setattr(build_graph, "OUT_JSON", tmp_path / "graph-data.json")
     monkeypatch.setattr(build_graph, "OUT_EVIDENCE", tmp_path / "sovereignty.html")
     monkeypatch.setattr(build_graph, "render_evidence", lambda: "current evidence")
+    monkeypatch.setattr(build_graph, "build_frontdoor", lambda _: 0)
     assert build_graph.main(["--check"]) == 1
     assert not list(tmp_path.iterdir())
     assert build_graph.main([]) == 0

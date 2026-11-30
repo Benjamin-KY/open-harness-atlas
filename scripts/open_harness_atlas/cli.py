@@ -4,7 +4,7 @@ Exposed entry points (via pyproject.toml [project.scripts]):
 
   oha-validate  -> scripts/validate_registry.py:main
   oha-refresh   -> scripts/refresh_metadata.py:main
-  oha-build     -> runs build_matrices then build_visuals
+  oha-build     -> runs graph/front-door, matrices, and visuals
 
 These are deliberately minimal wrappers so the imperative scripts under
 `scripts/*.py` remain runnable as plain `python scripts/<name>.py` for
@@ -38,8 +38,12 @@ def refresh() -> int:
 
 def build() -> int:
     _add_scripts_to_path()
+    graph = importlib.import_module("build_graph")
     matrices = importlib.import_module("build_matrices")
     visuals = importlib.import_module("build_visuals")
+    rc = int(graph.main())
+    if rc != 0:
+        return rc
     rc = int(matrices.main())
     if rc != 0:
         return rc
