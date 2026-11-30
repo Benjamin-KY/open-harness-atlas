@@ -496,6 +496,7 @@
     2D classic
   </a>
   <div class="header-actions">
+    <a class="pill-link" href="sovereignty.html" title="Inspect bounded sovereignty evidence">Sovereignty evidence</a>
     <button class="icon-btn" id="btn-tours" title="Curated tours" aria-label="Curated tours" aria-haspopup="true" aria-expanded="false">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="10"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/></svg>
     </button>
@@ -923,7 +924,7 @@
     .nodeLabel(n =>
       `<div style="background:rgba(13,22,35,0.94);color:#f4f7fb;padding:8px 12px;border:1px solid rgba(255,255,255,0.08);border-radius:8px;font:600 12px Inter,sans-serif;max-width:300px;line-height:1.4">
         <div style="font-weight:700">${escapeHtml(n.name)}</div>
-        <div style="font-size:11px;opacity:0.85;margin-top:2px"><span style="color:${NODE_COLOR_MAP[n.category]||'#fff'}">${escapeHtml(n.category)}</span> · ${n.degree} link${n.degree===1?'':'s'} · MAS ${n.mas}/5${n.tier && n.tier !== 'unknown' ? ` · <span style="color:${TIER_COLOR_MAP[n.tier]||'#fff'}">${escapeHtml(n.tier)}</span>` : ''}</div>
+        <div style="font-size:11px;opacity:0.85;margin-top:2px"><span style="color:${NODE_COLOR_MAP[n.category]||'#fff'}">${escapeHtml(n.category)}</span> · ${n.degree} link${n.degree===1?'':'s'} · MAS ${Number.isInteger(n.mas) ? n.mas + '/5' : 'N/A (non-inference)'}${n.tier && n.tier !== 'unknown' ? ` · <span style="color:${TIER_COLOR_MAP[n.tier]||'#fff'}">${escapeHtml(n.tier)}</span>` : ''}</div>
         <div style="font-size:12px;opacity:0.9;margin-top:4px;font-weight:400">${escapeHtml(n.tagline||'')}</div>
       </div>`
     )
@@ -1133,7 +1134,9 @@
       <p class="node-detail-tag">${escapeHtml(node.tagline)}</p>
       ${renderUseCasePills(node)}
       <div class="node-detail-meta"><strong>Degree:</strong> ${node.degree}</div>
-      <div class="node-detail-meta"><strong>Model-agnostic:</strong> ${node.mas}/5</div>
+      <div class="node-detail-meta"><strong>Model-agnostic:</strong> ${Number.isInteger(node.mas) ? node.mas + '/5' : 'N/A (non-inference)'}</div>
+      <div class="node-detail-meta"><strong>Surface / evidence:</strong> ${escapeHtml(node.sovereignty?.surface || 'unassessed')} / ${escapeHtml(node.sovereignty?.evidence_level || 'unassessed')} (not runtime certification)</div>
+      <div class="node-detail-meta"><a href="sovereignty.html?entry=${encodeURIComponent(node.id)}">Inspect independent evidence and unknowns</a></div>
       ${uptakeHtml(node)}
       ${node.language       ? `<div class="node-detail-meta"><strong>Language:</strong> ${escapeHtml(node.language)}</div>` : ''}
       ${node.maintainer_name? `<div class="node-detail-meta"><strong>Maintainer:</strong> ${escapeHtml(node.maintainer_name)} (${escapeHtml(node.maintainer_type)})</div>` : ''}
@@ -1217,7 +1220,7 @@
         (n.subcategory||'').toLowerCase().includes(q);
       let v =
         matchesQ &&
-        n.mas >= filterState.mas &&
+        (filterState.mas === 0 || (Number.isInteger(n.mas) && n.mas >= filterState.mas)) &&
         (!filterState.mat  || n.maturity === filterState.mat) &&
         (!filterState.cty  || n.country  === filterState.cty) &&
         (!filterState.lic  || n.license  === filterState.lic) &&

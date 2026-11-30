@@ -14,11 +14,10 @@ maintainer:
   type: community
   name: phone-harness
 origin_country: null
-model_agnostic_score: 5
-sovereignty_notes: The local tools do not select or call a model, so their interface remains provider-independent;
-  score 5 applies to that tool surface. Local devices and their host permissions remain prerequisites.
-  Automatic update checks are documented, with PHONE_HARNESS_NO_UPDATE_CHECK=1 as an opt-out; hosted-phone
-  workflows have a different data boundary.
+model_agnostic_score: null
+sovereignty_notes: 'Model score is not applicable: the local tool interface does not select or call a
+  model. Local devices and host permissions remain prerequisites. Automatic update checks have a documented
+  PHONE_HARNESS_NO_UPDATE_CHECK=1 opt-out; hosted-phone workflows have a different data boundary.'
 harness_paradigm_alignment: partial
 deployment_posture: local-first
 adjacent_to:
@@ -34,3 +33,4 @@ notes_for_maintainers: 'Repository created 2026-08-07; reviewed for the June 30-
   LICENSE: https://github.com/phone-harness/phone-harness/blob/f5096606b10eb757d03467944bccd82f8aba385f/LICENSE.
   See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
   Maturity and component coverage are conservative curator assessments.'
+model_interface: model-independent

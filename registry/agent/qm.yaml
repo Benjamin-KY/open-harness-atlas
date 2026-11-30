@@ -1,0 +1,43 @@
+id: qm
+name: QM
+category: agent
+subcategory: team-agent-runtime
+repo_url: https://github.com/yc-software/qm
+license: MIT
+primary_language: TypeScript
+tagline: Self-deployable team agents with scoped workspaces, permissions, memory,
+  and provider configuration.
+description: QM supplies a team-agent runtime with web and Slack surfaces, scoped
+  persistent workspaces, tools, and administrative controls. Its source exposes custom
+  model-provider protocols and deployment/sandbox choices. Postgres and deployment-specific
+  dependencies remain external.
+maturity: alpha
+maintainer:
+  type: company
+  name: yc-software
+origin_country: null
+model_agnostic_score: 2
+sovereignty_notes: Custom Anthropic/OpenAI protocol configuration supports conservative
+  MAS 2; the reviewed admin route does not establish first-class local-weights execution
+  or backend equivalence. Docker hosting and local sandboxes are configurable independently
+  of model egress. Hosted sandbox, Slack, browser, model, and storage dependencies
+  require deployment review.
+harness_paradigm_alignment: partial
+deployment_posture: local-first
+adjacent_to:
+- e2b
+- langgraph
+education_resources:
+- title: QM - primary documentation
+  url: https://github.com/yc-software/qm/blob/03346a715d4f798bac318199bc4fdab5a4723dc3/README.md
+  type: docs
+  free: true
+notes_for_maintainers: 'Repository created 2026-07-29; reviewed for the June 30-November
+  30, 2026 refresh. Pinned commit 03346a715d4f798bac318199bc4fdab5a4723dc3. README:
+  https://github.com/yc-software/qm/blob/03346a715d4f798bac318199bc4fdab5a4723dc3/README.md;
+  LICENSE: https://github.com/yc-software/qm/blob/03346a715d4f798bac318199bc4fdab5a4723dc3/LICENSE.
+  See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a
+  claim about first release. Maturity and component coverage are conservative curator
+  assessments. Follow-up admission: scripts/discovery/sovereignty-quality-2026-11-30.reviewed.jsonl;
+  the original November manifest retains the historical deferral.'
+model_interface: inference

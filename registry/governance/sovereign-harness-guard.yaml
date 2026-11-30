@@ -14,10 +14,10 @@ maintainer:
   type: community
   name: personal-digital-sovereignty
 origin_country: null
-model_agnostic_score: 5
-sovereignty_notes: The local guard does not invoke an LLM, so score 5 describes provider-independent action
-  checking, not an offline model runtime. Integrations do not automatically sandbox the host or control
-  its inference. GitHub reports NOASSERTION, but the pinned LICENSE grants MIT across the repository.
+model_agnostic_score: null
+sovereignty_notes: 'Model score is not applicable: the local guard does not invoke an LLM. Provider-independent
+  action checking is not an offline model runtime or an automatic sandbox for the host. GitHub reports
+  NOASSERTION, but the pinned LICENSE grants MIT across the repository.'
 harness_paradigm_alignment: partial
 deployment_posture: local-first
 adjacent_to:
@@ -40,3 +40,4 @@ five_component_coverage:
   prompt_composer: none
   output_contract: partial
   audit_log_fsm: partial
+model_interface: model-independent

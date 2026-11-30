@@ -169,8 +169,9 @@ This matrix shows capability axes per entry; it is **not** a ranking or leaderbo
 | [Linkedin MCP Server](https://github.com/stickerdaniel/linkedin-mcp-server) | Apache-2.0 | Python | ga | — | 3/5 | established | 4.3k | — | stickerdaniel |
 | [LlamaIndex Agents](https://github.com/run-llama/llama_index) | MIT | Python | ga | US | 4/5 | landmark | 53.1k | — | LlamaIndex (Run-LLaMA Inc.) |
 | [LLMCompiler](https://github.com/SqueezeAILab/LLMCompiler) | MIT | Python | beta | US | 4/5 | dormant | 1.9k | — | Sehoon Kim et al. (UC Berkeley SqueezeAI Lab) |
+| [LongHorizon Harness](https://github.com/AMAP-ML/LongHorizon-Harness) | MIT | Python | alpha | — | 3/5 | emerging | 1.9k | — | AMAP-ML |
 | [Lotti](https://github.com/matthiasn/lotti) | GPL-3.0-only | Dart | ga | — | 3/5 | established | 1.2k | — | matthiasn |
-| [macOS Harness](https://github.com/browser-use/macos-harness) | MIT | Python | alpha | — | 5/5 | emerging | 1.0k | — | browser-use |
+| [macOS Harness](https://github.com/browser-use/macos-harness) | MIT | Python | alpha | — | N/A (non-inference) | emerging | 1.0k | — | browser-use |
 | [Mai Bot](https://github.com/Mai-with-u/MaiBot) | GPL-3.0-only | Python | ga | — | 3/5 | established | 7.2k | — | Mai-with-u |
 | [Markdownify MCP](https://github.com/zcaceres/markdownify-mcp) | MIT | TypeScript | ga | — | 5/5 | — | — | — | Zach Caceres |
 | [Mastra](https://github.com/mastra-ai/mastra) | Apache-2.0 | TypeScript | beta | US | 4/5 | landmark | 29.9k | — | Mastra AI |
@@ -216,7 +217,7 @@ This matrix shows capability axes per entry; it is **not** a ranking or leaderbo
 | [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Apache-2.0 | TypeScript | alpha | — | 2/5 | established | 29.1k | — | milind-soni |
 | [Ouroboros](https://github.com/Q00/ouroboros) | MIT | Python | ga | — | 5/5 | emerging | 6.4k | — | Q00 |
 | [Page Agent](https://github.com/alibaba/page-agent) | MIT | TypeScript | ga | CN | 4/5 | established | 29.8k | — | alibaba |
-| [Phone Harness](https://github.com/phone-harness/phone-harness) | MIT | Python | alpha | — | 5/5 | emerging | 6.4k | — | phone-harness |
+| [Phone Harness](https://github.com/phone-harness/phone-harness) | MIT | Python | alpha | — | N/A (non-inference) | emerging | 6.4k | — | phone-harness |
 | [Plandex](https://github.com/plandex-ai/plandex) | MIT | Go | ga | — | 3/5 | canonical | 15.9k | — | plandex-ai |
 | [Planning With Files](https://github.com/OthmanAdi/planning-with-files) | MIT | Python | ga | — | 4/5 | established | 28.3k | — | OthmanAdi |
 | [PraisonAI](https://github.com/MervinPraison/PraisonAI) | MIT | Python | ga | MY | 5/5 | landmark | 9.8k | — | MervinPraison |
@@ -224,6 +225,7 @@ This matrix shows capability axes per entry; it is **not** a ranking or leaderbo
 | [Py Xiaozhi](https://github.com/huangjunsen0406/py-xiaozhi) | MIT | Python | ga | CN | 3/5 | established | 3.6k | — | huangjunsen0406 |
 | [Pydantic AI](https://github.com/pydantic/pydantic-ai) | MIT | Python | ga | — | 4/5 | landmark | 21.5k | — | pydantic |
 | [PydanticAI](https://github.com/pydantic/pydantic-ai) | MIT | Python | ga | GB | 4/5 | landmark | 21.5k | — | Pydantic Services Inc. |
+| [QM](https://github.com/yc-software/qm) | MIT | TypeScript | alpha | — | 2/5 | emerging | 16.1k | — | yc-software |
 | [Qwen-Agent](https://github.com/QwenLM/Qwen-Agent) | Apache-2.0 | Python | ga | CN | 2/5 | — | — | — | Alibaba Qwen Team |
 | [R2R (Reason-to-Retrieve)](https://github.com/SciPhi-AI/R2R) | MIT | Python | ga | US | 5/5 | — | — | — | SciPhi AI |
 | [Raga AI Catalyst](https://github.com/raga-ai-hub/RagaAI-Catalyst) | Apache-2.0 | Python | ga | — | 3/5 | canonical | 16.2k | — | raga-ai-hub |

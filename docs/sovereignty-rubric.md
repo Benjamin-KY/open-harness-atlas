@@ -44,6 +44,12 @@ schema-enforced.
 
 ## 2. Sovereignty axes — secondary scoring
 
+> **Pending v0.5.0 proposal, not released policy:** explicit non-inference
+> control/tool and educational surfaces use `null` (displayed N/A), with
+> `model_interface` declaring applicability. N/A is neither maximum
+> interchangeability nor provider lock-in. The numeric definitions above
+> remain unchanged. See the [proposal and review gate](sovereignty-evidence-proposal.md).
+
 Each entry carries four secondary axes alongside `model_agnostic_score`.
 These are *transparency* fields — they do not affect inclusion, and the
 atlas does not combine them into a single ranking number.

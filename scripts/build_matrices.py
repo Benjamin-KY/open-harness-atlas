@@ -105,7 +105,7 @@ def _link_name(entry: dict[str, Any]) -> str:
 def _agnostic_cell(entry: dict[str, Any]) -> str:
     score = entry.get("model_agnostic_score")
     if score is None:
-        return "—"
+        return "N/A (non-inference)"
     return f"{score}/5"
 
 

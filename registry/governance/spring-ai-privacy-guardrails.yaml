@@ -14,10 +14,10 @@ maintainer:
   type: individual
   name: ultramancode
 origin_country: null
-model_agnostic_score: 5
-sovereignty_notes: The privacy and authorization interface is independent of the generating model, supporting
-  score 5 for those local controls. HTTP classifiers and the application's Spring AI provider can introduce
-  external calls. Tokenization is not a guarantee against all identifying information or tool-side disclosure.
+model_agnostic_score: null
+sovereignty_notes: Model score is not applicable to privacy and authorization controls independent of
+  the generating model. HTTP classifiers and the application's Spring AI provider can introduce external
+  calls. Tokenization is not a guarantee against all identifying information or tool-side disclosure.
 harness_paradigm_alignment: partial
 deployment_posture: local-first
 adjacent_to:
@@ -39,3 +39,4 @@ five_component_coverage:
   prompt_composer: none
   output_contract: partial
   audit_log_fsm: none
+model_interface: model-independent

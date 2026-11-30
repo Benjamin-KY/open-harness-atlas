@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Sovereign OSS harnesses - evidence, not certification</title>
+<script>
+  (() => {
+    const param = new URLSearchParams(window.location.search).get("scoutTheme");
+    const theme =
+      param || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    document.documentElement.setAttribute("data-theme", theme);
+  })();
+</script>
+<script>
+const explicitTheme = new URLSearchParams(window.location.search).get('scoutTheme');
+if (explicitTheme === 'light' || explicitTheme === 'dark') {
+  document.documentElement.setAttribute('data-theme', explicitTheme);
+}
+</script>
+<style>
+:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--cp-bg); color: var(--cp-text); font: 16px/1.55 "Segoe UI", Aptos, Calibri, -apple-system, BlinkMacSystemFont, sans-serif; }
+main { max-width: 1160px; padding: 24px; margin: auto; }
+h1 { font-size: clamp(24px, 4vw, 40px); line-height: 1.15; }
+h2 { font-size: 24px; }
+h3 { margin: 0 0 8px; }
+a { color: var(--cp-link); }
+.notice, article, .controls, .graph { padding: 20px; margin: 16px 0; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 16px; }
+.notice { border-left: 4px solid var(--cp-accent); }
+.controls { display: flex; flex-wrap: wrap; gap: 16px; align-items: end; }
+label { display: flex; flex-direction: column; gap: 4px; }
+input, select, button { min-height: 44px; padding: 8px; border: 1px solid var(--cp-border-strong); border-radius: 0.625rem; font: inherit; color: var(--cp-text); background: var(--cp-surface); }
+:focus-visible { outline: 3px solid var(--cp-accent); outline-offset: 3px; }
+.meta, .muted { color: var(--cp-text-muted); }
+.dimensions { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.dimension { padding: 12px; border: 1px solid var(--cp-border); border-radius: 0.625rem; }
+.status { font-size: 14px; font-weight: 600; color: var(--cp-accent); }
+.dimension p { margin: 8px 0; }
+.sources { padding-left: 20px; overflow-wrap: anywhere; }
+.skip { position: absolute; top: -100px; }
+.skip:focus { top: 8px; background: var(--cp-surface); padding: 12px; }
+svg { width: 100%; height: auto; max-height: 280px; }
+svg text { fill: var(--cp-text); font-family: "Segoe UI", Aptos, sans-serif; }
+svg rect { fill: var(--cp-surface-soft); stroke: var(--cp-border-strong); }
+svg line, svg path { stroke: var(--cp-accent); fill: var(--cp-accent); }
+@media (max-width: 600px) { main { padding: 12px; } .dimensions { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#results">Skip to evidence</a>
+<main>
+<nav aria-label="Atlas navigation"><a href="index.html">3D atlas</a> / <a href="2d.html">2D atlas</a></nav>
+<h1>Sovereign OSS harnesses</h1>
+<p>Independent evidence about model control, infrastructure, data egress, policy, audit continuity, and custodian authority.</p>
+<div class="notice">
+<strong>Review proposal - not a certification or ranking.</strong>
+<p>Source-reviewed means bounded implementation excerpts were inspected, not that the runtime was executed or security-audited. No live-backend checks were performed. Model-independent controls are not inference runtimes. Unknown custody or consent is never inferred from OSS licensing or local hosting.</p>
+<p>The source-qualified sovereign lens is a shortlist, not an exhaustive sovereign inventory. Unassessed entries remain in the full atlas. N/A model-score applicability is proposed for governance review, not released policy.</p>
+</div>
+<section class="graph" aria-labelledby="relationships-title">
+<h2 id="relationships-title">Evidence-backed relationships</h2>
+<p>Directed, typed, individually sourced edges only. General atlas adjacency is not a dependency claim. Optional components are not mandatory dependencies.</p>
+<div id="relationship-graph"></div>
+<ul id="relationship-list"></ul>
+</section>
+<form class="controls" onsubmit="return false" aria-label="Evidence filters">
+<label>Search<input id="search" type="search" placeholder="Name, category, or ID"></label>
+<label>Surface<select id="surface"><option value="">All surfaces</option></select></label>
+<label>Evidence<select id="level"><option value="source-reviewed">Source-reviewed</option><option value="">All entries</option><option value="unassessed">Unassessed</option></select></label>
+<label>Metadata<select id="metadata"><option value="">Any metadata status</option><option value="missing">Current metadata unavailable</option><option value="present">Current metadata available</option></select></label>
+</form>
+<p id="count" role="status" aria-live="polite"></p>
+<section id="results" aria-label="Sovereignty evidence"></section>
+<noscript>This interactive view requires JavaScript. The canonical evidence is companion/sovereignty_evidence.yaml in the repository.</noscript>
+</main>
+<script id="atlas-data" type="application/json">__ATLAS_DATA__</script>
+<script>
+'use strict';
+const data = JSON.parse(document.getElementById('atlas-data').textContent);
+const dimensions = ['model_control', 'infrastructure', 'data_egress', 'policy_authority', 'audit_continuity', 'custodian_authority'];
+const $ = id => document.getElementById(id);
+const el = (tag, text, cls) => {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (cls) node.className = cls;
+  return node;
+};
+function sourceLink(source) {
+  const url = new URL(source.url);
+  if (url.origin !== 'https://github.com' || !/^\/[\w.-]+\/[\w.-]+\/blob\/[a-f0-9]{40}\/[\w./-]+$/.test(url.pathname) ||
+      url.username || url.password || url.search || url.hash || url.pathname.split('/').some(p => p === '..' || p === '.')) {
+    throw new Error('Invalid source provenance');
+  }
+  const link = el('a', `${source.kind}: lines ${source.start_line}-${source.end_line}`);
+  link.href = `${url.href}#L${source.start_line}-L${source.end_line}`;
+  link.target = '_blank'; link.rel = 'noopener noreferrer';
+  return link;
+}
+const surfaces = [...new Set(Object.values(data.assessments).map(a => a.surface)), 'unassessed'].sort();
+for (const surface of surfaces) {
+  const option = el('option', surface); option.value = surface; $('surface').append(option);
+}
+function render() {
+  const query = $('search').value.toLowerCase().trim();
+  const selected = data.entries.filter(entry => {
+    const assessment = data.assessments[entry.id];
+    return (!query || `${entry.id} ${entry.name} ${entry.category}`.toLowerCase().includes(query)) &&
+      (!$('surface').value || (assessment?.surface || 'unassessed') === $('surface').value) &&
+      (!$('level').value || (assessment?.evidence_level || 'unassessed') === $('level').value) &&
+      (!$('metadata').value || entry.data_missing === ($('metadata').value === 'missing'));
+  });
+  $('results').replaceChildren();
+  $('count').textContent = `${selected.length} of ${data.entries.length} catalog entries. ${Object.keys(data.assessments).length} have bounded source assessments; all others are explicitly unassessed.`;
+  for (const entry of selected) {
+    const assessment = data.assessments[entry.id];
+    const card = el('article');
+    card.append(el('h2', entry.name));
+    const score = Number.isInteger(entry.mas) ? `${entry.mas}/5` : 'N/A (non-inference)';
+    card.append(el('p', `${entry.category} | ${assessment?.surface || 'unassessed surface'} | ${entry.interface} | ${entry.posture} | MAS ${score}`, 'meta'));
+    card.append(el('p', `Evidence: ${assessment?.evidence_level || 'unassessed'}; backend checks: ${assessment?.backend_check.status || 'not-run'}; current metadata: ${entry.data_missing ? 'unavailable' : 'available'}.`, 'meta'));
+    card.append(el('p', entry.notes));
+    if (assessment) card.append(el('p', `Reviewed ${assessment.reviewed_at}. ${assessment.backend_check.reason}`, 'muted'));
+    const grid = el('div', undefined, 'dimensions');
+    for (const name of dimensions) {
+      const dimension = assessment?.dimensions[name];
+      const box = el('section', undefined, 'dimension');
+      box.append(el('h3', name.replaceAll('_', ' ')));
+      box.append(el('span', dimension?.status || 'unassessed', 'status'));
+      box.append(el('p', dimension?.claim || 'No assessment is recorded for this dimension.'));
+      if (dimension?.sources.length) {
+        const list = el('ul', undefined, 'sources');
+        for (const source of dimension.sources) { const item = el('li'); item.append(sourceLink(source)); list.append(item); }
+        box.append(list);
+      }
+      grid.append(box);
+    }
+    card.append(grid); $('results').append(card);
+  }
+}
+const svgNS = 'http://www.w3.org/2000/svg';
+const svg = document.createElementNS(svgNS, 'svg');
+svg.setAttribute('viewBox', `0 0 880 ${Math.max(120, data.relationships.length * 120)}`);
+svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', 'Directed evidence-backed component relationships; descriptions and sources follow.');
+for (const [index, relation] of data.relationships.entries()) {
+  const y = index * 120 + 16;
+  for (const [id, x] of [[relation.source, 8], [relation.target, 596]]) {
+    const rect = document.createElementNS(svgNS, 'rect');
+    for (const [key, value] of Object.entries({x, y, width: 276, height: 64, rx: 10})) rect.setAttribute(key, value);
+    const text = document.createElementNS(svgNS, 'text'); text.setAttribute('x', x + 12); text.setAttribute('y', y + 38);
+    text.textContent = id; svg.append(rect, text);
+  }
+  const line = document.createElementNS(svgNS, 'line');
+  for (const [key, value] of Object.entries({x1: 284, y1: y + 32, x2: 590, y2: y + 32, 'stroke-width': 2})) line.setAttribute(key, value);
+  const arrow = document.createElementNS(svgNS, 'path'); arrow.setAttribute('d', `M 588 ${y + 25} L 596 ${y + 32} L 588 ${y + 39} Z`);
+  const text = document.createElementNS(svgNS, 'text'); text.setAttribute('x', 310); text.setAttribute('y', y + 18);
+  text.textContent = `${relation.relation} (${relation.required ? 'required' : 'optional'})`;
+  svg.append(line, arrow, text);
+  const item = el('li', `${relation.source} -> ${relation.target}: ${relation.claim} `);
+  item.append(sourceLink(relation.evidence)); $('relationship-list').append(item);
+}
+$('relationship-graph').append(svg);
+for (const id of ['search', 'surface', 'level', 'metadata']) $(id).addEventListener('input', render);
+const requestedEntry = new URLSearchParams(window.location.search).get('entry');
+if (requestedEntry && data.entries.some(entry => entry.id === requestedEntry)) {
+  $('search').value = requestedEntry;
+  $('level').value = '';
+}
+try { render(); }
+catch (error) { $('count').textContent = `Evidence view failed: ${error.message}`; throw error; }
+</script>
+</body>
+</html>

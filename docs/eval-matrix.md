@@ -11,7 +11,7 @@ This matrix shows capability axes per entry; it is **not** a ranking or leaderbo
 | [Agent Eval Arena](https://github.com/mizcausevic-dev/agent-eval-arena) | MIT | TypeScript | beta | — | 3/5 | frontier | 0 | — | mizcausevic-dev |
 | [Agent Eval Harness](https://github.com/reaatech/agent-eval-harness) | MIT | TypeScript | beta | — | 2/5 | frontier | 0 | — | reaatech |
 | [AgentBench](https://github.com/THUDM/AgentBench) | Apache-2.0 | Python | beta | CN | 4/5 | established | 3.8k | — | Tsinghua THUDM |
-| [AgentEnv Framework](https://github.com/scaleapi/agentenv-framework) | Apache-2.0 | Python | alpha | — | 5/5 | frontier | 456 | — | scaleapi |
+| [AgentEnv Framework](https://github.com/scaleapi/agentenv-framework) | Apache-2.0 | Python | alpha | — | N/A (non-inference) | frontier | 456 | — | scaleapi |
 | [Agent Kernel Arena](https://github.com/AMD-AGI/AgentKernelArena) | Apache-2.0 | Python | beta | US | 3/5 | emerging | 126 | — | AMD-AGI |
 | [Agentrial](https://github.com/alepot55/agentrial) | MIT | Python | beta | — | 3/5 | frontier | 20 | — | alepot55 |
 | [Agenttrace](https://github.com/tensorstax/agenttrace) | MIT | TypeScript | beta | — | 3/5 | dormant | 87 | — | tensorstax |
@@ -207,7 +207,7 @@ This matrix shows capability axes per entry; it is **not** a ranking or leaderbo
 | [TheAgentCompany](https://github.com/TheAgentCompany/TheAgentCompany) | MIT | Python | beta | US | 5/5 | frontier | 825 | — | CMU LTI |
 | [Tonic Validate](https://github.com/TonicAI/tonic_validate) | MIT | Python | beta | US | 4/5 | frontier | 326 | — | Tonic AI |
 | [ToolBench](https://github.com/OpenBMB/ToolBench) | Apache-2.0 | Python | beta | CN | 4/5 | canonical | 5.8k | — | OpenBMB / Tsinghua |
-| [Tracely AI](https://github.com/jwuthri-cloud/Tracely-ai) | MIT | Python | alpha | — | 5/5 | frontier | 845 | — | jwuthri-cloud |
+| [Tracely AI](https://github.com/jwuthri-cloud/Tracely-ai) | MIT | Python | alpha | — | N/A (non-inference) | frontier | 845 | — | jwuthri-cloud |
 | [Tre LLM](https://github.com/weich97/TreLLM) | MIT | Python | beta | — | 3/5 | — | 3 | — | weich97 |
 | [Trulens Agent Starter](https://github.com/sunilp303/trulens-agent-starter) | MIT | Python | beta | — | 4/5 | frontier | 1 | — | sunilp303 |
 | [TruLens](https://github.com/truera/trulens) | Apache-2.0 | Python | ga | US | 4/5 | established | 3.7k | — | Snowflake (ex-TruEra) |

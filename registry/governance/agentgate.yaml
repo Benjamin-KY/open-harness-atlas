@@ -14,11 +14,10 @@ maintainer:
   type: individual
   name: ciceroyang
 origin_country: null
-model_agnostic_score: 5
-sovereignty_notes: The deterministic policy and evidence gates do not require a model provider, supporting
-  score 5 for that control surface. A connected agent or refusal proxy can still use hosted inference.
-  Review enforcement placement and evidence provenance rather than treating a control-plane dashboard
-  as a complete sandbox.
+model_agnostic_score: null
+sovereignty_notes: Model score is not applicable to deterministic policy and evidence gates that require
+  no generating-model provider. A connected agent or refusal proxy can still use hosted inference. Review
+  enforcement placement and evidence provenance; the dashboard is not a complete sandbox.
 harness_paradigm_alignment: partial
 deployment_posture: local-first
 adjacent_to:
@@ -41,3 +40,4 @@ five_component_coverage:
   prompt_composer: none
   output_contract: partial
   audit_log_fsm: partial
+model_interface: model-independent

@@ -14,8 +14,8 @@ maintainer:
   type: community
   name: ARPAHLS
 origin_country: null
-model_agnostic_score: 5
-sovereignty_notes: The wrapper's decision and audit interface is model-independent, supporting score 5;
+model_agnostic_score: null
+sovereignty_notes: Model score is not applicable to the model-independent decision and audit interface;
   it neither supplies inference nor owns the agent's credentials. The API is explicitly alpha. Verify
   attachment to every relevant tool boundary and key custody before relying on an exported attestation.
 harness_paradigm_alignment: partial
@@ -40,3 +40,4 @@ five_component_coverage:
   prompt_composer: none
   output_contract: partial
   audit_log_fsm: partial
+model_interface: model-independent

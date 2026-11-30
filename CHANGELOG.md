@@ -6,6 +6,31 @@ follows [SemVer](https://semver.org/).
 
 ## [Unreleased]
 
+### Governance - proposed v0.5.0 sovereignty applicability
+
+- Proposed explicit N/A model scores for 18 non-inference surfaces, without
+  changing numeric 0-5 meanings, category admission, or independent sovereignty axes.
+- This review branch targets `0.5.0.dev0`; publication requires the existing
+  14-day GitHub Discussions window. Discussions-disabled is an explicit merge
+  blocker; a draft PR is not approval.
+
+### Added - evidence-first quality follow-up
+
+- Added six bounded source assessments, immutable line references, explicit
+  unassessed dimensions, runtime/control/tool distinctions, and one optional
+  source-backed component relationship, separate from general adjacency.
+- Added a self-contained sovereign evidence view with filters and provenance.
+  No composite ranking, security certification, or live-backend claim.
+- Narrowed the sovereign lens to five evidence-qualified candidates.
+  The full atlas and historical starting-point guide remain available.
+- Admitted LongHorizon Harness and QM after pinned source/license review:
+  930 entries, 3,517 adjacency edges. All 13 original deferrals have follow-up
+  decisions: two admissions and 11 specific continuing blockers.
+- Preserved compact source inventories for 81 collected repositories,
+  explicitly separating collection from bounded inspection.
+- Added applicability, source validation, relationship, safe HTML, and
+  evidence-qualified membership regressions; retained existing viewer CSP/SRI.
+
 ### Changed - explicit sovereign OSS positioning
 
 - Made sovereign OSS harnesses prominent in the README introduction,

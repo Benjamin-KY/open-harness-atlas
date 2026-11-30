@@ -215,3 +215,13 @@ Open a PR with the proposed change to this file plus a brief
 motivating note in `CHANGELOG.md`. Substantive changes (new
 inclusion/removal criteria, new categories) require a 14-day discussion
 window via GitHub Discussions before merge.
+
+### Pending sovereignty applicability proposal
+
+The [v0.5.0 evidence/applicability proposal](docs/sovereignty-evidence-proposal.md)
+is a material rubric change under §7, not an editorial reinterpretation.
+The review branch's nullable model scores and evidence-qualified lens are
+proposed implementation only. A draft PR or issue does not substitute for
+the required 14-day GitHub Discussions window. If Discussions is disabled,
+the merge gate remains unsatisfied until the owner enables it and the
+discussion/review process is completed.

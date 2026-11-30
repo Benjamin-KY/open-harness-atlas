@@ -9,9 +9,9 @@ This matrix shows capability axes per entry; it is **not** a ranking or leaderbo
 | [Adrian](https://github.com/secureagentics/Adrian) | Apache-2.0 | Python | none | none | none | none | partial | 3/5 |
 | [Aegis Gate](https://github.com/ax128/AegisGate) | MIT | Python | partial | none | none | partial | partial | 4/5 |
 | [Agent Guardrails Template](https://github.com/TheArchitectit/agent-guardrails-template) | BSD-3-Clause | Go | partial | none | none | partial | none | 3/5 |
-| [Agent Policy Fabric](https://github.com/NVIDIA/agent-policy-fabric) | Apache-2.0 | Rust | partial | none | none | partial | none | 5/5 |
+| [Agent Policy Fabric](https://github.com/NVIDIA/agent-policy-fabric) | Apache-2.0 | Rust | partial | none | none | partial | none | N/A (non-inference) |
 | [Agenta](https://github.com/Agenta-AI/agenta) | MIT | Python | none | none | none | none | none | 4/5 |
-| [AgentGate](https://github.com/ciceroyang/agentgate) | AGPL-3.0 | JavaScript | partial | none | none | partial | partial | 5/5 |
+| [AgentGate](https://github.com/ciceroyang/agentgate) | AGPL-3.0 | JavaScript | partial | none | none | partial | partial | N/A (non-inference) |
 | [Agentic Guardrails](https://github.com/FareedKhan-dev/agentic-guardrails) | MIT | Jupyter Notebook | partial | none | none | none | none | 3/5 |
 | [Agentlint](https://github.com/mauhpr/agentlint) | MIT | Python | partial | none | none | none | partial | 3/5 |
 | [AgentOps](https://github.com/AgentOps-AI/agentops) | MIT | Python | none | none | none | partial | native | 4/5 |
@@ -21,14 +21,14 @@ This matrix shows capability axes per entry; it is **not** a ranking or leaderbo
 | [Arize Phoenix](https://github.com/Arize-AI/phoenix) | Apache-2.0 | Python | none | none | none | partial | native | 4/5 |
 | [Armorer](https://github.com/ArmorerLabs/Armorer) | MIT | TypeScript | partial | none | none | none | partial | 3/5 |
 | [Adversarial Robustness Toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox) | MIT | Python | partial | none | none | partial | partial | 4/5 |
-| [AURA](https://github.com/ARPAHLS/aura) | MIT | Python | partial | none | none | partial | partial | 5/5 |
+| [AURA](https://github.com/ARPAHLS/aura) | MIT | Python | partial | none | none | partial | partial | N/A (non-inference) |
 | [AutoDefense](https://github.com/XHMY/AutoDefense) | MIT | Python | partial | none | none | partial | partial | 4/5 |
-| [Agentic Governance Platform (AWS sample)](https://github.com/aws-samples/sample-agentic-governance-platform) | Apache-2.0 | Python | partial | none | none | none | partial | 5/5 |
+| [Agentic Governance Platform (AWS sample)](https://github.com/aws-samples/sample-agentic-governance-platform) | Apache-2.0 | Python | partial | none | none | none | partial | N/A (non-inference) |
 | [BAML](https://github.com/BoundaryML/baml) | Apache-2.0 | Rust | none | none | partial | native | none | 4/5 |
 | [Bifrost](https://github.com/maximhq/bifrost) | Apache-2.0 | Go | partial | none | none | none | none | 4/5 |
 | [Brigade](https://github.com/escoffier-labs/brigade) | MIT | Python | partial | none | none | none | partial | 3/5 |
-| [CAGE](https://github.com/google/cybernetic-agent-governance-engine) | Apache-2.0 | Python | partial | none | none | partial | partial | 5/5 |
-| [Cerbia](https://github.com/InditexTech/cerbia) | Apache-2.0 | Python | partial | none | none | partial | none | 5/5 |
+| [CAGE](https://github.com/google/cybernetic-agent-governance-engine) | Apache-2.0 | Python | partial | none | none | partial | partial | N/A (non-inference) |
+| [Cerbia](https://github.com/InditexTech/cerbia) | Apache-2.0 | Python | partial | none | none | partial | none | N/A (non-inference) |
 | [Circuit Breakers](https://github.com/GraySwanAI/circuit-breakers) | MIT | Python | partial | none | none | partial | partial | 4/5 |
 | [Clawlens](https://github.com/nk3750/clawlens) | MIT | TypeScript | partial | none | none | none | partial | 0/5 |
 | [Constrained Diffusion](https://github.com/eth-sri/constrained-diffusion) | MIT | Rust | none | none | none | partial | none | 3/5 |
@@ -45,7 +45,7 @@ This matrix shows capability axes per entry; it is **not** a ranking or leaderbo
 | [Gateway](https://github.com/Portkey-AI/gateway) | MIT | TypeScript | partial | none | none | partial | partial | 4/5 |
 | [Gollm](https://github.com/teilomillet/gollm) | Apache-2.0 | Go | none | none | none | partial | none | 4/5 |
 | [IBM Granite Guardian](https://github.com/ibm-granite/granite-guardian) | Apache-2.0 | Python | partial | partial | none | native | none | 5/5 |
-| [GuardEx AI](https://github.com/atliq/guardex-ai) | Apache-2.0 | Python | partial | none | none | partial | none | 5/5 |
+| [GuardEx AI](https://github.com/atliq/guardex-ai) | Apache-2.0 | Python | partial | none | none | partial | none | N/A (non-inference) |
 | [Guardrails AI](https://github.com/guardrails-ai/guardrails) | Apache-2.0 | Python | none | partial | none | native | partial | 4/5 |
 | [Guidance](https://github.com/guidance-ai/guidance) | MIT | Python | none | none | partial | native | none | 4/5 |
 | [Harmless Harnesses](https://github.com/Benjamin-KY/Harmless-Harnesses) | Apache-2.0 | Python | native | native | native | native | native | 4/5 |
@@ -75,7 +75,7 @@ This matrix shows capability axes per entry; it is **not** a ranking or leaderbo
 | [Multilingual LLM Safety Bench](https://github.com/YutoTerashima/multilingual-llm-safety-bench) | MIT | Python | none | none | none | none | none | 3/5 |
 | [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | Apache-2.0 | Python | native | partial | native | native | partial | 4/5 |
 | [Node Llama Cpp](https://github.com/withcatai/node-llama-cpp) | MIT | TypeScript | none | none | none | partial | none | 4/5 |
-| [OATI](https://github.com/Intelliger-ai/oati) | Apache-2.0 | JavaScript | partial | partial | none | partial | partial | 5/5 |
+| [OATI](https://github.com/Intelliger-ai/oati) | Apache-2.0 | JavaScript | partial | partial | none | partial | partial | N/A (non-inference) |
 | [AllenAI Open-Instruct](https://github.com/allenai/open-instruct) | Apache-2.0 | Python | none | none | native | native | partial | 5/5 |
 | [Openclaw Middleware Suite](https://github.com/Sapience-AI/openclaw-middleware-suite) | Apache-2.0 | TypeScript | partial | none | none | partial | none | 3/5 |
 | [OpenLIT](https://github.com/openlit/openlit) | Apache-2.0 | Python | none | none | none | partial | native | 4/5 |
@@ -105,14 +105,14 @@ This matrix shows capability axes per entry; it is **not** a ranking or leaderbo
 | [ShieldLM](https://github.com/thu-coai/ShieldLM) | MIT | Python | partial | none | none | partial | none | 4/5 |
 | [SmoothLLM](https://github.com/arobey1/smooth-llm) | MIT | Python | partial | none | none | partial | partial | 4/5 |
 | [Sob](https://github.com/JigsawStack/sob) | MIT | Python | none | none | none | partial | none | 3/5 |
-| [Sovereign Harness Guard](https://github.com/personal-digital-sovereignty/sovereign-harness) | MIT | Python | partial | none | none | partial | partial | 5/5 |
-| [Spring AI Privacy Guardrails](https://github.com/ultramancode/spring-ai-privacy-guardrails) | Apache-2.0 | Java | partial | none | none | partial | none | 5/5 |
-| [StateHarness](https://github.com/Ydeva1999/state-harness) | MIT | Python | none | partial | partial | partial | partial | 5/5 |
+| [Sovereign Harness Guard](https://github.com/personal-digital-sovereignty/sovereign-harness) | MIT | Python | partial | none | none | partial | partial | N/A (non-inference) |
+| [Spring AI Privacy Guardrails](https://github.com/ultramancode/spring-ai-privacy-guardrails) | Apache-2.0 | Java | partial | none | none | partial | none | N/A (non-inference) |
+| [StateHarness](https://github.com/Ydeva1999/state-harness) | MIT | Python | none | partial | partial | partial | partial | N/A (non-inference) |
 | [Supra Wall](https://github.com/wiserautomation/SupraWall) | Apache-2.0 | TypeScript | partial | none | none | partial | partial | 3/5 |
 | [Swing Skills](https://github.com/TheStack-ai/swing-skills) | MIT | Multiple | none | none | partial | none | none | 3/5 |
 | [TokenCost](https://github.com/AgentOps-AI/tokencost) | MIT | Python | none | none | none | none | none | 4/5 |
 | [Tracecat](https://github.com/TracecatHQ/tracecat) | AGPL-3.0 | Python | native | native | partial | partial | native | 5/5 |
-| [Tracekit](https://github.com/Cygnux-Labs/Tracekit) | MIT | Python | partial | none | none | partial | partial | 5/5 |
+| [Tracekit](https://github.com/Cygnux-Labs/Tracekit) | MIT | Python | partial | none | none | partial | partial | N/A (non-inference) |
 | [TrustLLM](https://github.com/HowieHwong/TrustLLM) | Apache-2.0 | Python | none | none | none | none | partial | 4/5 |
 | [Trust Loop Guard](https://github.com/ducnguyen67201/TrustLoopGuard) | Apache-2.0 | HTML | partial | none | none | none | none | 3/5 |
 | [TypeChat](https://github.com/microsoft/TypeChat) | MIT | TypeScript | none | none | partial | native | none | 4/5 |

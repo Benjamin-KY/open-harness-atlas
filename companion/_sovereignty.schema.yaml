@@ -1,0 +1,76 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: Source-backed sovereignty assessments
+type: object
+additionalProperties: false
+required: [version, assessments, relationships]
+properties:
+  version: { const: 1 }
+  assessments:
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required: [id, surface, model_interface, reviewed_at, evidence_level, dimensions, backend_check]
+      properties:
+        id: { type: string, pattern: "^[a-z0-9][a-z0-9-]*[a-z0-9]$" }
+        surface:
+          enum: [inference-runtime, agent-runtime, control, tool-interface, evaluation-runner, routing, education]
+        model_interface: { enum: [inference, model-independent, educational] }
+        reviewed_at: { type: string, format: date }
+        evidence_level: { enum: [documentation-reviewed, source-reviewed] }
+        dimensions:
+          type: object
+          additionalProperties: false
+          required: [model_control, infrastructure, data_egress, policy_authority, audit_continuity, custodian_authority]
+          properties:
+            model_control: { $ref: "#/$defs/dimension" }
+            infrastructure: { $ref: "#/$defs/dimension" }
+            data_egress: { $ref: "#/$defs/dimension" }
+            policy_authority: { $ref: "#/$defs/dimension" }
+            audit_continuity: { $ref: "#/$defs/dimension" }
+            custodian_authority: { $ref: "#/$defs/dimension" }
+        backend_check:
+          type: object
+          additionalProperties: false
+          required: [status, reason]
+          properties:
+            status: { enum: [not-run, not-applicable] }
+            reason: { type: string, minLength: 20, maxLength: 600 }
+            source: { $ref: "#/$defs/source" }
+  relationships:
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required: [source, target, relation, required, claim, evidence]
+      properties:
+        source: { type: string }
+        target: { type: string }
+        relation: { enum: [supports-backend, uses-component, evaluates, derived-from] }
+        required: { type: boolean }
+        claim: { type: string, minLength: 20, maxLength: 600 }
+        evidence: { $ref: "#/$defs/source" }
+$defs:
+  source:
+    type: object
+    additionalProperties: false
+    required: [url, kind, start_line, end_line]
+    properties:
+      url:
+        type: string
+        format: uri
+        pattern: "^https://github\\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/blob/[0-9a-f]{40}/[A-Za-z0-9_./-]+$"
+      kind: { enum: [code, documentation, upstream-test] }
+      start_line: { type: integer, minimum: 1 }
+      end_line: { type: integer, minimum: 1 }
+  dimension:
+    type: object
+    additionalProperties: false
+    required: [status, claim, sources]
+    properties:
+      status: { enum: [unassessed, documentation-reviewed, source-reviewed] }
+      claim: { type: string, minLength: 20, maxLength: 800 }
+      sources:
+        type: array
+        maxItems: 8
+        items: { $ref: "#/$defs/source" }

@@ -14,11 +14,11 @@ maintainer:
   type: community
   name: Cygnux-Labs
 origin_country: null
-model_agnostic_score: 5
-sovereignty_notes: The tool mediation and receipt interface requires no inference provider, supporting
-  score 5 for that control surface. Offline record verification does not prove that uninstrumented actions
-  were captured. Signer separation, witness availability, approvals, and the surrounding host's permissions
-  need independent deployment checks.
+model_agnostic_score: null
+sovereignty_notes: Model score is not applicable to tool mediation and receipts requiring no inference
+  provider. Offline record verification does not prove that uninstrumented actions were captured. Signer
+  separation, witness availability, approvals, and the host's permissions need independent deployment
+  checks.
 harness_paradigm_alignment: partial
 deployment_posture: local-first
 adjacent_to:
@@ -41,3 +41,4 @@ five_component_coverage:
   prompt_composer: none
   output_contract: partial
   audit_log_fsm: partial
+model_interface: model-independent
