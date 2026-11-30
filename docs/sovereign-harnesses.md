@@ -18,13 +18,19 @@ does not establish sovereignty for the complete system.
 ## Cross-category lens
 
 Open the [sovereign OSS harness viewer lens](https://benjamin-ky.github.io/open-harness-atlas/#lens=sovereign-harness).
-Start with `deployment_posture: local-only` or `local-first` and a
-`model_agnostic_score` of at least 3. These fields identify candidates for
-local-model deployment and model-independent controls; they do not prove
-that a particular configuration has no external dependencies. A policy
+**Evidence-qualified selection:** the lens requires a bounded source assessment,
+`deployment_posture: local-only` or `local-first`, and either numeric MAS
+at least 3 or an explicitly model-independent control/tool interface.
+The [evidence view](../visuals/sovereignty.html) exposes all catalog entries,
+including unassessed ones, without conflating them with the qualified shortlist.
+These fields do not prove that a configuration has no external dependencies. A policy
 engine, verifier, or tool library that does not call a model is a building
-block, not an inference runtime. Its provider-independent score must not
-be interpreted as a tested local-model integration.
+block, not an inference runtime. Under the v0.5.0
+[applicability policy](sovereignty-evidence-proposal.md), such a surface
+has N/A, not MAS 5 or 0. The six bounded assessments are not a full audit.
+The original numeric 0-5 meanings are unchanged. The owner authorized this
+policy under the [one-time governance exception](../GOVERNANCE.md#v050-owner-authorized-exception)
+recorded for PR #4.
 
 | Dimension | Evidence to require before deployment |
 |---|---|
@@ -49,11 +55,19 @@ must recheck upstream behavior and their own configuration.
 | Policy enforcement | [NeMo Guardrails](../registry/governance/nemo-guardrails.yaml) | Configure every rail's model and external action; distinguish deterministic controls from model-based checks. |
 
 These components are complementary, not a prevalidated integration.
+They remain useful starting points, but are not retained as featured
+source-qualified entries until comparable pinned source assessments exist.
 Pair the assembled stack with evaluation and adversarial testing from the
 existing atlas categories. Test loss of network connectivity, provider
 withdrawal, prohibited egress, denied tool actions, and state recovery.
 
 ## Explicitly sovereign project profiles
+
+The [quality follow-up](sovereignty-quality-2026-11-30.md) additionally admits
+[LongHorizon Harness](../registry/agent/longhorizon-harness.yaml) and
+[QM](../registry/agent/qm.yaml). QM's self-deployment choices do not establish
+local-model portability; its conservative MAS 2 excludes it from the
+source-qualified sovereign lens. Both retain explicit untested boundaries.
 
 Primary sources checked on **November 30, 2026**. The profiles below
 distinguish a project's own framing from verified deployment properties.

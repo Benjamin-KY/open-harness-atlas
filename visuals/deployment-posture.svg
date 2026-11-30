@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
 <title id="title">Deployment posture across the open-harness-atlas registry</title>
-<desc id="desc">A stacked horizontal bar chart per category showing how 928 open-source harnesses split across five deployment postures (local-only, local-first, hybrid, cloud-first, api-only). Local-only is air-gappable; local-first means docker compose up works out of the box; hybrid requires both local and cloud at runtime by design; cloud-first means SaaS is the primary path; api-only means no local path exists.</desc>
+<desc id="desc">A stacked horizontal bar chart per category showing how 930 open-source harnesses split across five deployment postures (local-only, local-first, hybrid, cloud-first, api-only). Local-only is air-gappable; local-first means docker compose up works out of the box; hybrid requires both local and cloud at runtime by design; cloud-first means SaaS is the primary path; api-only means no local path exists.</desc>
 <style>.body{font-family:"Inter","Helvetica Neue",Arial,sans-serif;}.title{font-size:20px;font-weight:700;fill:#1f3a5f;}.sub{font-size:12px;font-weight:400;fill:#4a5d75;}.h2{font-size:14px;font-weight:600;fill:#1f3a5f;}.cat-label{font-size:13px;font-weight:600;fill:#1f3a5f;text-anchor:end;}.cat-count{font-size:11px;fill:#6b7a8c;text-anchor:start;}.seg-label{font-size:11px;font-weight:700;fill:#ffffff;text-anchor:middle;dominant-baseline:central;}.seg-label-dark{font-size:11px;font-weight:700;fill:#1f3a5f;text-anchor:middle;dominant-baseline:central;}.legend-text{font-size:12px;fill:#1f3a5f;}.legend-hint{font-size:10px;fill:#6b7a8c;}.footer{font-size:10px;fill:#6b7a8c;text-anchor:middle;}</style>
 <rect width="1200" height="720" fill="#ffffff"/>
 <text x="40" y="38" class="body title">Deployment posture</text>
-<text x="40" y="58" class="body sub">Where does it run? 928 open-source harnesses split across five postures. Heuristic + 3-model ensemble curation (claude-sonnet-4.5 + claude-opus-4.7-xhigh + gpt-5.4).</text>
+<text x="40" y="58" class="body sub">Where does it run? 930 open-source harnesses split across five postures. Heuristic + 3-model ensemble curation (claude-sonnet-4.5 + claude-opus-4.7-xhigh + gpt-5.4).</text>
 <text x="40" y="114" class="body h2">All entries</text>
-<text x="40" y="132" class="body cat-count" text-anchor="start">928 total</text>
-<rect x="200.00" y="100" width="144.83" height="42" fill="#1f8a70" />
-<text x="272.41" y="121.00" class="body seg-label">140</text>
-<rect x="344.83" y="100" width="703.45" height="42" fill="#86b8b1" />
-<text x="696.55" y="121.00" class="body seg-label-dark">680</text>
-<rect x="1048.28" y="100" width="49.66" height="42" fill="#c9b08c" />
-<text x="1073.10" y="121.00" class="body seg-label-dark">48</text>
-<rect x="1097.93" y="100" width="40.34" height="42" fill="#9cb8dd" />
-<text x="1118.10" y="121.00" class="body seg-label-dark">39</text>
-<rect x="1138.28" y="100" width="21.72" height="42" fill="#5b7fc7" />
+<text x="40" y="132" class="body cat-count" text-anchor="start">930 total</text>
+<rect x="200.00" y="100" width="144.52" height="42" fill="#1f8a70" />
+<text x="272.26" y="121.00" class="body seg-label">140</text>
+<rect x="344.52" y="100" width="704.00" height="42" fill="#86b8b1" />
+<text x="696.52" y="121.00" class="body seg-label-dark">682</text>
+<rect x="1048.52" y="100" width="49.55" height="42" fill="#c9b08c" />
+<text x="1073.29" y="121.00" class="body seg-label-dark">48</text>
+<rect x="1098.06" y="100" width="40.26" height="42" fill="#9cb8dd" />
+<text x="1118.19" y="121.00" class="body seg-label-dark">39</text>
+<rect x="1138.32" y="100" width="21.68" height="42" fill="#5b7fc7" />
 <text x="190" y="218" class="body cat-label">governance</text>
 <text x="190" y="236" class="body cat-count" text-anchor="end">(n=116)</text>
 <rect x="200.00" y="200" width="99.31" height="36" fill="#1f8a70" />
@@ -29,15 +29,15 @@
 <text x="1118.62" y="218.00" class="body seg-label-dark">4</text>
 <rect x="1135.17" y="200" width="24.83" height="36" fill="#5b7fc7" />
 <text x="190" y="292" class="body cat-label">agent</text>
-<text x="190" y="310" class="body cat-count" text-anchor="end">(n=284)</text>
-<rect x="200.00" y="274" width="40.56" height="36" fill="#1f8a70" />
-<text x="220.28" y="292.00" class="body seg-label">12</text>
-<rect x="240.56" y="274" width="814.65" height="36" fill="#86b8b1" />
-<text x="647.89" y="292.00" class="body seg-label-dark">241</text>
-<rect x="1055.21" y="274" width="57.46" height="36" fill="#c9b08c" />
-<text x="1083.94" y="292.00" class="body seg-label-dark">17</text>
-<rect x="1112.68" y="274" width="20.28" height="36" fill="#9cb8dd" />
-<rect x="1132.96" y="274" width="27.04" height="36" fill="#5b7fc7" />
+<text x="190" y="310" class="body cat-count" text-anchor="end">(n=286)</text>
+<rect x="200.00" y="274" width="40.28" height="36" fill="#1f8a70" />
+<text x="220.14" y="292.00" class="body seg-label">12</text>
+<rect x="240.28" y="274" width="815.66" height="36" fill="#86b8b1" />
+<text x="648.11" y="292.00" class="body seg-label-dark">243</text>
+<rect x="1055.94" y="274" width="57.06" height="36" fill="#c9b08c" />
+<text x="1084.48" y="292.00" class="body seg-label-dark">17</text>
+<rect x="1113.01" y="274" width="20.14" height="36" fill="#9cb8dd" />
+<rect x="1133.15" y="274" width="26.85" height="36" fill="#5b7fc7" />
 <text x="190" y="366" class="body cat-label">eval</text>
 <text x="190" y="384" class="body cat-count" text-anchor="end">(n=219)</text>
 <rect x="200.00" y="348" width="74.52" height="36" fill="#1f8a70" />

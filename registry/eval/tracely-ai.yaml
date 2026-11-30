@@ -14,10 +14,10 @@ maintainer:
   type: individual
   name: jwuthri-cloud
 origin_country: null
-model_agnostic_score: 5
-sovereignty_notes: Score 5 describes model-independent structural evaluation of traces, not optional LLM-judge
-  portability. The structural and hermetic replay paths run without inference services. Any enabled model
-  judge, external trace input, or publishing integration needs its own provider and data review.
+model_agnostic_score: null
+sovereignty_notes: Model score is not applicable to model-independent structural trace evaluation; optional
+  LLM-judge portability is a separate question. Structural and hermetic replay paths run without inference
+  services. Enabled model judges, external trace inputs, and publishing integrations need separate review.
 harness_paradigm_alignment: partial
 deployment_posture: local-first
 adjacent_to:
@@ -33,3 +33,4 @@ notes_for_maintainers: 'Repository created 2026-10-11; reviewed for the June 30-
   LICENSE: https://github.com/jwuthri-cloud/Tracely-ai/blob/8c5c3d7e4ace9d8e2735049c8cfb8a4d91a6e1d4/LICENSE.
   See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
   Maturity and component coverage are conservative curator assessments.'
+model_interface: model-independent

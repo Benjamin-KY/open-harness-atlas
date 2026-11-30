@@ -14,11 +14,11 @@ maintainer:
   type: community
   name: NVIDIA
 origin_country: null
-model_agnostic_score: 5
-sovereignty_notes: Policy evaluation is model-independent and the documented hot path requires no cloud
-  round-trip, supporting score 5 for that interface. Bundle distribution, signing keys, sandbox integration,
-  and unsupported execution environments remain operational boundaries. An integration description is
-  not proof that every possible egress path is mediated.
+model_agnostic_score: null
+sovereignty_notes: Model score is not applicable to model-independent policy evaluation; the documented
+  hot path requires no cloud round-trip. Bundle distribution, signing keys, sandbox integration, and unsupported
+  execution environments remain boundaries. An integration description is not proof that every possible
+  egress path is mediated.
 harness_paradigm_alignment: partial
 deployment_posture: local-first
 adjacent_to:
@@ -41,3 +41,4 @@ five_component_coverage:
   prompt_composer: none
   output_contract: partial
   audit_log_fsm: none
+model_interface: model-independent

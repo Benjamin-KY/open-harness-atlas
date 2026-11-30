@@ -32,32 +32,29 @@ use_cases:
     icon: "🧭"
     short: "Find OSS harnesses and local-model building blocks for operator-controlled infrastructure, data, policy, and continuity."
     description: |
-      Select registry-admitted OSS harnesses and building blocks for sovereign,
-      operator-controlled deployments. Cross-category candidates have a
-      local-first or local-only path and documented local-model support or
-      model-independent control interfaces. A control library is not an
-      inference runtime. Local deployment is not a
+      Select source-reviewed OSS building blocks for operator-controlled
+      deployments. This evidence-qualified shortlist is deliberately smaller
+      than the full catalog; unassessed entries are not rejected. Cross-category
+      candidates have a local-first or local-only path and documented local-model
+      support or model-independent control interfaces. A control library is not an
+      inference runtime. Local deployment and source inspection are not a
       sovereignty certification: verify weight licenses, telemetry, tools,
       storage, approvals, and egress for the assembled system. Custodians
       retain authority over consent and knowledge reuse. See the sovereign
       harness guide for named profiles and deployment caveats.
     featured:
-      - llama-cpp
-      - litellm
-      - langgraph
-      - nemo-guardrails
+      - longhorizon-harness
+      - aura
+      - macos-harness
     recommended:
-      - vllm
-      - ollama
-      - localai
-      - pydanticai
-      - lm-evaluation-harness
-      - garak
-      - pyrit
+      - guardex-ai
+      - agentgate
     auto_match:
       categories: [governance, agent, eval, redteam, routing]
       deployment_postures: [local-only, local-first]
       min_model_agnostic_score: 3
+      include_model_independent: true
+      require_source_review: true
 
   - id: evaluate-llm
     name: "Evaluate an LLM"

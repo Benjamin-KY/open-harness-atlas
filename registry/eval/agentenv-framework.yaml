@@ -14,9 +14,9 @@ maintainer:
   type: community
   name: scaleapi
 origin_country: null
-model_agnostic_score: 5
-sovereignty_notes: The environment and grading protocol does not select a model, supporting score 5 for
-  that interface. An attached agent supplies its own model and credentials. Local Docker does not establish
+model_agnostic_score: null
+sovereignty_notes: Model score is not applicable to an environment and grading protocol that does not
+  select a model. An attached agent supplies its own model and credentials. Local Docker does not establish
   containment of every task, and external environment dependencies require separate review.
 harness_paradigm_alignment: partial
 deployment_posture: local-first
@@ -34,3 +34,4 @@ notes_for_maintainers: 'Repository created 2026-09-24; reviewed for the June 30-
   LICENSE: https://github.com/scaleapi/agentenv-framework/blob/5981bd5f2a92c8619be2e29fd03c8df7bca3e111/LICENSE.
   See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
   Maturity and component coverage are conservative curator assessments.'
+model_interface: model-independent

@@ -14,11 +14,10 @@ maintainer:
   type: community
   name: google
 origin_country: null
-model_agnostic_score: 5
-sovereignty_notes: The reference engine has no required model, framework, or cloud service, supporting
-  score 5 for its model-independent decision API. Signing and receipts are evidence mechanisms, not a
-  blanket certification of the enclosing agent. Operator key management, mediation completeness, and actual
-  tool isolation remain separate requirements.
+model_agnostic_score: null
+sovereignty_notes: Model score is not applicable to the model-independent decision API, which requires
+  no model, framework, or cloud service. Signing and receipts do not certify the enclosing agent. Operator
+  key management, mediation completeness, and actual tool isolation remain separate requirements.
 harness_paradigm_alignment: partial
 deployment_posture: local-first
 adjacent_to:
@@ -41,3 +40,4 @@ five_component_coverage:
   prompt_composer: none
   output_contract: partial
   audit_log_fsm: partial
+model_interface: model-independent

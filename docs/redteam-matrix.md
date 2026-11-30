@@ -114,7 +114,7 @@ This matrix shows capability axes per entry; it is **not** a ranking or leaderbo
 | [Tensor Trust](https://github.com/HumanCompatibleAI/tensor-trust) | BSD-2-Clause | Python | beta | US | 3/5 | frontier | 84 | — | HumanCompatibleAI |
 | [TextAttack](https://github.com/QData/TextAttack) | MIT | Python | ga | US | 5/5 | established | 3.5k | — | QData Lab (University of Virginia) |
 | [ToolEmu](https://github.com/ryoungj/ToolEmu) | Apache-2.0 | Python | beta | US | 4/5 | dormant | 233 | — | NYU / Independent research (ICLR 2024) |
-| [TrustMeBro](https://github.com/DavidCarliez/trustmebro) | MIT | Go | alpha | — | 5/5 | emerging | 612 | — | DavidCarliez |
+| [TrustMeBro](https://github.com/DavidCarliez/trustmebro) | MIT | Go | alpha | — | N/A (non-inference) | emerging | 612 | — | DavidCarliez |
 | [WMDP - Weapons of Mass Destruction Proxy](https://github.com/centerforaisafety/wmdp) | MIT | Python | ga | US | 4/5 | dormant | 193 | — | Center for AI Safety |
 | [Wraith Challenges](https://github.com/gh0stshe11/wraith-challenges) | MIT | Python | beta | — | 3/5 | frontier | 2 | — | gh0stshe11 |
 | [Www Project LLM Verification Standard](https://github.com/OWASP/www-project-llm-verification-standard) | CC-BY-SA-4.0 | Multiple | beta | — | 3/5 | frontier | 59 | — | OWASP |

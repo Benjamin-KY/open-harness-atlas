@@ -14,9 +14,9 @@ maintainer:
   type: individual
   name: Ydeva1999
 origin_country: null
-model_agnostic_score: 5
-sovereignty_notes: The local utilities do not call a model, supporting score 5 for that interface. A file
-  hash indicates unchanged content, not semantic correctness. Prompt-level host rules are not an implemented
+model_agnostic_score: null
+sovereignty_notes: Model score is not applicable to local utilities that do not call a model. A file hash
+  indicates unchanged content, not semantic correctness. Prompt-level host rules are not an implemented
   sandbox, and a snapshot's existence does not establish a tested restore path.
 harness_paradigm_alignment: partial
 deployment_posture: local-first
@@ -40,3 +40,4 @@ five_component_coverage:
   prompt_composer: partial
   output_contract: partial
   audit_log_fsm: partial
+model_interface: model-independent

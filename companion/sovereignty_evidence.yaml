@@ -1,0 +1,281 @@
+version: 1
+assessments:
+- id: macos-harness
+  surface: tool-interface
+  model_interface: model-independent
+  reviewed_at: '2026-11-30'
+  evidence_level: source-reviewed
+  dimensions:
+    model_control:
+      status: documentation-reviewed
+      claim: Documentation presents shell actions for external coding agents, not
+        an inference backend.
+      sources:
+      - url: https://github.com/browser-use/macos-harness/blob/43d9edf8286153482348b15f7d8c22d9e38f6c6b/README.md
+        kind: documentation
+        start_line: 3
+        end_line: 17
+    infrastructure:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+    data_egress:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+    policy_authority:
+      status: source-reviewed
+      claim: Managed and user policy layers configure app/URL access. Defaults allow
+        apps and do not require first-use approval; strict terminal blocking is opt-in.
+      sources:
+      - url: https://github.com/browser-use/macos-harness/blob/43d9edf8286153482348b15f7d8c22d9e38f6c6b/src/macos_harness/policy.py
+        kind: code
+        start_line: 69
+        end_line: 89
+    audit_continuity:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+    custodian_authority:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+  backend_check:
+    status: not-applicable
+    reason: Application-model interchangeability does not apply to this control/tool
+      surface; any auxiliary classifiers and integrations remain untested.
+- id: aura
+  surface: control
+  model_interface: model-independent
+  reviewed_at: '2026-11-30'
+  evidence_level: source-reviewed
+  dimensions:
+    model_control:
+      status: documentation-reviewed
+      claim: Documentation describes mediation without owning the agent loop or credentials;
+        independence is not demonstrated backend-equivalence testing.
+      sources:
+      - url: https://github.com/ARPAHLS/aura/blob/fdc95d2508947e419107eaf49d48152f9a382db9/README.md
+        kind: documentation
+        start_line: 7
+        end_line: 9
+    infrastructure:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+    data_egress:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+    policy_authority:
+      status: source-reviewed
+      claim: Identity policy is resolved from session configuration; missing or unverified
+        identities raise when verification is required. This is not proof that every
+        egress path is mediated.
+      sources:
+      - url: https://github.com/ARPAHLS/aura/blob/fdc95d2508947e419107eaf49d48152f9a382db9/aura/identity/policy.py
+        kind: code
+        start_line: 15
+        end_line: 59
+    audit_continuity:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+    custodian_authority:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+  backend_check:
+    status: not-applicable
+    reason: Application-model interchangeability does not apply to this control/tool
+      surface; any auxiliary classifiers and integrations remain untested.
+- id: guardex-ai
+  surface: control
+  model_interface: model-independent
+  reviewed_at: '2026-11-30'
+  evidence_level: source-reviewed
+  dimensions:
+    model_control:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+    infrastructure:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+    data_egress:
+      status: source-reviewed
+      claim: HTTP transport is configured for the supplied server, with localhost
+        as the default base URL. README in-process claims must not be applied to HTTP-client
+        mode.
+      sources:
+      - url: https://github.com/atliq/guardex-ai/blob/169883102c418a58a5b20c284814e24ad7663e4f/guardex/client.py
+        kind: code
+        start_line: 48
+        end_line: 117
+    policy_authority:
+      status: source-reviewed
+      claim: Client configuration exposes fail_open, default false, with documented
+        transport-failure behaviour. This is not an assessment of classifier effectiveness.
+      sources:
+      - url: https://github.com/atliq/guardex-ai/blob/169883102c418a58a5b20c284814e24ad7663e4f/guardex/client.py
+        kind: code
+        start_line: 48
+        end_line: 92
+    audit_continuity:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+    custodian_authority:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+  backend_check:
+    status: not-applicable
+    reason: Application-model interchangeability does not apply to this control/tool
+      surface; any auxiliary classifiers and integrations remain untested.
+- id: agentgate
+  surface: control
+  model_interface: model-independent
+  reviewed_at: '2026-11-30'
+  evidence_level: source-reviewed
+  dimensions:
+    model_control:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+    infrastructure:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+    data_egress:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+    policy_authority:
+      status: source-reviewed
+      claim: Local policy evaluation distinguishes clean, findings, and incomplete;
+        required missing evidence cannot count as a pass. No runtime interception
+        guarantee follows from this scanner.
+      sources:
+      - url: https://github.com/ciceroyang/agentgate/blob/b7c9ee53c191ccb7296d452cdc422df6345a0848/packages/policy/src/evaluate.mjs
+        kind: code
+        start_line: 86
+        end_line: 99
+    audit_continuity:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+    custodian_authority:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+  backend_check:
+    status: not-applicable
+    reason: Application-model interchangeability does not apply to this control/tool
+      surface; any auxiliary classifiers and integrations remain untested.
+- id: longhorizon-harness
+  surface: agent-runtime
+  model_interface: inference
+  reviewed_at: '2026-11-30'
+  evidence_level: source-reviewed
+  dimensions:
+    model_control:
+      status: source-reviewed
+      claim: The registry declares multiple external CLI adapter choices. Backend-specific
+        role/reasoning behaviour remains and was not live-tested.
+      sources:
+      - url: https://github.com/AMAP-ML/LongHorizon-Harness/blob/634030370a9d41ac1c1c6ea7c07bc96ca1d24462/src/lh_harness/agent_registry.py
+        kind: code
+        start_line: 97
+        end_line: 120
+    infrastructure:
+      status: documentation-reviewed
+      claim: Task execution and run directories are local; a base_url can select a
+        self-hosted model. Local execution alone does not imply local model inference.
+      sources:
+      - url: https://github.com/AMAP-ML/LongHorizon-Harness/blob/634030370a9d41ac1c1c6ea7c07bc96ca1d24462/README.md
+        kind: documentation
+        start_line: 328
+        end_line: 341
+    data_egress:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+    policy_authority:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+    audit_continuity:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+    custodian_authority:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+  backend_check:
+    status: not-run
+    reason: Source inspection only; no fixture or live-model execution was performed.
+- id: qm
+  surface: agent-runtime
+  model_interface: inference
+  reviewed_at: '2026-11-30'
+  evidence_level: source-reviewed
+  dimensions:
+    model_control:
+      status: source-reviewed
+      claim: An authorized administrator can configure model protocol, base URL, and
+        model list. This route does not demonstrate local-model compatibility or no
+        behavioural drift.
+      sources:
+      - url: https://github.com/yc-software/qm/blob/03346a715d4f798bac318199bc4fdab5a4723dc3/src/api/routes/admin/custom-providers.ts
+        kind: code
+        start_line: 50
+        end_line: 101
+    infrastructure:
+      status: source-reviewed
+      claim: Hosting and sandbox choices are independently enumerated; Docker permits
+        a local sandbox. Listed hosted alternatives are options, not mandatory inference
+        dependencies.
+      sources:
+      - url: https://github.com/yc-software/qm/blob/03346a715d4f798bac318199bc4fdab5a4723dc3/cli/src/providers.ts
+        kind: code
+        start_line: 1
+        end_line: 33
+    data_egress:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+    policy_authority:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+    audit_continuity:
+      status: source-reviewed
+      claim: Administrative provider reads/updates call an audit hook. Persistence,
+        tamper evidence, and continuity across backend replacement have not been assessed.
+      sources:
+      - url: https://github.com/yc-software/qm/blob/03346a715d4f798bac318199bc4fdab5a4723dc3/src/api/routes/admin/custom-providers.ts
+        kind: code
+        start_line: 38
+        end_line: 47
+    custodian_authority:
+      status: unassessed
+      claim: No assessment is recorded for this dimension.
+      sources: []
+  backend_check:
+    status: not-run
+    reason: Source inspection only; no fixture or live-model execution was performed.
+relationships:
+- source: longhorizon-harness
+  target: deepseek-harness
+  relation: uses-component
+  required: false
+  claim: The external dsh CLI is an optional agent adapter; the registry also declares
+    other agent backends.
+  evidence:
+    url: https://github.com/AMAP-ML/LongHorizon-Harness/blob/634030370a9d41ac1c1c6ea7c07bc96ca1d24462/src/lh_harness/agent_registry.py
+    kind: code
+    start_line: 97
+    end_line: 120

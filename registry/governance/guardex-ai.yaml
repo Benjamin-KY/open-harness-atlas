@@ -14,11 +14,11 @@ maintainer:
   type: community
   name: atliq
 origin_country: null
-model_agnostic_score: 5
-sovereignty_notes: Score 5 concerns the guard's provider-independent payload interface, not interchangeability
-  of its classifiers. Initial model downloads require network access; optional LlamaGuard weights have
-  separate, non-OSI terms and are not the catalogued artifact. Inspect fallback behavior before assuming
-  the selected classifier ran.
+model_agnostic_score: null
+sovereignty_notes: Model score is not applicable to the provider-independent payload interface and does
+  not describe classifier interchangeability. Initial model downloads require network access; optional
+  LlamaGuard weights have separate, non-OSI terms and are not the catalogued artifact. Inspect fallback
+  behavior before assuming the selected classifier ran.
 harness_paradigm_alignment: partial
 deployment_posture: local-first
 adjacent_to:
@@ -41,3 +41,4 @@ five_component_coverage:
   prompt_composer: none
   output_contract: partial
   audit_log_fsm: none
+model_interface: model-independent

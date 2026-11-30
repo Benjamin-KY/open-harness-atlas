@@ -35,7 +35,7 @@ following hold at the time of merge:
 
 ## 2. Scoring rubric
 
-### 2.1 `model_agnostic_score` (0–5)
+### 2.1 `model_agnostic_score` (0–5 for inference; N/A for non-inference)
 
 | Score | Meaning |
 |-------|---------|
@@ -47,6 +47,14 @@ following hold at the time of merge:
 | 5 | Provider is a config string; same code path runs against commercial, hosted-OSS, and fully-local backends without behavioural drift. |
 
 Justification (1–3 sentences) **must** appear in `sovereignty_notes`.
+
+Optional `model_interface` declares applicability: `inference` requires an
+integer score; `model-independent` and `educational` declare non-inference
+surfaces and require `model_agnostic_score: null`, displayed **N/A**.
+Null requires an explicit non-inference interface. N/A is neither provider
+lock-in nor maximum interchangeability; it does not rank above numeric scores.
+Unlabelled legacy integer records remain schema-compatible, not newly verified.
+The numeric definitions above are unchanged.
 
 ### 2.2 `five_component_coverage`
 
@@ -215,3 +223,17 @@ Open a PR with the proposed change to this file plus a brief
 motivating note in `CHANGELOG.md`. Substantive changes (new
 inclusion/removal criteria, new categories) require a 14-day discussion
 window via GitHub Discussions before merge.
+
+### v0.5.0 owner-authorized exception
+
+On **November 30, 2026**, the repository owner explicitly authorized a
+one-time exception to the discussion window and merge of
+[PR #4](https://github.com/Benjamin-KY/open-harness-atlas/pull/4).
+The [v0.5.0 evidence/applicability change](docs/sovereignty-evidence-proposal.md)
+is treated as a material rubric change under §7, not an editorial reinterpretation.
+Discussions was disabled; no 14-day window was held or claimed.
+
+This exception applies only to PR #4. The normal process above remains in
+force for future substantive policy changes. It does not waive tests,
+licence/inclusion criteria, or GitHub security protections, and does not
+authorize repository-setting changes.

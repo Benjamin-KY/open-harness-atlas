@@ -19,9 +19,14 @@ from pathlib import Path
 from typing import Any
 
 import yaml
-from jsonschema import Draft202012Validator
+from jsonschema import Draft202012Validator, ValidationError
 from rich.console import Console
 from rich.table import Table
+
+try:
+    from scripts.sovereignty import EVIDENCE_PATH, load_evidence
+except ModuleNotFoundError:
+    from sovereignty import EVIDENCE_PATH, load_evidence
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 REGISTRY_DIR = REPO_ROOT / "registry"
@@ -183,6 +188,7 @@ def main(argv: list[str] | None = None) -> int:
     ids_by_file: dict[Path, str] = {}
     all_ids: list[str] = []
     adjacency_refs: dict[str, list[str]] = defaultdict(list)
+    entries: list[dict[str, Any]] = []
 
     for path in files:
         try:
@@ -194,6 +200,7 @@ def main(argv: list[str] | None = None) -> int:
         for err in validator.iter_errors(entry):
             pointer = "/".join(str(p) for p in err.absolute_path) or "<root>"
             errors.append((path, f"{pointer}: {err.message}"))
+        entries.append(entry)
 
         fn_err = validate_filename_matches_id(path, entry)
         if fn_err:
@@ -239,6 +246,11 @@ def main(argv: list[str] | None = None) -> int:
     errors.extend(_validate_companion(
         SUPPLY_CHAINS_PATH, SUPPLY_CHAINS_SCHEMA_PATH, known, kind="supply_chain",
     ))
+    if not errors:
+        try:
+            load_evidence(entries)
+        except (ValueError, ValidationError, yaml.YAMLError) as exc:
+            errors.append((EVIDENCE_PATH, str(exc)))
 
     if not errors:
         table = Table(title=f"open-harness-atlas — registry OK ({len(files)} entries)")

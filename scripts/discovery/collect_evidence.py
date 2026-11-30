@@ -14,9 +14,16 @@ from scripts._atomic import atomic_write_text
 from scripts.discovery.search_window import REPO, gh_json
 
 
-def collect(full_name: str, extra_paths: list[str] | None = None) -> dict:
+def collect(
+    full_name: str,
+    extra_paths: list[str] | None = None,
+    *,
+    commit_sha: str | None = None,
+) -> dict:
     if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", full_name):
         raise ValueError(f"Invalid GitHub owner/repo: {full_name!r}")
+    if commit_sha is not None and not re.fullmatch(r"[0-9a-f]{40}", commit_sha):
+        raise ValueError("Source commit must be a full lowercase hexadecimal SHA")
     resources = [("readme", "readme"), ("license", "license")]
     for path in extra_paths or []:
         if not re.fullmatch(r"[A-Za-z0-9_./-]+", path) or ".." in path.split("/") or path.startswith("/"):
@@ -27,6 +34,8 @@ def collect(full_name: str, extra_paths: list[str] | None = None) -> dict:
     if meta.get("private") is not False:
         raise ValueError(f"{full_name}: only explicitly public repositories may be collected")
     canonical = meta["full_name"]
+    if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", canonical):
+        raise ValueError("GitHub returned an invalid canonical repository identity")
     record = {
         "full_name": canonical,
         "requested_repo": full_name,
@@ -44,7 +53,9 @@ def collect(full_name: str, extra_paths: list[str] | None = None) -> dict:
         "visibility": "public",
         "sources": {},
     }
-    head = gh_json(f"repos/{canonical}/commits/{meta['default_branch']}")
+    head = gh_json(f"repos/{canonical}/commits/{commit_sha or meta['default_branch']}")
+    if commit_sha is not None and head["sha"] != commit_sha:
+        raise ValueError("GitHub did not resolve the requested immutable source commit")
     record["commit_sha"] = head["sha"]
     for kind, resource in resources:
         try:

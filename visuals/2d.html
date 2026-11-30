@@ -742,6 +742,7 @@
     <p class="sub" id="header-sub">Loading…</p>
   </div>
   <div class="header-actions">
+    <a class="pill-link" href="sovereignty.html" title="Inspect bounded sovereignty evidence">Sovereignty evidence</a>
     <a class="pill-link" href="index.html" title="Open 3D WebGL viewer">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 2L3 7v10l9 5 9-5V7l-9-5z"/><path d="M3 7l9 5 9-5"/><path d="M12 12v10"/></svg>
       3D viewer
@@ -1315,7 +1316,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   function showTip(d, evt) {
     tip.innerHTML =
       `<div class="t-name">${escapeHtml(d.name)}</div>` +
-      `<div class="t-cat" style="color:${d.color}">${escapeHtml(d.category)} · ${d.degree} link${d.degree===1?'':'s'} · MAS ${d.mas}/5</div>` +
+      `<div class="t-cat" style="color:${d.color}">${escapeHtml(d.category)} · ${d.degree} link${d.degree===1?'':'s'} · MAS ${Number.isInteger(d.mas) ? d.mas + '/5' : 'N/A (non-inference)'}</div>` +
       `<div class="t-tag">${escapeHtml(d.tagline)}</div>`;
     tip.classList.add('visible');
     moveTip(evt);
@@ -1533,7 +1534,9 @@ document.addEventListener('DOMContentLoaded', async () => {
       <p class="node-detail-tag">${escapeHtml(node.tagline)}</p>
       ${renderUseCasePills(node)}
       <div class="node-detail-meta"><strong>Degree:</strong> ${node.degree}</div>
-      <div class="node-detail-meta"><strong>Model-agnostic:</strong> ${node.mas}/5</div>
+      <div class="node-detail-meta"><strong>Model-agnostic:</strong> ${Number.isInteger(node.mas) ? node.mas + '/5' : 'N/A (non-inference)'}</div>
+      <div class="node-detail-meta"><strong>Surface / evidence:</strong> ${escapeHtml(node.sovereignty?.surface || 'unassessed')} / ${escapeHtml(node.sovereignty?.evidence_level || 'unassessed')} (not runtime certification)</div>
+      <div class="node-detail-meta"><a href="sovereignty.html?entry=${encodeURIComponent(node.id)}">Inspect independent evidence and unknowns</a></div>
       ${uptakeHtml(node)}
       ${node.language    ? `<div class="node-detail-meta"><strong>Language:</strong> ${escapeHtml(node.language)}</div>` : ''}
       ${node.maintainer_name ? `<div class="node-detail-meta"><strong>Maintainer:</strong> ${escapeHtml(node.maintainer_name)} (${escapeHtml(node.maintainer_type)})</div>` : ''}
@@ -1625,7 +1628,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         (n.subcategory||'').toLowerCase().includes(q);
       let visible =
         matchesQ &&
-        n.mas >= filterState.mas &&
+        (filterState.mas === 0 || (Number.isInteger(n.mas) && n.mas >= filterState.mas)) &&
         (!filterState.mat  || n.maturity === filterState.mat) &&
         (!filterState.cty  || n.country  === filterState.cty) &&
         (!filterState.lic  || n.license  === filterState.lic) &&
@@ -2507,7 +2510,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       ${n.maturity ? `<span class="cmp-pill">${escapeHtml(n.maturity)}</span>` : ''}
       ${n.license  ? `<span class="cmp-pill">${escapeHtml(n.license)}</span>`  : ''}
       ${n.country  ? `<span class="cmp-pill">${escapeHtml(n.country)}</span>`  : ''}
-      <span class="cmp-pill">MAS ${n.mas}</span>
+      <span class="cmp-pill">MAS ${Number.isInteger(n.mas) ? n.mas : 'N/A (non-inference)'}</span>
     `;
     detail.innerHTML = `
       <div class="compare-row">

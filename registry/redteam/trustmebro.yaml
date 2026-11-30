@@ -14,10 +14,10 @@ maintainer:
   type: individual
   name: DavidCarliez
 origin_country: null
-model_agnostic_score: 5
-sovereignty_notes: The substitution layer does not invoke a model, supporting score 5 for its provider-independent
-  test surface. The target agent can still use hosted inference or execute real commands. Use isolated,
-  authorized fixtures; experimental Windows support does not have equivalent Unix-shell integration.
+model_agnostic_score: null
+sovereignty_notes: Model score is not applicable to a substitution layer that does not invoke a model.
+  The target agent can still use hosted inference or execute real commands. Use isolated, authorized fixtures;
+  experimental Windows support does not have equivalent Unix-shell integration.
 harness_paradigm_alignment: partial
 deployment_posture: local-first
 adjacent_to:
@@ -34,3 +34,4 @@ notes_for_maintainers: 'Repository created 2026-08-26; reviewed for the June 30-
   LICENSE: https://github.com/DavidCarliez/trustmebro/blob/baeefde9bcd602c028e07426a28ae6a508b2cc2f/LICENSE.
   See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
   Maturity and component coverage are conservative curator assessments.'
+model_interface: model-independent

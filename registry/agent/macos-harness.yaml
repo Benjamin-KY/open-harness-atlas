@@ -14,10 +14,10 @@ maintainer:
   type: community
   name: browser-use
 origin_country: null
-model_agnostic_score: 5
-sovereignty_notes: Score 5 describes the model-independent tool interface, not a tested model backend.
-  The project is experimental and requires macOS permissions. Telemetry is enabled by default with a documented
-  disable command; review that setting and any tool-initiated network access before offline use.
+model_agnostic_score: null
+sovereignty_notes: Model score is not applicable to this model-independent tool interface. The project
+  is experimental and requires macOS permissions. Telemetry is enabled by default with a documented disable
+  command; review that setting and tool-initiated network access before offline use.
 harness_paradigm_alignment: partial
 deployment_posture: local-first
 adjacent_to:
@@ -33,3 +33,4 @@ notes_for_maintainers: 'Repository created 2026-08-17; reviewed for the June 30-
   LICENSE: https://github.com/browser-use/macos-harness/blob/43d9edf8286153482348b15f7d8c22d9e38f6c6b/LICENSE.
   See scripts/discovery/refresh-2026-11-30.reviewed.jsonl. Creation date is not a claim about first release.
   Maturity and component coverage are conservative curator assessments.'
+model_interface: model-independent

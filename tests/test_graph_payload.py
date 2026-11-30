@@ -36,7 +36,10 @@ def test_every_node_has_required_fields(payload):
     for node in payload["nodes"]:
         assert required <= node.keys(), f"missing fields on {node.get('id')}"
         assert isinstance(node["degree"], int) and node["degree"] >= 0
-        assert isinstance(node["mas"], int) and 0 <= node["mas"] <= 5
+        if node["mas"] is None:
+            assert node["model_interface"] in {"model-independent", "educational"}
+        else:
+            assert isinstance(node["mas"], int) and 0 <= node["mas"] <= 5
 
 
 def test_every_link_resolves(payload):

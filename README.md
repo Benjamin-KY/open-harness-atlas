@@ -12,22 +12,30 @@ and building blocks for **operator-controlled AI**.*
 [![License: Apache 2.0](https://img.shields.io/badge/code-Apache--2.0-blue?style=flat-square)](LICENSE)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/content-CC%20BY--SA%204.0-d68910?style=flat-square)](LICENSE-DOCS)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue?style=flat-square)](pyproject.toml)
-[![Entries: 928](https://img.shields.io/badge/entries-928-1f3a5f?style=flat-square)](docs/)
+[![Entries: 930](https://img.shields.io/badge/entries-930-1f3a5f?style=flat-square)](docs/)
 [![OSI-licensed](https://img.shields.io/badge/license_filter-OSI_only-28a745?style=flat-square)](GOVERNANCE.md)
 
 **Looking for sovereign OSS harnesses?**
 [Browse the sovereign OSS lens](https://benjamin-ky.github.io/open-harness-atlas/#lens=sovereign-harness)
 or [read the deployment and sovereignty guide](docs/sovereign-harnesses.md).
 
+**Evidence-first sovereignty:** [inspect the sovereign evidence view](visuals/sovereignty.html)
+and [the applicability/governance decision](docs/sovereignty-evidence-proposal.md).
+It separates runtimes from controls/tools, independent evidence dimensions,
+unknowns, and sourced relationships. Six bounded source assessments are not
+a whole-atlas audit; no live-backend equivalence was tested. The v0.5.0
+N/A applicability policy was owner-approved on November 30, 2026 under a
+[documented one-time governance exception](GOVERNANCE.md#v050-owner-authorized-exception).
+
 ---
 
-![open-harness-atlas — 928 OSS harnesses and education resources across six categories](visuals/hero.svg)
+![open-harness-atlas — 930 OSS harnesses and education resources across six categories](visuals/hero.svg)
 
 ## The graph
 
 > 🌐 **[Open the 3D interactive knowledge graph →](https://benjamin-ky.github.io/open-harness-atlas/)**
 >
-> 928 nodes · 3,513 adjacency edges · WebGL 3D view (drag to orbit, scroll to
+> 930 nodes · 3,517 adjacency edges · WebGL 3D view (drag to orbit, scroll to
 > zoom), live search, faceted filters, BFS path finder, curated tours,
 > particle-flow edges, dark canvas, deep-linkable. Prefer the classic 2D
 > layout? **[Open the 2D viewer →](https://benjamin-ky.github.io/open-harness-atlas/2d.html)**
@@ -60,7 +68,7 @@ or [read the deployment and sovereignty guide](docs/sovereign-harnesses.md).
 
 *June 2026 viewer snapshot (click to open the deployed viewer). Orange = agent · green = eval · blue = governance · slate-blue = routing · red = red-team · purple = education. The current generated dataset has nine entry-point lenses. Drag to orbit, scroll to zoom.*
 
-![open-harness-atlas — 928-node, 3,513-edge knowledge graph (force-directed static layout)](visuals/graph.svg)
+![open-harness-atlas — 930-node, 3,517-edge knowledge graph (force-directed static layout)](visuals/graph.svg)
 
 *Force-directed static layout (for context / link previews). Node colour = category. Node size = degree (how many neighbours the entry has in the graph). Edge = explicit `adjacent_to` declaration. Clusters are not hand-drawn — they fall out of the data.*
 
@@ -74,6 +82,9 @@ or [read the deployment and sovereignty guide](docs/sovereign-harnesses.md).
 > unpublished designs. See the [refresh report](docs/refresh-2026-11-30.md)
 > for immutable sources, exclusions, and 13 deferred candidates. This is a
 > curated snapshot, not an exhaustive inventory or security certification.
+> The [quality follow-up](docs/sovereignty-quality-2026-11-30.md) admits two
+> previously deferred agent runtimes in v0.5.0 (**930 total**);
+> 11 retain specific source-review blockers. The original snapshot is unchanged.
 >
 > 🚀 **June 2026 snapshot — v0.4.0 → v0.4.3 (all shipped 2026-06-15).** The registry held **860 entries** across
 > six categories (governance 103 · agent 264 · eval 207 · redteam 109 ·

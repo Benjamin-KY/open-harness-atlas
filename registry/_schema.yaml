@@ -144,12 +144,23 @@ properties:
       `docs/sovereignty-rubric.md`.
 
   model_agnostic_score:
-    type: integer
+    type: ["integer", "null"]
     minimum: 0
     maximum: 5
     description: >-
       0–5 score per the rubric in `docs/sovereignty-rubric.md`. Must be
       justified (1–3 sentences) in `sovereignty_notes`.
+      Null is explicitly not applicable to a model-independent interface
+      or conceptual education; it is never a zero or a portability claim.
+
+  model_interface:
+    type: string
+    enum: [inference, model-independent, educational]
+    description: >-
+      Whether the catalogued surface invokes inference or instead supplies
+      model-independent controls/tools or conceptual education. Required
+      when model_agnostic_score is null. Legacy unspecified entries are
+      unassessed, not automatically inference-verified.
 
   five_component_coverage:
     type: object
@@ -226,6 +237,31 @@ properties:
 # ----------------------------------------------------------------------------
 
 allOf:
+
+  - if:
+      required: [model_agnostic_score]
+      properties:
+        model_agnostic_score: { type: "null" }
+    then:
+      required: [model_interface]
+      properties:
+        model_interface: { enum: [model-independent, educational] }
+
+  - if:
+      required: [model_interface]
+      properties:
+        model_interface: { enum: [model-independent, educational] }
+    then:
+      properties:
+        model_agnostic_score: { type: "null" }
+
+  - if:
+      required: [model_interface]
+      properties:
+        model_interface: { const: inference }
+    then:
+      properties:
+        model_agnostic_score: { type: integer }
 
   # Governance entries must score five_component_coverage explicitly.
   - if:

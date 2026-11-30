@@ -6,6 +6,37 @@ follows [SemVer](https://semver.org/).
 
 ## [Unreleased]
 
+## [v0.5.0] — 2026-11-30
+
+### Governance - sovereignty applicability and owner-authorized exception
+
+- Adopted explicit N/A model scores for 18 non-inference surfaces, without
+  changing numeric 0-5 meanings, category admission, or independent sovereignty axes.
+- The owner explicitly authorized a one-time exception to the 14-day discussion
+  window and merge of PR #4 on November 30, 2026. No discussion window was
+  held or claimed; the normal process remains in force for future substantive
+  policy changes. No repository settings or security protections were changed.
+
+### Added - evidence-first quality follow-up
+
+- Added six bounded source assessments, immutable line references, explicit
+  unassessed dimensions, runtime/control/tool distinctions, and one optional
+  source-backed component relationship, separate from general adjacency.
+- Added a self-contained sovereign evidence view with filters and provenance.
+  No composite ranking, security certification, or live-backend claim.
+- Narrowed the sovereign lens to five evidence-qualified candidates.
+  The full atlas and historical starting-point guide remain available.
+- Admitted LongHorizon Harness and QM after pinned source/license review:
+  930 entries, 3,517 adjacency edges. All 13 original deferrals have follow-up
+  decisions: two admissions and 11 specific continuing blockers.
+- Preserved compact source inventories for 81 collected repositories,
+  explicitly separating collection from bounded inspection.
+- Added applicability, source validation, relationship, safe HTML, and
+  evidence-qualified membership regressions; retained existing viewer CSP/SRI.
+- Added the evidence viewer to Pages site assembly without changing workflow
+  permissions, triggers, or pinned actions; regression coverage verifies that
+  both deployed graph viewers' evidence links resolve to the packaged artifact.
+
 ### Changed - explicit sovereign OSS positioning
 
 - Made sovereign OSS harnesses prominent in the README introduction,
@@ -17,7 +48,8 @@ follows [SemVer](https://semver.org/).
 ### Added - five-month discovery refresh and sovereign harness lens
 
 - Added 68 source-backed projects created within June 30-November 30, 2026;
-  the registry now has 928 entries across the existing six categories.
+  that snapshot had 928 entries across the existing six categories, before
+  the two quality-follow-up admissions above.
 - Added a sovereign guide with local-runtime, model-independent control,
   hosted-dependency, scoped-license, educational, and publication-boundary
   profiles. Sovereignty remains a cross-category lens, not a seventh category.

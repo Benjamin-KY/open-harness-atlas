@@ -3727,6 +3727,14 @@
     "stars_per_week_12w": null,
     "stars_per_week_4w": null
   },
+  "longhorizon-harness": {
+    "days_since_commit": 18,
+    "history_days": null,
+    "snapshot_count": 1,
+    "stars": 1900,
+    "stars_per_week_12w": null,
+    "stars_per_week_4w": null
+  },
   "lorax": {
     "days_since_commit": 184,
     "history_days": 168,
@@ -5300,6 +5308,14 @@
     "history_days": 168,
     "snapshot_count": 2,
     "stars": 65,
+    "stars_per_week_12w": null,
+    "stars_per_week_4w": null
+  },
+  "qm": {
+    "days_since_commit": -1,
+    "history_days": null,
+    "snapshot_count": 1,
+    "stars": 16054,
     "stars_per_week_12w": null,
     "stars_per_week_4w": null
   },

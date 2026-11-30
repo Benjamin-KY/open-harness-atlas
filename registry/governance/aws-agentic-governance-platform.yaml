@@ -14,11 +14,10 @@ maintainer:
   type: community
   name: aws-samples
 origin_country: null
-model_agnostic_score: 5
-sovereignty_notes: The deterministic agent and tool policy surface is independent of the generating model,
-  supporting score 5 on that axis only. AWS and the currently supported Entra identity provider remain
-  infrastructure dependencies. Self-hosting in an operator's cloud account is not offline operation or
-  independence from those vendors.
+model_agnostic_score: null
+sovereignty_notes: Model score is not applicable to the deterministic agent and tool policy surface. AWS
+  and the currently supported Entra identity provider remain infrastructure dependencies. Self-hosting
+  in an operator's cloud account is not offline operation or independence from those vendors.
 harness_paradigm_alignment: partial
 deployment_posture: cloud-first
 adjacent_to:
@@ -40,3 +39,4 @@ five_component_coverage:
   prompt_composer: none
   output_contract: none
   audit_log_fsm: partial
+model_interface: model-independent

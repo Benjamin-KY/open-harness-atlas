@@ -8,6 +8,7 @@ Outputs:
                                used by the interactive HTML viewer
                                (consumed by visuals/index.html)
 """
+import argparse
 import json
 from collections import defaultdict
 from datetime import UTC, datetime
@@ -23,6 +24,18 @@ try:
     from scripts._atomic import atomic_write_text
 except ModuleNotFoundError:
     from _atomic import atomic_write_text  # type: ignore[no-redef]
+
+try:
+    from scripts.sovereignty import evidence_summary, load_evidence
+except ModuleNotFoundError:
+    from sovereignty import evidence_summary, load_evidence  # type: ignore[no-redef]
+
+try:
+    from scripts.build_sovereignty import OUTPUT as OUT_EVIDENCE
+    from scripts.build_sovereignty import render as render_evidence
+except ModuleNotFoundError:
+    from build_sovereignty import OUTPUT as OUT_EVIDENCE
+    from build_sovereignty import render as render_evidence
 
 REPO = Path(__file__).resolve().parent.parent
 REG = REPO / "registry"
@@ -136,9 +149,33 @@ def load_supply_chains() -> list[dict]:
     return raw.get("supply_chains", []) or []
 
 
+def _matches_use_case(entry: dict, filters: dict, source_eligible: set[str]) -> bool:
+    for field, filter_key in (
+        ("category", "categories"),
+        ("subcategory", "subcategories"),
+        ("deployment_posture", "deployment_postures"),
+    ):
+        allowed = filters.get(filter_key) or []
+        if allowed and entry.get(field) not in allowed:
+            return False
+    if filters.get("require_source_review") and entry["id"] not in source_eligible:
+        return False
+    minimum = filters.get("min_model_agnostic_score")
+    if minimum is not None:
+        score = entry.get("model_agnostic_score")
+        independent = filters.get("include_model_independent") and (
+            entry.get("model_interface") == "model-independent"
+        )
+        if not independent and (not isinstance(score, int) or score < minimum):
+            return False
+    return True
+
+
 def resolve_use_case_membership(
     use_cases: list[dict],
     entries: list[dict],
+    *,
+    assessments: dict[str, dict] | None = None,
 ) -> tuple[dict[str, list[dict]], list[dict]]:
     """Compute per-entry use-case membership.
 
@@ -169,20 +206,26 @@ def resolve_use_case_membership(
         subs = set(auto_match.get("subcategories") or [])
         postures = set(auto_match.get("deployment_postures") or [])
         min_score = auto_match.get("min_model_agnostic_score")
-        if cats or subs or postures or min_score is not None:
+        include_independent = auto_match.get("include_model_independent", False)
+        require_source = auto_match.get("require_source_review", False)
+        eligible = set()
+        if require_source:
+            eligible = {
+                eid for eid, assessment in (assessments or {}).items()
+                if assessment["evidence_level"] == "source-reviewed"
+            }
+        if require_source:
+            featured = [eid for eid in featured if _matches_use_case(by_id[eid], auto_match, eligible)]
+            recommended = [
+                eid for eid in recommended if _matches_use_case(by_id[eid], auto_match, eligible)
+            ]
+        if cats or subs or postures or min_score is not None or include_independent or require_source:
             already = set(featured) | set(recommended)
             for e in entries:
                 if e["id"] in already:
                     continue
-                if cats and e.get("category") not in cats:
-                    continue
-                if subs and e.get("subcategory") not in subs:
-                    continue
-                if postures and e.get("deployment_posture") not in postures:
-                    continue
-                if min_score is not None and e.get("model_agnostic_score", -1) < min_score:
-                    continue
-                auto.append(e["id"])
+                if _matches_use_case(e, auto_match, eligible):
+                    auto.append(e["id"])
 
         for eid in featured:
             membership[eid].append({"id": uc_id, "level": "featured"})
@@ -320,13 +363,20 @@ def build_graph(entries: list[dict]) -> nx.Graph:
     return G
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="Detect SVG/JSON drift without writing files.")
+    args = parser.parse_args(argv)
     entries = load_entries()
+    by_entry = {entry["id"]: entry for entry in entries}
+    assessments, sovereignty_relationships = load_evidence(entries)
     tiers = load_tiers()
     velocity = load_velocity()
     use_cases_raw, _ = load_use_cases()
     supply_chains = load_supply_chains()
-    membership, use_cases_enriched = resolve_use_case_membership(use_cases_raw, entries)
+    membership, use_cases_enriched = resolve_use_case_membership(
+        use_cases_raw, entries, assessments=assessments,
+    )
     G = build_graph(entries)
     print(f"loaded {G.number_of_nodes()} nodes, {G.number_of_edges()} edges")
     if use_cases_enriched:
@@ -442,17 +492,21 @@ def main() -> int:
               title="Category (count)", title_fontsize=10)
 
     ax.set_axis_off()
-    OUT_SVG.parent.mkdir(parents=True, exist_ok=True)
+    if not args.check:
+        OUT_SVG.parent.mkdir(parents=True, exist_ok=True)
     svg = StringIO()
     with plt.rc_context({"svg.hashsalt": "open-harness-atlas"}):
         fig.savefig(svg, format="svg", facecolor="#ffffff", edgecolor="none", metadata={"Date": None})
-    atomic_write_text(OUT_SVG, "\n".join(line.rstrip() for line in svg.getvalue().splitlines()) + "\n")
+    svg_text = "\n".join(line.rstrip() for line in svg.getvalue().splitlines()) + "\n"
     out_png = OUT_SVG.with_suffix(".png")
-    fig.savefig(out_png, format="png", dpi=140,
-                facecolor="#ffffff", edgecolor="none")
+    if not args.check:
+        atomic_write_text(OUT_SVG, svg_text)
+        fig.savefig(out_png, format="png", dpi=140,
+                    facecolor="#ffffff", edgecolor="none")
     plt.close(fig)
-    print(f"wrote {OUT_SVG.relative_to(REPO)}")
-    print(f"wrote {out_png.relative_to(REPO)}")
+    if not args.check:
+        print(f"wrote {OUT_SVG.relative_to(REPO)}")
+        print(f"wrote {out_png.relative_to(REPO)}")
 
     # --- JSON payload for the interactive HTML viewer ---
     # Compute aggregate stats for the sidebar.
@@ -533,7 +587,7 @@ def main() -> int:
             "maturity":  sorted(mat_counts.items(),     key=lambda x: -x[1]),
             "countries": sorted(country_counts.items(), key=lambda x: -x[1]),
             "languages": sorted(lang_counts.items(),    key=lambda x: -x[1]),
-            "mas":       sorted(mas_counts.items(),     key=lambda x: x[0]),
+            "mas":       sorted(mas_counts.items(), key=lambda x: (x[0] is None, x[0] or 0)),
             "deployment_posture": sorted(posture_counts.items(), key=lambda x: -x[1]),
         },
         "nodes": [
@@ -547,6 +601,8 @@ def main() -> int:
                 "tagline": G.nodes[n]["tagline"],
                 "degree": degrees[n],
                 "mas": G.nodes[n]["mas"],
+                "model_interface": by_entry[n].get("model_interface", "unassessed"),
+                "sovereignty": evidence_summary(assessments.get(n)),
                 "license": G.nodes[n].get("license", ""),
                 "language": G.nodes[n].get("primary_language", ""),
                 "maturity": G.nodes[n].get("maturity", ""),
@@ -579,9 +635,28 @@ def main() -> int:
         "links": [{"source": s, "target": t} for s, t in G.edges],
         "use_cases": use_cases_enriched,
         "supply_chains": supply_chains,
+        "sovereignty_relationships": sovereignty_relationships,
     }
-    atomic_write_text(OUT_JSON, json.dumps(payload, indent=2))
+    json_text = json.dumps(payload, indent=2)
+    if args.check:
+        drift = [
+            str(path.relative_to(REPO))
+            for path, content in ((OUT_SVG, svg_text), (OUT_JSON, json_text))
+            if not path.exists() or path.read_text(encoding="utf-8") != content
+        ]
+        if drift:
+            print(f"Graph drift detected: {', '.join(drift)}")
+            return 1
+        evidence_html = render_evidence()
+        if not OUT_EVIDENCE.exists() or OUT_EVIDENCE.read_text(encoding="utf-8") != evidence_html:
+            print("Sovereignty evidence view drift detected")
+            return 1
+        print("Graph SVG, JSON, and evidence view are current; no files were written.")
+        return 0
+    atomic_write_text(OUT_JSON, json_text)
+    atomic_write_text(OUT_EVIDENCE, render_evidence())
     print(f"wrote {OUT_JSON.relative_to(REPO)}")
+    print(f"wrote {OUT_EVIDENCE.relative_to(REPO)}")
     return 0
 
 

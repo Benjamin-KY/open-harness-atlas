@@ -14,11 +14,10 @@ maintainer:
   type: community
   name: InditexTech
 origin_country: null
-model_agnostic_score: 5
-sovereignty_notes: The guards inspect payloads independently of the generating model, supporting score
-  5 for their provider-neutral interface. Local Presidio and classifier paths still require dependencies
-  and sometimes model downloads. Optional scanners and weight licenses must be reviewed individually;
-  classifier output is not a safety certification.
+model_agnostic_score: null
+sovereignty_notes: Model score is not applicable to the provider-neutral payload guard interface. Local
+  Presidio and classifier paths still require dependencies and sometimes model downloads. Optional scanners
+  and weight licenses must be reviewed individually; classifier output is not a safety certification.
 harness_paradigm_alignment: partial
 deployment_posture: local-first
 adjacent_to:
@@ -40,3 +39,4 @@ five_component_coverage:
   prompt_composer: none
   output_contract: partial
   audit_log_fsm: none
+model_interface: model-independent

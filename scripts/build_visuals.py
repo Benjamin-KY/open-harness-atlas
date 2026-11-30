@@ -165,11 +165,14 @@ def _build_spectrum() -> str:
 
     SCORES = list(range(6))
     counts: dict[tuple[str, int], int] = collections.Counter()
+    not_applicable = 0
     for category in CATEGORY_ORDER:
         for entry in _iter_yaml(category):
             score = entry.get("model_agnostic_score")
             if isinstance(score, int) and 0 <= score <= 5:
                 counts[(category, score)] += 1
+            elif score is None:
+                not_applicable += 1
 
     if not counts:
         return _empty_svg("model-agnostic spectrum — no entries to plot")
@@ -218,7 +221,7 @@ def _build_spectrum() -> str:
     parts.append('<text x="40" y="38" class="body title">Model-agnostic spectrum</text>')
     parts.append(
         f'<text x="40" y="58" class="body sub">'
-        f'{grand_total} open-source harnesses scored 0 (provider-locked) through 5 (fully portable). '
+        f'{grand_total} entries scored 0–5; {not_applicable} N/A (non-inference). '
         'Auto-generated from registry/*/*.yaml. '
         'Conservative defaults (3) reflect entries pending manual review.'
         '</text>'

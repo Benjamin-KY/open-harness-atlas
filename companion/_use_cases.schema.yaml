@@ -81,3 +81,9 @@ properties:
               type: integer
               minimum: 0
               maximum: 5
+            include_model_independent:
+              type: boolean
+              description: Include explicitly non-inference controls without assigning them a model portability score.
+            require_source_review:
+              type: boolean
+              description: Apply implementation-evidence eligibility to featured, recommended, and auto candidates.

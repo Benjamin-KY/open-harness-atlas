@@ -1,7 +1,7 @@
 # Sovereignty rubric
 
 This document defines how `open-harness-atlas` scores
-**`model_agnostic_score`** (0–5) plus the secondary axes (licence
+**`model_agnostic_score`** (0–5 for inference; N/A for non-inference) plus the secondary axes (licence
 openness, self-hostability, telemetry default) and an optional adoption
 tier. It is referenced from [`CONTRIBUTING.md`](../CONTRIBUTING.md) and
 [`GOVERNANCE.md`](../GOVERNANCE.md) §2.
@@ -40,6 +40,16 @@ exists but no smoke test covers it scores 4, not 5.
 **Justification (1–3 sentences) MUST appear in `sovereignty_notes`** —
 schema-enforced.
 
+### 1.1 Applicability (v0.5.0)
+
+Explicit non-inference control/tool and educational surfaces use `null`
+(displayed **N/A**), with `model_interface: model-independent` or `educational`
+declaring applicability. Explicit `inference` requires an integer score.
+N/A is neither maximum interchangeability nor provider lock-in and is not
+an ordinal score. Legacy unlabelled numeric entries remain schema-compatible.
+The numeric definitions above are unchanged. See the
+[rationale and owner-authorized governance decision](sovereignty-evidence-proposal.md).
+
 ---
 
 ## 2. Sovereignty axes — secondary scoring
@@ -50,7 +60,7 @@ atlas does not combine them into a single ranking number.
 
 | Axis | Range | Meaning |
 |---|---|---|
-| **Model-agnosticism** | 0–5 | The score above. |
+| **Model-agnosticism** | 0–5 or N/A | The score and applicability rules above. |
 | **Licence openness** | 0–4 | 0 = source-available non-OSI; 1 = copyleft (GPL/AGPL); 2 = weak copyleft (LGPL/MPL); 3 = permissive (Apache-2.0 / MIT / BSD); 4 = public-domain or CC0. Higher = fewer downstream restrictions on integration. |
 | **Self-hostability** | 0–3 | 0 = SaaS only; 1 = self-host requires non-OSS dependency; 2 = self-host fully OSS but requires manual orchestration; 3 = self-host one-liner (Docker / Helm / nix). |
 | **Telemetry default** | 0–2 | 0 = phones home by default with no documented opt-out; 1 = phones home by default with documented opt-out; 2 = no telemetry by default. |
