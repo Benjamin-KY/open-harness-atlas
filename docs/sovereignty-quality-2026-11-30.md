@@ -95,7 +95,8 @@ JSON, and the evidence view without writing files. A standalone
 Pages site assembly copies the evidence artifact alongside the two graph
 viewers. Workflow permissions, triggers, and pinned actions are unchanged.
 
-Verification passed all 168 hermetic tests, Ruff lint/format, registry and
+At the discovery/evidence-correction stage, all 168 hermetic tests passed,
+alongside Ruff lint/format, registry and
 evidence schemas, generator drift, semantic differences from the published
 baseline, and credential-pattern scanning. Isolated Chromium checks exercised
 2D/3D N/A details/filtering, evidence filters, source anchors, both themes,

@@ -3,9 +3,9 @@
 Every front-door visual is emitted from the curated registry YAML so that
 no committed SVG can silently drift from the catalogue. This module owns:
 
-* ``hero.svg`` — 1200x630 LinkedIn-social-card banner (header counts +
-  six category tiles with tier-stacked bars + featured landmark names).
-* ``hero.png`` — 1200x630 raster of the same card for use as the
+* ``hero.svg`` — 1200x630 banner with separate catalog, candidate, and
+  bounded-evidence metrics plus six category counts.
+* ``hero.png`` — 1200x630 raster social card from the same snapshot for use as the
   ``og:image`` (social platforms reject SVG Open Graph images). Rendered
   with matplotlib; gitignored and regenerated at deploy (like ``graph.png``)
   because matplotlib PNG bytes are not cross-platform deterministic.
@@ -14,6 +14,8 @@ no committed SVG can silently drift from the catalogue. This module owns:
   reference governance YAML.
 * ``model-agnostic-spectrum.svg`` — distribution of the registry over the
   0-5 ``model_agnostic_score`` axis.
+* ``sovereignty-overview.svg`` — broad discovery versus bounded source evidence,
+  with independent dimensions and explicit non-certification boundaries.
 
 Usage::
 
@@ -33,6 +35,11 @@ from pathlib import Path
 
 import yaml
 
+try:
+    from scripts.atlas_snapshot import load_snapshot
+except ModuleNotFoundError:
+    from atlas_snapshot import load_snapshot
+
 REPO_ROOT = Path(__file__).resolve().parents[1]
 REGISTRY_DIR = REPO_ROOT / "registry"
 VISUALS_DIR = REPO_ROOT / "visuals"
@@ -51,6 +58,7 @@ HERO_FILE = VISUALS_DIR / "hero.svg"
 HERO_PNG_FILE = VISUALS_DIR / "hero.png"
 OVERLAY_FILE = VISUALS_DIR / "five-component-overlay.svg"
 POSTURE_FILE = VISUALS_DIR / "deployment-posture.svg"
+SOVEREIGNTY_FILE = VISUALS_DIR / "sovereignty-overview.svg"
 
 POSTURE_ORDER = ["local-only", "local-first", "hybrid", "cloud-first", "api-only"]
 POSTURE_COLOUR = {
@@ -438,7 +446,7 @@ def _build_hero_png(out_path: Path) -> bool:
     Social platforms (LinkedIn, X/Twitter, Slack, Facebook, Bluesky, …)
     reject SVG Open Graph images, so the share card must be raster. Rendered
     with matplotlib (a ``visuals``-extra dependency) from the same
-    per-category counts as ``hero.svg``. Returns ``False`` (with a warning)
+    snapshot metrics as ``hero.svg``. Returns ``False`` (with a warning)
     if matplotlib is unavailable, so a base-install ``build_visuals`` run
     still succeeds for the SVG outputs. The PNG is gitignored and
     regenerated at deploy (``pages.yml`` / ``release.yml``): matplotlib PNG
@@ -458,8 +466,7 @@ def _build_hero_png(out_path: Path) -> bool:
         )
         return False
 
-    data = _category_data()
-    grand_total = sum(d["total"] for d in data.values())
+    snapshot = load_snapshot()
 
     W, H = 1200, 630
     BRAND = "#1f3a5f"
@@ -471,19 +478,30 @@ def _build_hero_png(out_path: Path) -> bool:
     ax.set_ylim(0, H)
     ax.axis("off")
     ax.add_patch(plt.Rectangle((0, 0), W, H, facecolor="#ffffff", edgecolor="none"))
-    ax.add_patch(plt.Rectangle((0, 0), W, 10, facecolor=BRAND, edgecolor="none"))
+    ax.add_patch(plt.Rectangle((0, H - 8), W, 8, facecolor=BRAND, edgecolor="none"))
 
-    ax.text(64, H - 80, "open-harness-atlas", fontsize=50, fontweight="bold",
+    ax.text(48, H - 62, "open-harness-atlas", fontsize=38, fontweight="bold",
             color=BRAND, family=FONT, va="center")
-    ax.text(66, H - 140, f"{grand_total} open-source LLM & agent harnesses",
-            fontsize=25, color="#33485f", family=FONT, va="center")
-    ax.text(66, H - 176, "curated across six categories — multidimensional, not a list",
-            fontsize=16, color="#627182", family=FONT, va="center")
+    ax.text(48, H - 105, "Open harnesses for model-agnostic and sovereign AI workloads",
+            fontsize=18, color="#33485f", family=FONT, va="center")
+    metrics = [
+        (snapshot.total, "Cataloged OSS projects/resources"),
+        (len(snapshot.candidates), "Sovereign discovery candidates"),
+        (snapshot.source_reviewed, "Bounded source assessments"),
+    ]
+    for i, (count, label) in enumerate(metrics):
+        x = 48 + i * 372
+        ax.add_patch(FancyBboxPatch(
+            (x, 385), 360, 105, boxstyle="round,pad=0,rounding_size=12",
+            linewidth=1, edgecolor="#d8e1eb", facecolor="#f5f8fc"))
+        ax.text(x + 20, 449, f"{count:,}", fontsize=34, fontweight="bold",
+                color=BRAND, family=FONT, va="center")
+        ax.text(x + 20, 408, label, fontsize=12, color="#33485f", family=FONT, va="center")
 
-    PAD, GAP, COLS = 64, 24, 3
+    PAD, GAP, COLS = 48, 24, 3
     CHIP_W = (W - 2 * PAD - (COLS - 1) * GAP) / COLS
     CHIP_H = 108
-    grid_top = H - 214
+    grid_top = 355
     for i, cat in enumerate(CATEGORY_ORDER):
         r, c = divmod(i, COLS)
         x = PAD + c * (CHIP_W + GAP)
@@ -494,12 +512,18 @@ def _build_hero_png(out_path: Path) -> bool:
             linewidth=0, facecolor=CATEGORY_COLOUR[cat], mutation_aspect=1))
         ax.text(x + 22, y + CHIP_H - 30, cat, fontsize=19, fontweight="bold",
                 color="#ffffff", family=FONT, va="center")
-        ax.text(x + CHIP_W - 22, y + CHIP_H / 2 - 5, str(data[cat]["total"]),
+        ax.text(x + CHIP_W - 22, y + CHIP_H / 2 - 5, str(snapshot.categories.get(cat, 0)),
                 fontsize=34, fontweight="bold", color="#ffffff", family=FONT,
                 va="center", ha="right")
 
-    ax.text(64, 36, "benjamin-ky.github.io/open-harness-atlas",
-            fontsize=16, color=BRAND, family=FONT, va="center")
+    ax.text(48, 73, f"{snapshot.edges:,} adjacency edges  |  {snapshot.lenses} entry-point lenses"
+            f"  |  {snapshot.chains} directional stacks",
+            fontsize=14, color=BRAND, family=FONT, va="center")
+    ax.text(48, 42, "Discovery is not certification. Independent evidence, no composite ranking.  "
+            f"v{snapshot.version}",
+            fontsize=12, color="#555555", family=FONT, va="center")
+    ax.text(48, 16, "CC BY-SA 4.0 | generated from registry, graph, and evidence by scripts/build_visuals.py",
+            fontsize=9, color="#555555", family=FONT, va="center")
 
     fig.savefig(out_path, format="png", dpi=100,
                 metadata={"Software": "open-harness-atlas/build_visuals"})
@@ -508,179 +532,110 @@ def _build_hero_png(out_path: Path) -> bool:
 
 
 def _build_hero() -> str:
-    """Build the LinkedIn/README banner — clean tier infographic.
+    """Current catalog, candidate coverage, and bounded evidence — not adoption ranking."""
+    snapshot = load_snapshot()
+    parts = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" '
+        'role="img" aria-labelledby="hero-title hero-desc">',
+        '<title id="hero-title">Open harnesses for model-agnostic and sovereign AI workloads</title>',
+        f'<desc id="hero-desc">{snapshot.total} catalog entries, {len(snapshot.candidates)} sovereign '
+        f'discovery candidates, {snapshot.source_reviewed} bounded source assessments. '
+        'Six categories; discovery is not certification.</desc>',
+        '<style>text{font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#1f3a5f}'
+        '.title{font-size:38px;font-weight:800}.sub{font-size:19px;fill:#4a5d75}'
+        '.number{font-size:40px;font-weight:800}.label{font-size:16px}'
+        '.category{font-size:21px;font-weight:700}.count{font-size:35px;font-weight:800}'
+        '.footer{font-size:14px;fill:#555}</style>',
+        '<rect width="1200" height="630" fill="#ffffff"/>',
+        '<rect width="1200" height="8" fill="#1f3a5f"/>',
+        '<text x="48" y="66" class="title">open-harness-atlas</text>',
+        '<text x="48" y="107" class="sub">Open harnesses for model-agnostic and sovereign AI '
+        'workloads</text>',
+    ]
+    for index, (count, label) in enumerate([
+        (snapshot.total, "Cataloged OSS projects/resources"),
+        (len(snapshot.candidates), "Sovereign discovery candidates"),
+        (snapshot.source_reviewed, "Bounded source assessments"),
+    ]):
+        x = 48 + index * 372
+        parts.extend([
+            f'<rect x="{x}" y="140" width="360" height="105" rx="12" fill="#f5f8fc" stroke="#d8e1eb"/>',
+            f'<text x="{x + 20}" y="192" class="number">{count:,}</text>',
+            f'<text x="{x + 20}" y="224" class="label">{label}</text>',
+        ])
+    for index, category in enumerate(HERO_CATEGORIES):
+        row, column = divmod(index, 3)
+        x, y = 48 + column * 372, 275 + row * 132
+        key = category["key"]
+        parts.extend([
+            f'<rect x="{x}" y="{y}" width="360" height="108" rx="12" fill="#fafbfd" stroke="#d8e1eb"/>',
+            f'<rect x="{x}" y="{y}" width="6" height="108" rx="3" fill="{CATEGORY_COLOUR[key]}"/>',
+            f'<text x="{x + 22}" y="{y + 36}" class="category">{_xml_escape(category["label"])}</text>',
+            f'<text x="{x + 22}" y="{y + 83}" class="count">{snapshot.categories.get(key, 0)}</text>',
+            f'<text x="{x + 112}" y="{y + 79}" class="label">entries</text>',
+        ])
+    parts.extend([
+        f'<text x="48" y="566" class="footer">{snapshot.edges:,} adjacency edges · '
+        f'{snapshot.lenses} entry-point lenses · {snapshot.chains} directional stacks</text>',
+        '<text x="48" y="596" class="footer">Discovery is not certification. '
+        'Independent evidence, no composite ranking. '
+        f'v{_xml_escape(snapshot.version)}</text>',
+        '<text x="48" y="620" style="font-size:11px;fill:#555">CC BY-SA 4.0 · '
+        'generated from registry, graph, and evidence by scripts/build_visuals.py</text>',
+        '</svg>\n',
+    ])
+    return "\n".join(parts)
 
-    1200x630 (LinkedIn social-card preview ratio). Six category tiles
-    arranged 3x2; per tile: icon, label, total, horizontal tier-stacked
-    bar, four curator-vetted landmark names. Total at top, project URL +
-    tier legend at bottom. White background. Targets <50KB.
-    """
-    data = _category_data()
-    grand_total = sum(d["total"] for d in data.values())
 
-    W, H = 1200, 630
-    PAD = 32
-    HEADER_H = 96
-    FOOTER_H = 64
-    GRID_TOP = PAD + HEADER_H
-    GRID_BOTTOM = H - PAD - FOOTER_H
-    COLS, ROWS = 3, 2
-    GAP = 18
-    TILE_W = (W - PAD * 2 - GAP * (COLS - 1)) / COLS
-    TILE_H = (GRID_BOTTOM - GRID_TOP - GAP * (ROWS - 1)) / ROWS
-
-    parts: list[str] = []
-    parts.append('<?xml version="1.0" encoding="UTF-8"?>')
-    parts.append(
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" '
-        f'width="{W}" height="{H}" role="img" '
-        f'aria-labelledby="hero-title hero-desc">'
-    )
-    parts.append('<title id="hero-title">open-harness-atlas — '
-                 f'{grand_total} OSS harnesses across six categories</title>')
-    parts.append('<desc id="hero-desc">Six labelled category tiles showing '
-                 'total entries and tier breakdown (landmark, established, '
-                 'emerging, frontier) with four representative projects per '
-                 'category.</desc>')
-
-    parts.append(
-        '<style>'
-        '.bg{fill:#ffffff}'
-        '.brand{fill:#1f3a5f;font-family:Inter,"Helvetica Neue",Arial,sans-serif}'
-        '.muted{fill:#555;font-family:Inter,"Helvetica Neue",Arial,sans-serif}'
-        '.tile{fill:#fafbfd;stroke:#e2e7ee;stroke-width:1.2}'
-        '.tile-label{font-size:18px;font-weight:700;fill:#1f3a5f;'
-        'font-family:Inter,"Helvetica Neue",Arial,sans-serif}'
-        '.tile-blurb{font-size:11px;fill:#6b7a8c;'
-        'font-family:Inter,"Helvetica Neue",Arial,sans-serif}'
-        '.tile-count{font-size:36px;font-weight:800;fill:#1f3a5f;'
-        'font-family:Inter,"Helvetica Neue",Arial,sans-serif}'
-        '.tile-count-label{font-size:11px;fill:#6b7a8c;letter-spacing:0.06em;'
-        'text-transform:uppercase;'
-        'font-family:Inter,"Helvetica Neue",Arial,sans-serif}'
-        '.featured{font-size:12px;fill:#222;'
-        'font-family:Inter,"Helvetica Neue",Arial,sans-serif}'
-        '.title{font-size:34px;font-weight:800;fill:#1f3a5f;'
-        'font-family:Inter,"Helvetica Neue",Arial,sans-serif}'
-        '.tag{font-size:14px;fill:#4a5d75;'
-        'font-family:Inter,"Helvetica Neue",Arial,sans-serif}'
-        '.total{font-size:13px;font-weight:600;fill:#1f3a5f;'
-        'font-family:Inter,"Helvetica Neue",Arial,sans-serif}'
-        '.url{font-size:12px;fill:#4a5d75;'
-        'font-family:"JetBrains Mono",Consolas,monospace}'
-        '.legend{font-size:11px;fill:#555;'
-        'font-family:Inter,"Helvetica Neue",Arial,sans-serif}'
-        '</style>'
-    )
-    parts.append(f'<rect class="bg" width="{W}" height="{H}"/>')
-
-    # Header
-    parts.append(f'<text class="title" x="{PAD}" y="{PAD + 36}">'
-                 'open-harness-atlas</text>')
-    parts.append(f'<text class="tag" x="{PAD}" y="{PAD + 62}">'
-                 'The OSS layer that makes model-agnostic AI workloads possible — '
-                 f'{grand_total} curated, OSI-licensed harnesses + free education.</text>')
-    parts.append(f'<text class="tag" x="{PAD}" y="{PAD + 84}" fill="#7a8a9e">'
-                 'Live 3D knowledge graph · 6 categories · tier overlay · '
-                 'entry-point lenses · supply chains.</text>')
-
-    # Tiles
-    for idx, cat in enumerate(HERO_CATEGORIES):
-        row, col = divmod(idx, COLS)
-        x = PAD + col * (TILE_W + GAP)
-        y = GRID_TOP + row * (TILE_H + GAP)
-        cat_data = data[cat["key"]]
-        total = cat_data["total"]
-        tiers = cat_data["tiers"]
-
-        parts.append(
-            f'<rect class="tile" x="{x:.1f}" y="{y:.1f}" '
-            f'width="{TILE_W:.1f}" height="{TILE_H:.1f}" rx="10"/>'
-        )
-
-        # Header: icon + label, count on the right
-        parts.append(
-            f'<text x="{x + 18:.1f}" y="{y + 30:.1f}" '
-            f'class="tile-label"><tspan style="font-size:18px">'
-            f'{_xml_escape(cat["icon"])}</tspan>'
-            f'<tspan dx="10">{_xml_escape(cat["label"])}</tspan></text>'
-        )
-        parts.append(
-            f'<text x="{x + 18:.1f}" y="{y + 48:.1f}" class="tile-blurb">'
-            f'{_xml_escape(cat["blurb"])}</text>'
-        )
-        parts.append(
-            f'<text x="{x + TILE_W - 18:.1f}" y="{y + 36:.1f}" '
-            f'class="tile-count" text-anchor="end">{total}</text>'
-        )
-        parts.append(
-            f'<text x="{x + TILE_W - 18:.1f}" y="{y + 52:.1f}" '
-            f'class="tile-count-label" text-anchor="end">entries</text>'
-        )
-
-        # Tier-stacked horizontal bar
-        bar_x = x + 18
-        bar_y = y + 68
-        bar_w = TILE_W - 36
-        bar_h = 8
-        if total > 0:
-            cursor = 0.0
-            for tier in TIER_ORDER:
-                n = tiers.get(tier, 0)
-                if n == 0:
-                    continue
-                seg_w = bar_w * n / total
-                parts.append(
-                    f'<rect x="{bar_x + cursor:.1f}" y="{bar_y}" '
-                    f'width="{seg_w:.1f}" height="{bar_h}" rx="2" '
-                    f'fill="{TIER_COLOUR[tier]}"/>'
-                )
-                cursor += seg_w
-        else:
-            parts.append(
-                f'<rect x="{bar_x}" y="{bar_y}" width="{bar_w:.1f}" '
-                f'height="{bar_h}" rx="2" fill="#e8ecf0"/>'
-            )
-
-        # Tier-count micro-legend under bar (just numbers)
-        landmark_n = tiers.get("landmark", 0)
-        established_n = tiers.get("established", 0)
-        emerging_n = tiers.get("emerging", 0)
-        frontier_n = tiers.get("frontier", 0)
-        parts.append(
-            f'<text x="{bar_x}" y="{bar_y + 24}" class="tile-blurb">'
-            f'<tspan fill="{TIER_COLOUR["landmark"]}" font-weight="700">'
-            f'{landmark_n}</tspan> landmark · '
-            f'<tspan fill="{TIER_COLOUR["established"]}" font-weight="700">'
-            f'{established_n}</tspan> established · '
-            f'<tspan fill="{TIER_COLOUR["emerging"]}" font-weight="700">'
-            f'{emerging_n}</tspan> emerging · '
-            f'<tspan fill="{TIER_COLOUR["frontier"]}" font-weight="700">'
-            f'{frontier_n}</tspan> frontier</text>'
-        )
-
-        # Four featured landmark names
-        featured = cat.get("featured", [])[:4]
-        feat_y_start = y + TILE_H - 18 - (len(featured) - 1) * 16
-        for i, name in enumerate(featured):
-            parts.append(
-                f'<text x="{x + 18:.1f}" y="{feat_y_start + i * 16:.1f}" '
-                f'class="featured">› {_xml_escape(name)}</text>'
-            )
-
-    # Footer: URL + legend
-    footer_y = H - PAD - 12
-    parts.append(
-        f'<text class="url" x="{PAD}" y="{footer_y}">'
-        'github.com/Benjamin-KY/open-harness-atlas  ·  '
-        'benjamin-ky.github.io/open-harness-atlas</text>'
-    )
-    parts.append(
-        f'<text class="legend" x="{W - PAD}" y="{footer_y}" text-anchor="end">'
-        'Tier = stars + age + commit recency · ‹ darker = more adopted ›</text>'
-    )
-
-    parts.append('</svg>\n')
+def _build_sovereignty_overview() -> str:
+    """Separate the broad candidate pool from the bounded source-review sample."""
+    snapshot = load_snapshot()
+    parts = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 570" role="img" '
+        'aria-labelledby="sovereign-title sovereign-desc">',
+        '<title id="sovereign-title">Sovereign discovery and source evidence are independent</title>',
+        f'<desc id="sovereign-desc">{len(snapshot.candidates)} discovery candidates out of {snapshot.total} '
+        f'catalog entries. {snapshot.source_reviewed} source assessments, of which '
+        f'{snapshot.reviewed_candidates} are within the candidate pool. Unreviewed is not rejected.</desc>',
+        '<style>text{font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#1f3a5f}'
+        '.title{font-size:29px;font-weight:800}.heading{font-size:22px;font-weight:700}'
+        '.number{font-size:48px;font-weight:800}.body{font-size:17px}.small{font-size:14px;fill:#555}</style>',
+        '<rect width="1200" height="570" fill="#ffffff"/>',
+        '<text x="40" y="52" class="title">Discovery and evidence answer different questions</text>',
+        f'<text x="40" y="84" class="body">{snapshot.total} catalog entries across six categories</text>',
+        '<rect x="40" y="112" width="548" height="234" rx="12" fill="#f5f8fc" stroke="#d8e1eb"/>',
+        '<rect x="612" y="112" width="548" height="234" rx="12" fill="#f5f8fc" stroke="#d8e1eb"/>',
+        '<text x="64" y="150" class="heading">Broad candidate discovery</text>',
+        f'<text x="64" y="213" class="number">{len(snapshot.candidates)}</text>',
+        '<text x="64" y="248" class="body">Recorded local-first/local-only posture</text>',
+        '<text x="64" y="278" class="body">MAS ≥ 3 or explicit model-independent interface</text>',
+        '<text x="64" y="315" class="small">Membership is not certification; '
+        'unassessed stays visible.</text>',
+        '<text x="636" y="150" class="heading">Bounded source evidence</text>',
+        f'<text x="636" y="213" class="number">{snapshot.source_reviewed}</text>',
+        '<text x="636" y="248" class="body">Immutable source references and line ranges</text>',
+        f'<text x="636" y="278" class="body">{snapshot.reviewed_candidates} '
+        'source-reviewed starting points in the pool</text>',
+        '<text x="636" y="315" class="small">No live backend, zero-egress, or safety certification.</text>',
+        '<text x="40" y="389" class="heading">Six independent evidence dimensions; '
+        'unknowns remain explicit</text>',
+    ]
+    for index, label in enumerate([
+        "Model control", "Infrastructure", "Data egress",
+        "Policy authority", "Audit continuity", "Custodian authority",
+    ]):
+        x, y = 40 + (index % 3) * 380, 413 + (index // 3) * 53
+        parts.extend([
+            f'<rect x="{x}" y="{y}" width="360" height="41" rx="8" fill="#fafbfd" stroke="#d8e1eb"/>',
+            f'<text x="{x + 14}" y="{y + 27}" class="body">{label}</text>',
+        ])
+    parts.extend([
+        '<text x="40" y="548" class="small">Registry + graph + companion/sovereignty_evidence.yaml · '
+        f'v{_xml_escape(snapshot.version)} · CC BY-SA 4.0 · scripts/build_visuals.py</text>',
+        '</svg>\n',
+    ])
     return "\n".join(parts)
 
 
@@ -1117,6 +1072,14 @@ def main(argv: list[str] | None = None) -> int:
 
     VISUALS_DIR.mkdir(parents=True, exist_ok=True)
     drift = False
+    rendered = _build_sovereignty_overview()
+    if args.check:
+        if not SOVEREIGNTY_FILE.exists() or SOVEREIGNTY_FILE.read_text(encoding="utf-8") != rendered:
+            sys.stderr.write(f"DRIFT: {SOVEREIGNTY_FILE.relative_to(REPO_ROOT)}\n")
+            drift = True
+    else:
+        SOVEREIGNTY_FILE.write_text(rendered, encoding="utf-8")
+        print(f"wrote {SOVEREIGNTY_FILE.relative_to(REPO_ROOT)}")
 
     if not args.skip_spectrum:
         rendered = _build_spectrum()
@@ -1164,7 +1127,13 @@ def main(argv: list[str] | None = None) -> int:
             POSTURE_FILE.write_text(rendered, encoding="utf-8")
             print(f"wrote {POSTURE_FILE.relative_to(REPO_ROOT)}")
 
-    return 1 if drift else 0
+    if drift:
+        return 1
+    try:
+        from scripts.build_frontdoor import main as build_frontdoor
+    except ModuleNotFoundError:
+        from build_frontdoor import main as build_frontdoor
+    return build_frontdoor(["--check"] if args.check else [])
 
 
 if __name__ == "__main__":

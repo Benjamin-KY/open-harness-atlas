@@ -68,6 +68,9 @@ dev = [
 network = [
   "httpx>=0.27",
 ]
+previews = [
+  "playwright>=1.65.2",
+]
 
 [project.scripts]
 oha-validate = "open_harness_atlas.cli:validate"

@@ -4,18 +4,22 @@
 <meta charset="utf-8">
 <title>open-harness-atlas — interactive knowledge graph</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Interactive 2D graph of 928 OSS harnesses and education resources. Discover sovereign OSS harnesses and building blocks for operator-controlled, local-model AI.">
-<meta property="og:title" content="open-harness-atlas — interactive knowledge graph">
-<meta property="og:description" content="928 OSS harnesses and education resources connected by 3,513 adjacency edges. Discover sovereign OSS harnesses with search, filters, path finding, and shareable lens links.">
+<!-- BEGIN ATLAS META -->
+<meta name="description" content="930 OSS projects and education resources; 736 sovereign discovery candidates. Review status is separate; candidate membership is not certification.">
+<meta name="atlas-version" content="0.5.0">
+<meta name="atlas-data-revision" content="f1c664b259352db2">
+<meta property="og:title" content="open-harness-atlas - 2D knowledge graph">
+<meta property="og:description" content="930 OSS projects and education resources; 736 sovereign discovery candidates. Review status is separate; candidate membership is not certification.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://benjamin-ky.github.io/open-harness-atlas/2d.html">
-<meta property="og:image" content="https://benjamin-ky.github.io/open-harness-atlas/hero.png">
+<meta property="og:image" content="https://benjamin-ky.github.io/open-harness-atlas/hero.png?v=eb1ac60da28e6220">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="open-harness-atlas — 928 OSS harnesses and education resources across six categories">
+<meta property="og:image:alt" content="930 catalog entries; 736 sovereign candidates; 6 source assessments">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://benjamin-ky.github.io/open-harness-atlas/hero.png">
+<meta name="twitter:image" content="https://benjamin-ky.github.io/open-harness-atlas/hero.png?v=eb1ac60da28e6220">
+<!-- END ATLAS META -->
 <!-- Content-Security-Policy: defence-in-depth even though GitHub Pages can't
      set the HTTP header equivalent. `'unsafe-inline'` is required because the
      viewer ships its full app as inline <script> + extensive inline styling.
@@ -727,7 +731,7 @@
     <h2 style="margin:0 0 8px;color:#1f3a5f">JavaScript required for this viewer</h2>
     <p style="margin:0 0 10px;line-height:1.5">The interactive 2D viewer needs JavaScript. You can still browse the atlas without it:</p>
     <ul style="margin:0;padding-left:20px;line-height:1.7">
-      <li><a href="https://github.com/Benjamin-KY/open-harness-atlas#registry" style="color:#1f3a5f">The complete registry on GitHub</a> — 928 OSS LLM and agent harnesses with structured per-entry YAML</li>
+      <li><a href="https://github.com/Benjamin-KY/open-harness-atlas/tree/main/registry" style="color:#1f3a5f">The complete registry on GitHub</a> — structured records for OSS projects and education resources</li>
       <li><a href="https://github.com/Benjamin-KY/open-harness-atlas/blob/main/visuals/graph-data.json" style="color:#1f3a5f">Raw <code>graph-data.json</code></a> — nodes, edges, tier/posture/category for each entry</li>
     </ul>
   </div>
@@ -743,6 +747,7 @@
   </div>
   <div class="header-actions">
     <a class="pill-link" href="sovereignty.html" title="Inspect bounded sovereignty evidence">Sovereignty evidence</a>
+    <button class="icon-btn" type="button" id="btn-reload-data" title="Reload latest catalog" aria-label="Reload latest catalog" onclick="location.reload()">↻</button>
     <a class="pill-link" href="index.html" title="Open 3D WebGL viewer">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 2L3 7v10l9 5 9-5V7l-9-5z"/><path d="M3 7l9 5 9-5"/><path d="M12 12v10"/></svg>
       3D viewer
@@ -847,7 +852,7 @@
     </div>
 
     <div class="panel collapsible">
-      <div class="panel-header" data-toggle><span>Filters</span><span class="count" id="filter-visible">928 visible</span><span class="chev">▾</span></div>
+      <div class="panel-header" data-toggle><span>Filters</span><span class="count" id="filter-visible">Loading…</span><span class="chev">▾</span></div>
       <div class="panel-body">
         <div class="range-row">
           <label for="mas-range" style="font-size:11px;color:var(--brand-mute);font-weight:600;text-transform:uppercase;letter-spacing:.04em;min-width:64px">MAS ≥</label>
@@ -1068,15 +1073,18 @@ document.addEventListener('DOMContentLoaded', async () => {
           <p style="margin:0 0 16px;color:var(--brand-mute)">The graph data couldn't be fetched. This is usually a network hiccup — try again, or browse the source data on GitHub.</p>
           <div style="display:flex;gap:8px;flex-wrap:wrap">
             <button type="button" onclick="location.reload()" style="padding:8px 14px;font:inherit;background:var(--brand-deep);color:var(--brand-panel);border:none;border-radius:7px;font-weight:700;cursor:pointer">Retry</button>
-            <a href="https://github.com/Benjamin-KY/open-harness-atlas#registry" style="padding:8px 14px;background:transparent;color:var(--brand-deep);border:1px solid var(--brand-line);border-radius:7px;text-decoration:none;font-weight:600">Browse on GitHub</a>
+            <a href="https://github.com/Benjamin-KY/open-harness-atlas/tree/main/registry" style="padding:8px 14px;background:transparent;color:var(--brand-deep);border:1px solid var(--brand-line);border-radius:7px;text-decoration:none;font-weight:600">Browse on GitHub</a>
           </div>
         </div>
       </div>`;
   }
 
   let data;
+  const dataUrl = new URL('graph-data.json', location.href);
+  const dataRevision = document.querySelector('meta[name="atlas-data-revision"]')?.content;
+  if (dataRevision) dataUrl.searchParams.set('v', dataRevision);
   try {
-    const res = await fetch('graph-data.json');
+    const res = await fetch(dataUrl, {cache: 'no-cache'});
     if (!res.ok) throw new Error('HTTP ' + res.status + ' loading graph-data.json');
     data = await res.json();
   } catch (e) {
@@ -1093,6 +1101,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     `${data.meta.n_nodes} OSI-licensed projects · ${data.meta.n_edges} adjacency edges · ` +
     `<a href="https://github.com/Benjamin-KY/open-harness-atlas/blob/main/CHARTER.md">why</a> · ` +
     `<a href="https://github.com/Benjamin-KY/open-harness-atlas/blob/main/GOVERNANCE.md">license filter</a>`;
+  const snapshotLabel = document.createElement('span');
+  snapshotLabel.textContent = ' · v' + document.querySelector('meta[name="atlas-version"]').content +
+    ' · data ' + (dataRevision || 'unversioned').slice(0, 8);
+  $('header-sub').append(snapshotLabel);
 
   // ============================================================
   // 1. Theme (system-aware + persisted)

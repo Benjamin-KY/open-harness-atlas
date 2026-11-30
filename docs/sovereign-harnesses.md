@@ -17,6 +17,10 @@ does not establish sovereignty for the complete system.
 
 ## Cross-category lens
 
+<!-- BEGIN ATLAS SOVEREIGN FIGURE -->
+![Discovery and bounded source evidence are independent](../visuals/sovereignty-overview.svg?v=6b791f9dc13314d7)
+<!-- END ATLAS SOVEREIGN FIGURE -->
+
 Open the [sovereign OSS harness viewer lens](https://benjamin-ky.github.io/open-harness-atlas/#lens=sovereign-harness).
 **Broad candidate discovery:** the lens uses recorded
 `deployment_posture: local-only` or `local-first`, and either numeric MAS

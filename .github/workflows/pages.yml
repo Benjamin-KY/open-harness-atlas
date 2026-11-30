@@ -4,10 +4,20 @@ on:
   push:
     branches: [main]
     paths:
+      - "README.md"
+      - "BRAND.md"
+      - "CITATION.cff"
+      - "pyproject.toml"
+      - "companion/**"
       - "visuals/**"
       - "registry/**"
       - "docs/**"
       - "scripts/build_graph.py"
+      - "scripts/atlas_snapshot.py"
+      - "scripts/build_frontdoor.py"
+      - "scripts/build_sovereignty.py"
+      - "scripts/build_visuals.py"
+      - "scripts/templates/**"
       - "scripts/build_matrices.py"
       - "scripts/compute_tier.py"
       - "scripts/compute_velocity.py"
@@ -67,6 +77,7 @@ jobs:
           cp visuals/graph.svg _site/graph.svg
           cp visuals/graph.png _site/graph.png
           cp visuals/model-agnostic-spectrum.svg _site/model-agnostic-spectrum.svg
+          cp visuals/sovereignty-overview.svg _site/sovereignty-overview.svg
           cp visuals/five-component-overlay.svg _site/five-component-overlay.svg
           # Social-card / OpenGraph assets. hero.png is the og:image
           # (social platforms reject SVG OG images); hero.svg is kept for the
@@ -77,6 +88,10 @@ jobs:
           # subpath so absolute URLs resolve in both GitHub and Pages.
           mkdir -p _site/viewer-3d
           cp visuals/viewer-3d/preview.png _site/viewer-3d/preview.png
+          mkdir -p _site/viewer-sovereign _site/sovereignty-evidence
+          cp visuals/viewer-sovereign/preview.png _site/viewer-sovereign/preview.png
+          cp visuals/sovereignty-evidence/preview.png _site/sovereignty-evidence/preview.png
+          cp visuals/previews.json _site/previews.json
           cp README.md _site/README.md
           # Mirror docs/*.md so cross-links (sovereignty-rubric, adjacencies, rising) resolve.
           cp docs/*.md _site/docs/ 2>/dev/null || true

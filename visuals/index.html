@@ -4,18 +4,22 @@
 <meta charset="utf-8">
 <title>open-harness-atlas — 3D knowledge graph</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Interactive 3D graph of 928 OSS harnesses and education resources. Discover sovereign OSS harnesses and building blocks for operator-controlled, local-model AI.">
-<meta property="og:title" content="open-harness-atlas — 3D interactive knowledge graph">
-<meta property="og:description" content="WebGL 3D map of 928 OSS harnesses and education resources. 9 entry-point lenses including sovereign OSS harnesses, 6 supply chains, search, filters, curated tours, and shareable deep-links.">
+<!-- BEGIN ATLAS META -->
+<meta name="description" content="930 OSS projects and education resources; 736 sovereign discovery candidates. Review status is separate; candidate membership is not certification.">
+<meta name="atlas-version" content="0.5.0">
+<meta name="atlas-data-revision" content="f1c664b259352db2">
+<meta property="og:title" content="open-harness-atlas - 3D knowledge graph">
+<meta property="og:description" content="930 OSS projects and education resources; 736 sovereign discovery candidates. Review status is separate; candidate membership is not certification.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://benjamin-ky.github.io/open-harness-atlas/">
-<meta property="og:image" content="https://benjamin-ky.github.io/open-harness-atlas/hero.png">
+<meta property="og:image" content="https://benjamin-ky.github.io/open-harness-atlas/hero.png?v=eb1ac60da28e6220">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="open-harness-atlas — 928 OSS harnesses and education resources across six categories">
+<meta property="og:image:alt" content="930 catalog entries; 736 sovereign candidates; 6 source assessments">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://benjamin-ky.github.io/open-harness-atlas/hero.png">
+<meta name="twitter:image" content="https://benjamin-ky.github.io/open-harness-atlas/hero.png?v=eb1ac60da28e6220">
+<!-- END ATLAS META -->
 <!-- Content-Security-Policy: defence-in-depth even though GitHub Pages can't
      set the HTTP header equivalent. `'unsafe-inline'` is required because the
      viewer ships its full app as inline <script> + extensive inline styling.
@@ -476,7 +480,7 @@
     <h2 style="margin:0 0 8px;color:#1f3a5f">JavaScript required for this viewer</h2>
     <p style="margin:0 0 10px;line-height:1.5">The interactive 3D viewer needs JavaScript. You can still browse the atlas without it:</p>
     <ul style="margin:0;padding-left:20px;line-height:1.7">
-      <li><a href="https://github.com/Benjamin-KY/open-harness-atlas#registry" style="color:#1f3a5f">The complete registry on GitHub</a> — 928 OSS LLM and agent harnesses with structured per-entry YAML</li>
+      <li><a href="https://github.com/Benjamin-KY/open-harness-atlas/tree/main/registry" style="color:#1f3a5f">The complete registry on GitHub</a> — structured records for OSS projects and education resources</li>
       <li><a href="https://github.com/Benjamin-KY/open-harness-atlas/blob/main/visuals/graph-data.json" style="color:#1f3a5f">Raw <code>graph-data.json</code></a> — nodes, edges, tier/posture/category for each entry</li>
       <li><a href="2d.html" style="color:#1f3a5f">2D viewer</a> — same data, also requires JavaScript but lighter weight</li>
     </ul>
@@ -497,6 +501,7 @@
   </a>
   <div class="header-actions">
     <a class="pill-link" href="sovereignty.html" title="Inspect bounded sovereignty evidence">Sovereignty evidence</a>
+    <button class="icon-btn" type="button" id="btn-reload-data" title="Reload latest catalog" aria-label="Reload latest catalog" onclick="location.reload()">↻</button>
     <button class="icon-btn" id="btn-tours" title="Curated tours" aria-label="Curated tours" aria-haspopup="true" aria-expanded="false">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="10"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/></svg>
     </button>
@@ -515,7 +520,7 @@
     <!-- v0.4.2 a11y: WebGL canvas is opaque to assistive tech. Honest aria-label
          + visible-on-focus skip-link to the 2D viewer (above). -->
     <div id="graph-3d" role="img"
-         aria-label="Interactive 3D WebGL knowledge graph of 928 OSS LLM and agent harnesses. Visual content not exposed to screen readers — use the 2D viewer link in the header for accessible navigation."></div>
+         aria-label="Interactive 3D WebGL knowledge graph of OSS projects and education resources. Visual content not exposed to screen readers — use the 2D viewer link in the header for accessible navigation."></div>
 
     <div class="hud hud-bottom-left" id="hud-stats"><span id="hud-line">—</span></div>
     <div class="hud hud-top-right" id="hud-actions">
@@ -751,15 +756,18 @@
           <div style="display:flex;gap:8px;flex-wrap:wrap">
             <button type="button" onclick="location.reload()" style="padding:8px 14px;font:inherit;background:#f0b35a;color:#0a1322;border:none;border-radius:7px;font-weight:700;cursor:pointer">Retry</button>
             <a href="2d.html" style="padding:8px 14px;background:transparent;color:#f4f7fb;border:1px solid rgba(255,255,255,0.25);border-radius:7px;text-decoration:none;font-weight:600">Try 2D viewer</a>
-            <a href="https://github.com/Benjamin-KY/open-harness-atlas#registry" style="padding:8px 14px;background:transparent;color:#f4f7fb;border:1px solid rgba(255,255,255,0.25);border-radius:7px;text-decoration:none;font-weight:600">Browse on GitHub</a>
+            <a href="https://github.com/Benjamin-KY/open-harness-atlas/tree/main/registry" style="padding:8px 14px;background:transparent;color:#f4f7fb;border:1px solid rgba(255,255,255,0.25);border-radius:7px;text-decoration:none;font-weight:600">Browse on GitHub</a>
           </div>
         </div>
       </div>`;
   }
 
   let data;
+  const dataUrl = new URL('graph-data.json', location.href);
+  const dataRevision = document.querySelector('meta[name="atlas-data-revision"]')?.content;
+  if (dataRevision) dataUrl.searchParams.set('v', dataRevision);
   try {
-    const res = await fetch('graph-data.json');
+    const res = await fetch(dataUrl, {cache: 'no-cache'});
     if (!res.ok) throw new Error('HTTP ' + res.status + ' loading graph-data.json');
     data = await res.json();
   } catch (e) {
@@ -1866,6 +1874,10 @@
   $('header-sub').innerHTML =
     `${data.meta.n_nodes} OSI-licensed projects · ${data.meta.n_edges} adjacency edges · ` +
     `<a href="https://github.com/Benjamin-KY/open-harness-atlas/blob/main/CHARTER.md">why</a>`;
+  const snapshotLabel = document.createElement('span');
+  snapshotLabel.textContent = ' · v' + document.querySelector('meta[name="atlas-version"]').content +
+    ' · data ' + (dataRevision || 'unversioned').slice(0, 8);
+  $('header-sub').append(snapshotLabel);
   $('hud-line').innerHTML =
     `<strong>${data.meta.n_nodes}</strong> nodes · <strong>${data.meta.n_edges}</strong> edges · ` +
     `density <strong>${data.meta.density}</strong>`;

@@ -43,3 +43,9 @@ jobs:
 
       - name: Visuals (SVG + PNG) are up to date
         run: python scripts/build_visuals.py --check
+
+      - name: README, documentation, metadata, and preview coverage are up to date
+        run: python scripts/build_frontdoor.py --check
+
+      - name: Source evidence viewer is up to date
+        run: python scripts/build_sovereignty.py --check
