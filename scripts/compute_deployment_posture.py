@@ -97,6 +97,14 @@ def classify(entry: dict) -> tuple[str, float, list[str]]:
     """Return (posture, confidence, signals)."""
     cat = entry.get("category", "")
     mas = entry.get("model_agnostic_score", 3)
+    if mas is None:
+        posture = entry.get("deployment_posture")
+        if posture not in POSTURES:
+            raise ValueError(
+                f"{entry.get('id', '<unknown>')}: non-inference entries "
+                "require an explicit deployment posture"
+            )
+        return posture, 0.55, ["mas-not-applicable", "declared-deployment-posture"]
     desc = (entry.get("description") or "")
     sn = (entry.get("sovereignty_notes") or "")
     tagline = (entry.get("tagline") or "")

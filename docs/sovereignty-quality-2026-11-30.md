@@ -82,7 +82,7 @@ CI/security boundaries do not need modification. Check mode compares SVG,
 JSON, and the evidence view without writing files. A standalone
 `python scripts/build_sovereignty.py --check` is also available.
 
-Verification passed all 161 hermetic tests, Ruff lint/format, registry and
+Verification passed all 165 hermetic tests, Ruff lint/format, registry and
 evidence schemas, generator drift, semantic differences from the published
 baseline, and credential-pattern scanning. Isolated Chromium checks exercised
 2D/3D N/A details/filtering, evidence filters, source anchors, both themes,
@@ -91,3 +91,7 @@ bytes were verified against unchanged SRI pins; no CSP was weakened.
 
 These are tests of atlas data/tooling/UI, not upstream runtimes, model behaviour,
 classifier effectiveness, or the sovereignty of an assembled deployment.
+
+The legacy deployment classifier preserves explicitly declared posture for N/A
+entries, flags the result for low-confidence review, and rejects missing posture
+rather than deriving an infrastructure claim from a nonexistent inference score.
